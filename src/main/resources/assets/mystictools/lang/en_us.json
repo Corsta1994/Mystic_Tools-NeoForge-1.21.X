@@ -1,0 +1,20 @@
+{
+  "item.mystictools.tin_ingot": "Tin Ingot",
+  "item.mystictools.raw_tin": "Raw Tin",
+  "item.mystictools.tin_dust": "Tin Dust",
+  "item.mystictools.tin_nugget": "Tin Nugget",
+  "item.mystictools.red_coal": "Red Coal",
+  "item.mystictools.pineapple": "Pineapple",
+  "item.mystictools.red_fox": "Red Fox",
+  "item.mystictools.snow_fox": "Snow Fox",
+  "item.mystictools.sleeping_red_fox": "Sleeping Red Fox",
+  "item.mystictools.sleeping_snow_fox": "Sleeping Snow Fox",
+  "block.mystictools.tin_ore": "Tin Ore",
+  "block.mystictools.deepslate_tin_ore": "Deepslate Tin Ore",
+  "block.mystictools.tin_block": "Block of Tin",
+  "block.mystictools.deepslate_red_coal_ore": "Deepslate Red Coal Ore",
+  "block.mystictools.red_coal_ore": "Red Coal Ore",
+  "block.mystictools.red_fox_block": "Red Fox",
+  "creativetab.mystictools.mystic_tools_items": "Mystic Tools Items",
+  "creativetab.mystictools.mystic_tools_blocks": "Mystic Tools Blocks"
+}
