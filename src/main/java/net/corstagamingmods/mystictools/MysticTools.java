@@ -2,6 +2,8 @@ package net.corstagamingmods.mystictools;
 
 import net.corstagamingmods.mystictools.enchantment.CustomEnchantmentEffects;
 import net.corstagamingmods.mystictools.block.BlockRegister;
+import net.corstagamingmods.mystictools.loot.CustomItemModifier;
+import net.corstagamingmods.mystictools.loot.CustomLootModifier;
 import net.corstagamingmods.mystictools.util.CustomCreativeModeTabs;
 import net.corstagamingmods.mystictools.item.ItemsRegister;
 import net.corstagamingmods.mystictools.sound.ThePartyNextDoorSounds;
@@ -48,6 +50,7 @@ public class MysticTools {
         modEventBus.addListener(this::addCreative);
         CustomCreativeModeTabs.register(modEventBus);
         CustomEnchantmentEffects.register(modEventBus);
+        CustomLootModifier.register(modEventBus);
 
         // Register our mod's ModConfigSpec so that FML can create and load the config file for us
         modContainer.registerConfig(ModConfig.Type.COMMON, Config.SPEC);

@@ -1,6 +1,17 @@
 package net.corstagamingmods.mystictools.datagen;
 
 import net.corstagamingmods.mystictools.MysticTools;
+import net.corstagamingmods.mystictools.datagen.data.MysticDatapackProvider;
+import net.corstagamingmods.mystictools.datagen.data.MysticDataProvider;
+import net.corstagamingmods.mystictools.datagen.loottable.MysticGlobalLootTableModifierProvider;
+import net.corstagamingmods.mystictools.datagen.models.MysticItemModelProvider;
+import net.corstagamingmods.mystictools.datagen.models.MysticBlockStateProvider;
+import net.corstagamingmods.mystictools.datagen.recipe.MysticFurnaceRecipeProvider;
+import net.corstagamingmods.mystictools.datagen.recipe.MysticShapedRecipeProvider;
+import net.corstagamingmods.mystictools.datagen.recipe.MysticShapelessRecipeProvider;
+import net.corstagamingmods.mystictools.datagen.recipe.MysticTrimRecipeProvider;
+import net.corstagamingmods.mystictools.datagen.tags.MysticBlockTagProvider;
+import net.corstagamingmods.mystictools.datagen.tags.MysticItemTagProvider;
 import net.minecraft.Util;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.DataGenerator;
@@ -58,29 +69,33 @@ public class DataGenerators {
 
 
         // Asset Generator
-        mysticgenerator.addSubProvider(event.includeClient(), new ModBlockStateProvider(generator, fileHelper));
-        mysticgenerator.addSubProvider(event.includeClient(), new CustomItemModelProvider(generator, fileHelper));
-        mysticgenerator.addSubProvider(event.includeClient(), new ModItemModelProvider(generator, fileHelper));
+        mysticgenerator.addSubProvider(event.includeClient(), new MysticBlockStateProvider(generator, fileHelper));
+        mysticgenerator.addSubProvider(event.includeClient(), new MysticItemModelProvider(generator, fileHelper));
 
         // Language Generator
 //        mysticgenerator.addSubProvider(event.includeClient(), new EnglishLanguageProvider(packOutput));
 
         // Tag Generator
-        ModBlockTagProvider blockTags = new ModBlockTagProvider(packOutput, lookupProvider, fileHelper);
+        MysticBlockTagProvider blockTags = new MysticBlockTagProvider(packOutput, lookupProvider, fileHelper);
         mysticgenerator.addSubProvider(event.includeServer(), blockTags);
 
-        ModItemTagProvider itemTags = new ModItemTagProvider(packOutput, lookupProvider, blockTags, fileHelper);
+        MysticItemTagProvider itemTags = new MysticItemTagProvider(packOutput, lookupProvider, blockTags, fileHelper);
         mysticgenerator.addSubProvider(event.includeServer(), itemTags);
-        mysticgenerator.addSubProvider(event.includeServer(), new ModItemTagProvider(packOutput, lookupProvider, blockTags, fileHelper));
+        mysticgenerator.addSubProvider(event.includeServer(), new MysticItemTagProvider(packOutput, lookupProvider, blockTags, fileHelper));
 
          // Recipe Generator
-        mysticgenerator.addSubProvider(event.includeServer(), new ModRecipeProvider(packOutput, lookupProvider));
+        mysticgenerator.addSubProvider(event.includeServer(), new MysticTrimRecipeProvider(packOutput, lookupProvider));
+        mysticgenerator.addSubProvider(event.includeServer(), new MysticShapedRecipeProvider(packOutput, lookupProvider));
+        mysticgenerator.addSubProvider(event.includeServer(), new MysticShapelessRecipeProvider(packOutput, lookupProvider));
+        mysticgenerator.addSubProvider(event.includeServer(), new MysticFurnaceRecipeProvider(packOutput, lookupProvider));
 
          // Loot Table Generator
         mysticgenerator.addSubProvider(event.includeServer(), new LootTableProvider(packOutput, Collections.emptySet(),
-                List.of(new LootTableProvider.SubProviderEntry(ModBlockLootTableProvider::new, LootContextParamSets.BLOCK)), event.getLookupProvider()));
+                List.of(new LootTableProvider.SubProviderEntry(MysticlockLootTableProvider::new, LootContextParamSets.BLOCK)), event.getLookupProvider()));
          // Datapack Generator
-        mysticgenerator.addSubProvider(event.includeServer(), new ModDatapackProvider(packOutput, lookupProvider));
+        mysticgenerator.addSubProvider(event.includeServer(), new MysticDatapackProvider(packOutput, lookupProvider));
+         // Loot Table Generator
+        mysticgenerator.addSubProvider(event.includeServer(), new MysticGlobalLootTableModifierProvider(packOutput, lookupProvider));
 
         generator.addProvider(true, mysticgenerator);
     }

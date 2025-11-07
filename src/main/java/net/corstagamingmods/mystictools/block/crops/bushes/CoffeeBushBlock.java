@@ -21,7 +21,7 @@ public class CoffeeBushBlock extends SweetBerryBushBlock {
 
     @Override
     public ItemStack getCloneItemStack(LevelReader level, BlockPos pos, BlockState state) {
-        return new ItemStack(ItemsRegister.COFFEE_BEAN.get());
+        return new ItemStack(ItemsRegister.COFFEE_BEAN_SEEDS.get());
     }
 
     @Override

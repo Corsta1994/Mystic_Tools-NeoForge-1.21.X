@@ -32,11 +32,14 @@ import net.corstagamingmods.mystictools.item.tools.tin.TinShovelItem;
 import net.corstagamingmods.mystictools.item.weapons.bronze.BronzeSwordItem;
 import net.corstagamingmods.mystictools.item.weapons.ranged.ReinforcedBowItem;
 import net.corstagamingmods.mystictools.item.weapons.tin.*;
+import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.*;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
+
+import java.util.List;
 
 import static net.corstagamingmods.mystictools.MysticTools.MOD_ID;
 
@@ -110,10 +113,18 @@ public class ItemsRegister {
     public static final DeferredItem<Item> TOMATO_SEEDS = ITEMS.register("tomato_seeds",() -> new ItemNameBlockItem(BlockRegister.TOMATO_CROP.get(), new Item.Properties()));
     public static final DeferredItem<Item> PEPPER_SEEDS = ITEMS.register("pepper_seeds", () -> new ItemNameBlockItem(BlockRegister.PEPPER_CROP.get(), new Item.Properties()));
     public static final DeferredItem<Item> CORN_SEEDS = ITEMS.register("corn_seeds", () -> new ItemNameBlockItem(BlockRegister.CORN_CROP.get(), new Item.Properties()));
+    public static final DeferredItem<Item> COFFEE_BEAN_SEEDS = ITEMS.register("coffee_bean_seeds", () -> new ItemNameBlockItem(BlockRegister.COFFEE_BUSH.get(), new Item.Properties()){
+        @Override
+        public void appendHoverText(ItemStack stack, TooltipContext context, List<Component> tooltipComponents, TooltipFlag tooltipFlag) {
+            tooltipComponents.add(Component.translatable("tooltip.mystictools.coffee_bean_seeds.tooltip"));
+            super.appendHoverText(stack, context, tooltipComponents, tooltipFlag);
+        }
+    });
+
 
     //Foods
     public static final DeferredItem<Item> ORANGE = ITEMS.register("orange", OrangeiItem::new);
-    public static final DeferredItem<Item> COFFEE_BEAN = ITEMS.register("coffee_bean", () -> new ItemNameBlockItem(BlockRegister.COFFEE_BUSH.get(), new Item.Properties()));
+    public static final DeferredItem<Item> COFFEE_BEAN = ITEMS.register("coffee_bean", CoffeeBeanItem::new);
     public static final DeferredItem<Item> CHILLI = ITEMS.register("chilli", ChilliItem::new);
     public static final DeferredItem<Item> LETTUCE = ITEMS.register("lettuce", LettuceItem::new);
     public static final DeferredItem<Item> PINEAPPLE = ITEMS.register("pineapple", PineappleItem::new);
@@ -149,6 +160,8 @@ public class ItemsRegister {
     public static final DeferredItem<Item> TACO_SHELL = ITEMS.register("taco_shell", TacoShellItem::new);
     public static final DeferredItem<Item> SPAGHETTI_AND_MEATBALLS = ITEMS.register("spaghetti_and_meatballs", SpaghettiAndMeatballsItem::new);
     public static final DeferredItem<Item> CHILLI_CON_CARNE_WITH_RICE = ITEMS.register("chilli_con_carne_with_rice", ChilliConCarneWithRiceItem::new);
+    public static final DeferredItem<Item> MYSTIC_APPLE = ITEMS.register("mystic_apple", MysticAppleItem::new);
+    public static final DeferredItem<Item> ENCHANTED_MYSTIC_APPLE = ITEMS.register("enchanted_mystic_apple", EnchantedMysticAppleItem::new);
     //Drinks
     public static final DeferredItem<Item> MINECRAFT_DEW = ITEMS.register("minecraft_dew", MinecraftDewItem::new);
     public static final DeferredItem<Item> MANTA = ITEMS.register("manta", MantaItem::new);

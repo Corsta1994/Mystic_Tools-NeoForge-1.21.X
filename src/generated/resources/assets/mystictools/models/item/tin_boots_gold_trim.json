@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:item/generated",
-  "textures": {
-    "layer0": "mystictools:item/armors/tin_boots",
-    "layer1": "minecraft:trims/items/boots_trim_gold"
-  }
-}

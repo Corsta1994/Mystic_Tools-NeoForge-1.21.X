@@ -69,6 +69,7 @@ public class CustomCreativeModeTabs {
                         output.accept(ItemsRegister.TOMATO_SEEDS);
                         output.accept(ItemsRegister.PEPPER_SEEDS);
                         output.accept(ItemsRegister.CORN_SEEDS);
+                        output.accept(ItemsRegister.COFFEE_BEAN_SEEDS);
                         output.accept(BlockRegister.BLOODWOOD_SAPLING);
                         output.accept(BlockRegister.BOW_ELDER_SAPLING);
                         output.accept(BlockRegister.PURPLE_HEART_SAPLING);
@@ -115,6 +116,52 @@ public class CustomCreativeModeTabs {
                         output.accept(BlockRegister.STRIPPED_ENCHANTED_MYSTIC_WOOD);
                         output.accept(BlockRegister.ENCHANTED_MYSTIC_PLANKS);
                         output.accept(BlockRegister.ENCHANTED_MYSTIC_LEAVES);
+
+                        output.accept(BlockRegister.BLOODWOOD_STAIRS);
+                        output.accept(BlockRegister.BLOODWOOD_SLAB);
+                        output.accept(BlockRegister.BLOODWOOD_FENCE);
+                        output.accept(BlockRegister.BLOODWOOD_FENCE_GATE);
+                        output.accept(BlockRegister.BLOODWOOD_PRESSURE_PLATE);
+                        output.accept(BlockRegister.BLOODWOOD_BUTTON);
+                        output.accept(BlockRegister.BLOODWOOD_DOOR);
+                        output.accept(BlockRegister.BLOODWOOD_TRAPDOOR);
+
+                        output.accept(BlockRegister.BOW_ELDER_STAIRS);
+                        output.accept(BlockRegister.BOW_ELDER_SLAB);
+                        output.accept(BlockRegister.BOW_ELDER_FENCE);
+                        output.accept(BlockRegister.BOW_ELDER_FENCE_GATE);
+                        output.accept(BlockRegister.BOW_ELDER_PRESSURE_PLATE);
+                        output.accept(BlockRegister.BOW_ELDER_BUTTON);
+                        output.accept(BlockRegister.BOW_ELDER_DOOR);
+                        output.accept(BlockRegister.BOW_ELDER_TRAPDOOR);
+
+                        output.accept(BlockRegister.PURPLE_HEART_STAIRS);
+                        output.accept(BlockRegister.PURPLE_HEART_SLAB);
+                        output.accept(BlockRegister.PURPLE_HEART_FENCE);
+                        output.accept(BlockRegister.PURPLE_HEART_FENCE_GATE);
+                        output.accept(BlockRegister.PURPLE_HEART_PRESSURE_PLATE);
+                        output.accept(BlockRegister.PURPLE_HEART_BUTTON);
+                        output.accept(BlockRegister.PURPLE_HEART_DOOR);
+                        output.accept(BlockRegister.PURPLE_HEART_TRAPDOOR);
+
+                        output.accept(BlockRegister.ENCHANTED_MYSTIC_STAIRS);
+                        output.accept(BlockRegister.ENCHANTED_MYSTIC_SLAB);
+                        output.accept(BlockRegister.ENCHANTED_MYSTIC_FENCE);
+                        output.accept(BlockRegister.ENCHANTED_MYSTIC_FENCE_GATE);
+                        output.accept(BlockRegister.ENCHANTED_MYSTIC_PRESSURE_PLATE);
+                        output.accept(BlockRegister.ENCHANTED_MYSTIC_BUTTON);
+                        output.accept(BlockRegister.ENCHANTED_MYSTIC_DOOR);
+                        output.accept(BlockRegister.ENCHANTED_MYSTIC_TRAPDOOR);
+
+                        output.accept(BlockRegister.TEST_BLOCK_STAIRS);
+                        output.accept(BlockRegister.TEST_BLOCK_SLAB);
+                        output.accept(BlockRegister.TEST_BLOCK_FENCE);
+                        output.accept(BlockRegister.TEST_BLOCK_FENCE_GATE);
+                        output.accept(BlockRegister.TEST_BLOCK_PRESSURE_PLATE);
+                        output.accept(BlockRegister.TEST_BLOCK_BUTTON);
+                        output.accept(BlockRegister.TEST_BLOCK_DOOR);
+                        output.accept(BlockRegister.TEST_BLOCK_TRAPDOOR);
+                        output.accept(BlockRegister.TEST_BLOCK_WALL);
                     }).build());
     public static final Supplier<CreativeModeTab> MYSTIC_TOOLS_FOOD_TAB = CREATIVE_MODE_TAB.register("mystic_tools_foods_tab",
             () -> CreativeModeTab.builder().icon(() -> new ItemStack(ItemsRegister.CHILLI.get()))
@@ -155,8 +202,6 @@ public class CustomCreativeModeTabs {
                         output.accept(ItemsRegister.ICED_CHOCOLATE);
                         output.accept(ItemsRegister.HOT_MOCHA);
                         output.accept(ItemsRegister.ICED_MOCHA);
-                        output.accept(ItemsRegister.CORN);
-                        output.accept(ItemsRegister.CORN_SEEDS);
                         output.accept(ItemsRegister.SHREDDED_CHEESE);
                         output.accept(ItemsRegister.SOFT_TACO);
                         output.accept(ItemsRegister.SPAGHETTI);
@@ -169,6 +214,8 @@ public class CustomCreativeModeTabs {
                         output.accept(ItemsRegister.MINECRAFT_DEW);
                         output.accept(ItemsRegister.CHILLI_CON_CARNE_WITH_RICE);
                         output.accept(ItemsRegister.HOT_COFFEE);
+                        output.accept(ItemsRegister.MYSTIC_APPLE);
+                        output.accept(ItemsRegister.ENCHANTED_MYSTIC_APPLE);
                     }).build());
 
     public static final Supplier<CreativeModeTab> MYSTIC_TOOLS_PLUSH_TAB = CREATIVE_MODE_TAB.register("mystic_tools_plush_tab",

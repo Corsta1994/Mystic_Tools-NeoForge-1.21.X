@@ -21,6 +21,8 @@ import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.block.state.properties.BlockSetType;
+import net.minecraft.world.level.block.state.properties.WoodType;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredRegister;
@@ -43,11 +45,11 @@ public abstract class BlockRegister {
         @Override public void appendHoverText(ItemStack stack, Item.TooltipContext context, List<Component> tooltipComponents, TooltipFlag tooltipFlag) {
             tooltipComponents.add(Component.translatable("tooltip.mystictools.end_mystic_ore.tooltip"));super.appendHoverText(stack, context, tooltipComponents, tooltipFlag);}});
     //Storage Blocks
-    public static final DeferredBlock<Block> RAW_TIN_BLOCK = registerBlock("raw_tin_block", () -> new BaseBlock(SoundType.METAL, 3.0F, 3.0F));
-    public static final DeferredBlock<Block> TIN_BLOCK = registerBlock("tin_block", () -> new BaseBlock(SoundType.METAL,3.0F,3.0F));
-    public static final DeferredBlock<Block> RED_COAL_BLOCK = registerBlock("red_coal_block", () -> new BaseBlock(SoundType.CALCITE, 3.0F, 3.0F));
-    public static final DeferredBlock<Block> BRONZE_BLOCK = registerBlock("bronze_block", () -> new BaseBlock(SoundType.METAL, 3.0F, 3.0F));
-    public static final DeferredBlock<Block> TEST_BLOCK = registerBlock("test_block", () -> new BaseBlock(SoundType.AMETHYST, 3.0F, 3.0F));
+    public static final DeferredBlock<Block> RAW_TIN_BLOCK = registerBlock("raw_tin_block", () -> new BaseBlock(SoundType.METAL, 3.0F, 3.0F, true));
+    public static final DeferredBlock<Block> TIN_BLOCK = registerBlock("tin_block", () -> new BaseBlock(SoundType.METAL,3.0F,3.0F,true));
+    public static final DeferredBlock<Block> RED_COAL_BLOCK = registerBlock("red_coal_block", () -> new BaseBlock(SoundType.CALCITE, 3.0F, 3.0F,true));
+    public static final DeferredBlock<Block> BRONZE_BLOCK = registerBlock("bronze_block", () -> new BaseBlock(SoundType.METAL, 3.0F, 3.0F,true));
+    public static final DeferredBlock<Block> TEST_BLOCK = registerBlock("test_block", () -> new BaseBlock(SoundType.AMETHYST, 3.0F, 3.0F, false));
     //Log
     public static final DeferredBlock<Block> BLOODWOOD_LOG = registerBlock("bloodwood_log", () -> new CustomFlammableRotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LOG)));
     public static final DeferredBlock<Block> BOW_ELDER_LOG = registerBlock("bow_elder_log", () -> new CustomFlammableRotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LOG)));
@@ -134,13 +136,55 @@ public abstract class BlockRegister {
         }
     });
     //Stair
+    public static final DeferredBlock<StairBlock> BLOODWOOD_STAIRS = registerBlock("bloodwood_stairs", () -> new StairBlock(BlockRegister.BLOODWOOD_PLANKS.get().defaultBlockState(), BlockBehaviour.Properties.of().strength(1f)));
+    public static final DeferredBlock<StairBlock> BOW_ELDER_STAIRS = registerBlock("bow_elder_stairs", () -> new StairBlock(BlockRegister.BOW_ELDER_PLANKS.get().defaultBlockState(), BlockBehaviour.Properties.of().strength(1f)));
+    public static final DeferredBlock<StairBlock> PURPLE_HEART_STAIRS = registerBlock("purple_heart_stairs", () -> new StairBlock(BlockRegister.PURPLE_HEART_PLANKS.get().defaultBlockState(), BlockBehaviour.Properties.of().strength(1f)));
+    public static final DeferredBlock<StairBlock> ENCHANTED_MYSTIC_STAIRS = registerBlock("enchanted_mystic_stairs", () -> new StairBlock(BlockRegister.ENCHANTED_MYSTIC_PLANKS.get().defaultBlockState(), BlockBehaviour.Properties.of().strength(1f)));
+    public static final DeferredBlock<StairBlock> TEST_BLOCK_STAIRS = registerBlock("test_block_stairs", () -> new StairBlock(BlockRegister.TEST_BLOCK.get().defaultBlockState(), BlockBehaviour.Properties.of().strength(1f).requiresCorrectToolForDrops()));
     //Slabs
+    public static final DeferredBlock<SlabBlock> BLOODWOOD_SLAB = registerBlock("bloodwood_slab", () -> new SlabBlock(BlockBehaviour.Properties.of().strength(1f)));
+    public static final DeferredBlock<SlabBlock> BOW_ELDER_SLAB = registerBlock("bow_elder_slab", () -> new SlabBlock(BlockBehaviour.Properties.of().strength(1f)));
+    public static final DeferredBlock<SlabBlock> PURPLE_HEART_SLAB = registerBlock("purple_heart_slab", () -> new SlabBlock(BlockBehaviour.Properties.of().strength(1f)));
+    public static final DeferredBlock<SlabBlock> ENCHANTED_MYSTIC_SLAB = registerBlock("enchanted_mystic_slab", () -> new SlabBlock(BlockBehaviour.Properties.of().strength(1f)));
+    public static final DeferredBlock<SlabBlock> TEST_BLOCK_SLAB = registerBlock("test_block_slab", () -> new SlabBlock(BlockBehaviour.Properties.of().strength(1f).requiresCorrectToolForDrops()));
     //Fence
+    public static final DeferredBlock<FenceBlock> BLOODWOOD_FENCE = registerBlock("bloodwood_fence", () -> new FenceBlock(BlockBehaviour.Properties.of().strength(1f)));
+    public static final DeferredBlock<FenceBlock> BOW_ELDER_FENCE = registerBlock("bow_elder_fence", () -> new FenceBlock(BlockBehaviour.Properties.of().strength(1f)));
+    public static final DeferredBlock<FenceBlock> PURPLE_HEART_FENCE = registerBlock("purple_heart_fence", () -> new FenceBlock(BlockBehaviour.Properties.of().strength(1f)));
+    public static final DeferredBlock<FenceBlock> ENCHANTED_MYSTIC_FENCE = registerBlock("enchanted_mystic_fence", () -> new FenceBlock(BlockBehaviour.Properties.of().strength(1f)));
+    public static final DeferredBlock<FenceBlock> TEST_BLOCK_FENCE = registerBlock("test_block_fence", () -> new FenceBlock(BlockBehaviour.Properties.of().strength(1f).requiresCorrectToolForDrops()));
     //Fence Gate
+    public static final DeferredBlock<FenceGateBlock> BLOODWOOD_FENCE_GATE = registerBlock("bloodwood_fence_gate", () -> new FenceGateBlock(WoodType.CHERRY, BlockBehaviour.Properties.of().strength(1f)));
+    public static final DeferredBlock<FenceGateBlock> BOW_ELDER_FENCE_GATE = registerBlock("bow_elder_fence_gate", () -> new FenceGateBlock(WoodType.CHERRY, BlockBehaviour.Properties.of().strength(1f)));
+    public static final DeferredBlock<FenceGateBlock> PURPLE_HEART_FENCE_GATE = registerBlock("purple_heart_fence_gate", () -> new FenceGateBlock(WoodType.CHERRY, BlockBehaviour.Properties.of().strength(1f)));
+    public static final DeferredBlock<FenceGateBlock> ENCHANTED_MYSTIC_FENCE_GATE = registerBlock("enchanted_mystic_fence_gate", () -> new FenceGateBlock(WoodType.CHERRY, BlockBehaviour.Properties.of().strength(1f)));
+    public static final DeferredBlock<FenceGateBlock> TEST_BLOCK_FENCE_GATE = registerBlock("test_block_fence_gate", () -> new FenceGateBlock(WoodType.CHERRY, BlockBehaviour.Properties.of().strength(1f).requiresCorrectToolForDrops()));
     //Pressure Plate
+    public static final DeferredBlock<PressurePlateBlock> BLOODWOOD_PRESSURE_PLATE = registerBlock("bloodwood_pressure_plate", () -> new PressurePlateBlock(BlockSetType.CHERRY, BlockBehaviour.Properties.of().strength(1f)));
+    public static final DeferredBlock<PressurePlateBlock> BOW_ELDER_PRESSURE_PLATE = registerBlock("bow_elder_pressure_plate", () -> new PressurePlateBlock(BlockSetType.CHERRY, BlockBehaviour.Properties.of().strength(1f)));
+    public static final DeferredBlock<PressurePlateBlock> PURPLE_HEART_PRESSURE_PLATE = registerBlock("purple_heart_pressure_plate", () -> new PressurePlateBlock(BlockSetType.CHERRY, BlockBehaviour.Properties.of().strength(1f)));
+    public static final DeferredBlock<PressurePlateBlock> ENCHANTED_MYSTIC_PRESSURE_PLATE = registerBlock("enchanted_mystic_pressure_plate", () -> new PressurePlateBlock(BlockSetType.CHERRY, BlockBehaviour.Properties.of().strength(1f)));
+    public static final DeferredBlock<PressurePlateBlock> TEST_BLOCK_PRESSURE_PLATE = registerBlock("test_block_pressure_plate", () -> new PressurePlateBlock(BlockSetType.CHERRY, BlockBehaviour.Properties.of().strength(1f)));
     //Button
+    public static final DeferredBlock<ButtonBlock> BLOODWOOD_BUTTON = registerBlock("bloodwood_button", () -> new ButtonBlock(BlockSetType.CHERRY, 30, BlockBehaviour.Properties.of().strength(1f).noCollission()));
+    public static final DeferredBlock<ButtonBlock> BOW_ELDER_BUTTON = registerBlock("bow_elder_button", () -> new ButtonBlock(BlockSetType.CHERRY, 30, BlockBehaviour.Properties.of().strength(1f).noCollission()));
+    public static final DeferredBlock<ButtonBlock> PURPLE_HEART_BUTTON= registerBlock("purple_heart_button", () -> new ButtonBlock(BlockSetType.CHERRY, 30, BlockBehaviour.Properties.of().strength(1f).noCollission()));
+    public static final DeferredBlock<ButtonBlock> ENCHANTED_MYSTIC_BUTTON = registerBlock("enchanted_mystic_button", () -> new ButtonBlock(BlockSetType.CHERRY, 30, BlockBehaviour.Properties.of().strength(1f).noCollission()));
+    public static final DeferredBlock<ButtonBlock> TEST_BLOCK_BUTTON = registerBlock("test_block_button", () -> new ButtonBlock(BlockSetType.POLISHED_BLACKSTONE, 20, BlockBehaviour.Properties.of().strength(1f).noCollission()));
+    //Wall
+    public static final DeferredBlock<WallBlock> TEST_BLOCK_WALL = registerBlock("test_block_wall", () -> new WallBlock(BlockBehaviour.Properties.of().strength(1f).requiresCorrectToolForDrops()));
     //Door
+    public static final DeferredBlock<DoorBlock> BLOODWOOD_DOOR = registerBlock("bloodwood_door", () -> new DoorBlock(BlockSetType.CHERRY, BlockBehaviour.Properties.of().strength(1f).noOcclusion()));
+    public static final DeferredBlock<DoorBlock> BOW_ELDER_DOOR = registerBlock("bow_elder_door", () -> new DoorBlock(BlockSetType.CHERRY, BlockBehaviour.Properties.of().strength(1f).noOcclusion()));
+    public static final DeferredBlock<DoorBlock> PURPLE_HEART_DOOR = registerBlock("purple_heart_door", () -> new DoorBlock(BlockSetType.CHERRY, BlockBehaviour.Properties.of().strength(1f).noOcclusion()));
+    public static final DeferredBlock<DoorBlock> ENCHANTED_MYSTIC_DOOR = registerBlock("enchanted_mystic_door", () -> new DoorBlock(BlockSetType.CHERRY, BlockBehaviour.Properties.of().strength(1f).noOcclusion()));
+    public static final DeferredBlock<DoorBlock> TEST_BLOCK_DOOR = registerBlock("test_block_door", () -> new DoorBlock(BlockSetType.IRON, BlockBehaviour.Properties.of().strength(1f).noOcclusion().requiresCorrectToolForDrops()));
     //Trap Door
+    public static final DeferredBlock<TrapDoorBlock> BLOODWOOD_TRAPDOOR= registerBlock("bloodwood_trapdoor", () -> new TrapDoorBlock(BlockSetType.CHERRY, BlockBehaviour.Properties.of().strength(1f)));
+    public static final DeferredBlock<TrapDoorBlock> BOW_ELDER_TRAPDOOR = registerBlock("bow_elder_trapdoor", () -> new TrapDoorBlock(BlockSetType.CHERRY, BlockBehaviour.Properties.of().strength(1f)));
+    public static final DeferredBlock<TrapDoorBlock> PURPLE_HEART_TRAPDOOR = registerBlock("purple_heart_trapdoor", () -> new TrapDoorBlock(BlockSetType.CHERRY, BlockBehaviour.Properties.of().strength(1f)));
+    public static final DeferredBlock<TrapDoorBlock> ENCHANTED_MYSTIC_TRAPDOOR = registerBlock("enchanted_mystic_trapdoor", () -> new TrapDoorBlock(BlockSetType.CHERRY, BlockBehaviour.Properties.of().strength(1f)));
+    public static final DeferredBlock<TrapDoorBlock> TEST_BLOCK_TRAPDOOR = registerBlock("test_block_trapdoor", () -> new TrapDoorBlock(BlockSetType.IRON, BlockBehaviour.Properties.of().strength(1f).requiresCorrectToolForDrops()));
     //Sign
     //Hanging Sign
     //Leaves
