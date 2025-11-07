@@ -1,0 +1,10 @@
+{
+  "values": {
+    "mystictools:red_coal": {
+      "burn_time": 3200
+    },
+    "mystictools:red_coal_block": {
+      "burn_time": 32000
+    }
+  }
+}

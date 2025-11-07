@@ -1,0 +1,9 @@
+{
+  "asset_name": "red_steel",
+  "description": {
+    "color": "#5C0000",
+    "translate": "trim_material.mystictools.red_steel"
+  },
+  "ingredient": "mystictools:red_steel_ingot",
+  "item_model_index": 0.8
+}

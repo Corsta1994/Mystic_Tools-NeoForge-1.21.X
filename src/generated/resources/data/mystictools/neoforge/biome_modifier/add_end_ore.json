@@ -1,0 +1,10 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": [
+    "minecraft:end_barrens",
+    "minecraft:end_highlands",
+    "minecraft:end_midlands"
+  ],
+  "features": "mystictools:end_ore_placed",
+  "step": "underground_ores"
+}

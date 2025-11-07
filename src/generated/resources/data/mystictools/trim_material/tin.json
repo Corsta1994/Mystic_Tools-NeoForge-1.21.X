@@ -1,0 +1,9 @@
+{
+  "asset_name": "tin",
+  "description": {
+    "color": "#031CFC",
+    "translate": "trim_material.mystictools.tin"
+  },
+  "ingredient": "mystictools:tin_ingot",
+  "item_model_index": 0.8
+}

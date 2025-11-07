@@ -1,0 +1,9 @@
+{
+  "values": [
+    "mystictools:raw_tin_block",
+    {
+      "id": "#forge:storage_blocks/raw_tin_block",
+      "required": false
+    }
+  ]
+}

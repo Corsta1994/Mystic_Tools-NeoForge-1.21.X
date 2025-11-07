@@ -1,0 +1,9 @@
+{
+  "asset_name": "mystic",
+  "description": {
+    "color": "#FF00DE",
+    "translate": "trim_material.mystictools.mystic"
+  },
+  "ingredient": "mystictools:mystic_gem",
+  "item_model_index": 0.8
+}

@@ -1,0 +1,10 @@
+{
+  "the_party_next_door_corstagaming": {
+    "sounds": [
+      {
+        "name": "mystictools:the_party_next_door_corstagaming",
+        "stream": true
+      }
+    ]
+  }
+}

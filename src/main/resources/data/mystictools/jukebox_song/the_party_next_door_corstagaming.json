@@ -1,0 +1,8 @@
+{
+  "comparator_output": 15,
+  "description": {
+    "translate": "item.mystictools.the_party_next_door_music_disc.desc"
+  },
+  "length_in_seconds": 273.0,
+  "sound_event": "mystictools:the_party_next_door_corstagaming"
+}

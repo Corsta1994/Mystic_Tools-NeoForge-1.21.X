@@ -1,0 +1,9 @@
+{
+  "values": [
+    "mystictools:red_coal",
+    {
+      "id": "#forge:gems/red_coal",
+      "required": false
+    }
+  ]
+}

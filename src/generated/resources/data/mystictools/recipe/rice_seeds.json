@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "mystictools:rice"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "mystictools:rice_seeds"
+  }
+}

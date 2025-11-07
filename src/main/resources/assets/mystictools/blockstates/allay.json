@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mystictools:plushies/allay",
+      "y": 90
+    },
+    "facing=east": {
+      "model": "mystictools:plushies/allay",
+      "y": 180
+    },
+    "facing=south": {
+      "model": "mystictools:plushies/allay",
+      "y": 270
+    },
+    "facing=west": {
+      "model": "mystictools:plushies/allay",
+      "y": 0
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 6400,
+  "experience": 1.0,
+  "group": "mystic_gem",
+  "ingredient": {
+    "item": "mystictools:mystic_dust"
+  },
+  "result": {
+    "count": 1,
+    "id": "mystictools:mystic_gem"
+  }
+}

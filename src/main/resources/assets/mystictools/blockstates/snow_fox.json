@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "mystictools:plushies/snow_fox",
+      "y": 0
+    },
+    "facing=east": {
+      "model": "mystictools:plushies/snow_fox",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "mystictools:plushies/snow_fox",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "mystictools:plushies/snow_fox",
+      "y": 270
+    }
+  }
+}
