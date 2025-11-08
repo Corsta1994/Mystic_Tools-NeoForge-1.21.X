@@ -35,6 +35,9 @@ public class CustomCreativeModeTabs {
                         output.accept(ItemsRegister.MYSTIC_DUST);
                         output.accept(ItemsRegister.MYSTIC_STEEL_INGOT);
                         output.accept(ItemsRegister.CARBON_FIBER_INFUSED_STRING);
+                        output.accept(ItemsRegister.STEEL_COMPOUND);
+                        output.accept(ItemsRegister.RED_STEEL_COMPOUND);
+                        output.accept(ItemsRegister.MYSTIC_STEEL_COMPOUND);
                         //Weapons and Tools
                         output.accept(ItemsRegister.REINFORCED_BOW);
                         output.accept(ItemsRegister.TIN_SWORD);
@@ -47,6 +50,21 @@ public class CustomCreativeModeTabs {
                         output.accept(ItemsRegister.BRONZE_PICKAXE);
                         output.accept(ItemsRegister.BRONZE_HOE);
                         output.accept(ItemsRegister.BRONZE_SHOVEL);
+                        output.accept(ItemsRegister.STEEL_SWORD);
+                        output.accept(ItemsRegister.STEEL_AXE);
+                        output.accept(ItemsRegister.STEEL_PICKAXE);
+                        output.accept(ItemsRegister.STEEL_HOE);
+                        output.accept(ItemsRegister.STEEL_SHOVEL);
+                        output.accept(ItemsRegister.RED_STEEL_SWORD);
+                        output.accept(ItemsRegister.RED_STEEL_AXE);
+                        output.accept(ItemsRegister.RED_STEEL_PICKAXE);
+                        output.accept(ItemsRegister.RED_STEEL_HOE);
+                        output.accept(ItemsRegister.RED_STEEL_SHOVEL);
+                        output.accept(ItemsRegister.MYSTIC_STEEL_SWORD);
+                        output.accept(ItemsRegister.MYSTIC_STEEL_AXE);
+                        output.accept(ItemsRegister.MYSTIC_STEEL_PICKAXE);
+                        output.accept(ItemsRegister.MYSTIC_STEEL_HOE);
+                        output.accept(ItemsRegister.MYSTIC_STEEL_SHOVEL);
                         //Armor
                         output.accept(ItemsRegister.TIN_HELMET);
                         output.accept(ItemsRegister.TIN_CHESTPLATE);
@@ -162,6 +180,9 @@ public class CustomCreativeModeTabs {
                         output.accept(BlockRegister.TEST_BLOCK_DOOR);
                         output.accept(BlockRegister.TEST_BLOCK_TRAPDOOR);
                         output.accept(BlockRegister.TEST_BLOCK_WALL);
+
+                        output.accept(BlockRegister.PEDESTAL);
+
                     }).build());
     public static final Supplier<CreativeModeTab> MYSTIC_TOOLS_FOOD_TAB = CREATIVE_MODE_TAB.register("mystic_tools_foods_tab",
             () -> CreativeModeTab.builder().icon(() -> new ItemStack(ItemsRegister.CHILLI.get()))

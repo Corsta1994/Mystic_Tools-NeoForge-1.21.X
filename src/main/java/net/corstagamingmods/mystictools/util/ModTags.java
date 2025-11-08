@@ -15,6 +15,7 @@ public class ModTags {
         }
     }
     public static class Items {
+
         private static TagKey<Item> createTag(String name) {
             return ItemTags.create(ResourceLocation.fromNamespaceAndPath(MysticTools.MOD_ID, name));
         }

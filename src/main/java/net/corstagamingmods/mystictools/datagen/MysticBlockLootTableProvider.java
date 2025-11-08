@@ -25,8 +25,8 @@ import net.minecraft.world.level.storage.loot.providers.number.UniformGenerator;
 import java.util.Set;
 import java.util.function.Supplier;
 
-public class MysticlockLootTableProvider extends BlockLootSubProvider {
-    protected MysticlockLootTableProvider(HolderLookup.Provider registries) {
+public class MysticBlockLootTableProvider extends BlockLootSubProvider {
+    protected MysticBlockLootTableProvider(HolderLookup.Provider registries) {
         super(Set.of(), FeatureFlags.REGISTRY.allFlags(), registries);
     }
 
@@ -81,11 +81,9 @@ public class MysticlockLootTableProvider extends BlockLootSubProvider {
         add(BlockRegister.RED_COAL_ORE.get(),
                 block -> createMultipleDrops(BlockRegister.RED_COAL_ORE.get(), ItemsRegister.RED_COAL.get(),1,2));
         add(BlockRegister.NETHER_MYSTIC_ORE.get(),
-                block -> createMultipleDrops(BlockRegister.NETHER_MYSTIC_ORE.get(), ItemsRegister.MYSTIC_DUST.get(),1,1));
-        add(BlockRegister.NETHER_MYSTIC_ORE.get(),
-                block -> createMultipleDrops(BlockRegister.NETHER_MYSTIC_ORE.get(), ItemsRegister.MYSTIC_DUST.get(),1,1));
+                block -> createMultipleDrops(BlockRegister.NETHER_MYSTIC_ORE.get(), ItemsRegister.MYSTIC_DUST.get(),0,1));
         add(BlockRegister.END_MYSTIC_ORE.get(),
-                block -> createMultipleDrops(BlockRegister.END_MYSTIC_ORE.get(), ItemsRegister.MYSTIC_DUST.get(),1,2));
+                block -> createMultipleDrops(BlockRegister.END_MYSTIC_ORE.get(), ItemsRegister.MYSTIC_DUST.get(),0,1));
         add(BlockRegister.DEEPSLATE_TIN_ORE.get(),
                 block -> createMultipleDrops(BlockRegister.DEEPSLATE_TIN_ORE.get(), ItemsRegister.RAW_TIN.get(),1,1));
         add(BlockRegister.DEEPSLATE_RED_COAL_ORE.get(),
@@ -141,6 +139,8 @@ public class MysticlockLootTableProvider extends BlockLootSubProvider {
         add(BlockRegister.TEST_BLOCK_DOOR.get(), block -> createDoorTable(BlockRegister.TEST_BLOCK_DOOR.get()));
         add(BlockRegister.TEST_BLOCK_SLAB.get(), block -> createSlabItemTable(BlockRegister.BLOODWOOD_SLAB.get()));
 
+        //Entity Blocks
+        dropSelf(BlockRegister.PEDESTAL.get());
 
 
 

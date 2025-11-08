@@ -5,6 +5,7 @@ import net.corstagamingmods.mystictools.block.baseblocks.BaseBlock;
 import net.corstagamingmods.mystictools.block.baseblocks.BaseOreBlock;
 import net.corstagamingmods.mystictools.block.crops.*;
 import net.corstagamingmods.mystictools.block.crops.bushes.CoffeeBushBlock;
+import net.corstagamingmods.mystictools.block.custom.PedestalBlock;
 import net.corstagamingmods.mystictools.block.custom.plush.AllayPlush;
 import net.corstagamingmods.mystictools.block.custom.CustomFlammableRotatedPillarBlock;
 import net.corstagamingmods.mystictools.block.custom.plush.FoxPlush;
@@ -282,6 +283,8 @@ public abstract class BlockRegister {
             super.appendHoverText(stack, context, tooltipComponents, tooltipFlag);
         }
     });
+    //Entity Block
+    public static final DeferredBlock<Block> PEDESTAL = registerBlock("pedestal", () -> new PedestalBlock(BlockBehaviour.Properties.of().strength(2f).noOcclusion()));
     //Plush
     public static final DeferredBlock<Block> RED_FOX = registerBlock("red_fox", () -> new FoxPlush(BlockBehaviour.Properties.of().noOcclusion().noCollission().strength(1f)));
     public static final DeferredBlock<Block> SLEEPING_RED_FOX = registerBlock("sleeping_red_fox", () -> new FoxPlush(BlockBehaviour.Properties.of().noOcclusion().noCollission().strength(1f)));

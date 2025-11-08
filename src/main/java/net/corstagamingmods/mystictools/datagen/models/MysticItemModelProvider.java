@@ -102,6 +102,9 @@ public class MysticItemModelProvider extends ItemModelProvider {
         singleTexture(ItemsRegister.GOLD_DUST.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/materials/dusts/gold_dust"));
         singleTexture(ItemsRegister.COAL_DUST.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/materials/dusts/coal_dust"));
         singleTexture(ItemsRegister.CARBON_FIBER_INFUSED_STRING.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/carbon_fiber_infused_string"));
+        singleTexture(ItemsRegister.STEEL_COMPOUND.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/materials/misc/steel_compound"));
+        singleTexture(ItemsRegister.RED_STEEL_COMPOUND.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/materials/misc/red_steel_compound"));
+        singleTexture(ItemsRegister.MYSTIC_STEEL_COMPOUND.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/materials/misc/mystic_steel_compound"));
 //        //Tools
 //        singleTexture(ItemsRegister.TIN_PICKAXE.getId().getPath(), mcLoc("item/handheld"), "layer0", modLoc("item/tin_pickaxe"));
 //

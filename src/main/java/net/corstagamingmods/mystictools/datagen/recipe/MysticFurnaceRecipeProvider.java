@@ -29,6 +29,9 @@ public class MysticFurnaceRecipeProvider extends RecipeProvider implements ICond
         List<ItemLike> BRONZE_SMELTABLES = List.of(ItemsRegister.BRONZE_DUST);
         List<ItemLike> COPPER_SMELTABLES = List.of(ItemsRegister.COPPER_DUST);
         List<ItemLike> MYSTIC_DUST_SMELTABLES = List.of(ItemsRegister.MYSTIC_DUST);
+        List<ItemLike> STEEL_SMELTABLES = List.of(ItemsRegister.STEEL_COMPOUND);
+        List<ItemLike> RED_STEEL_SMELTABLES = List.of(ItemsRegister.RED_STEEL_COMPOUND);
+        List<ItemLike> MYSTIC_STEEL_SMELTABLES = List.of(ItemsRegister.MYSTIC_STEEL_COMPOUND);
 
         oreSmelting(recipeOutput, TIN_SMELTABLES, RecipeCategory.MISC, ItemsRegister.TIN_INGOT.get(), 0.25f, 200, "tin_ingot");
         oreBlasting(recipeOutput, TIN_SMELTABLES, RecipeCategory.MISC, ItemsRegister.TIN_INGOT.get(), 0.25f, 100, "tin_ingot");
@@ -38,8 +41,14 @@ public class MysticFurnaceRecipeProvider extends RecipeProvider implements ICond
         oreBlasting(recipeOutput, BRONZE_SMELTABLES, RecipeCategory.MISC, ItemsRegister.BRONZE_INGOT.get(), 0.25f, 100, "bronze_ingot");
         oreSmelting(recipeOutput, COPPER_SMELTABLES, RecipeCategory.MISC, Items.COPPER_INGOT, 0.25f, 200, "copper_ingot");
         oreBlasting(recipeOutput, COPPER_SMELTABLES, RecipeCategory.MISC, Items.COPPER_INGOT, 0.25f, 100, "copper_ingot");
-        oreSmelting(recipeOutput, MYSTIC_DUST_SMELTABLES, RecipeCategory.MISC, ItemsRegister.MYSTIC_GEM, 1f, 6400, "mystic_gem");
-        oreBlasting(recipeOutput, MYSTIC_DUST_SMELTABLES, RecipeCategory.MISC, ItemsRegister.MYSTIC_GEM, 1f, 3200, "mystic_gem");
+        oreSmelting(recipeOutput, STEEL_SMELTABLES, RecipeCategory.MISC, ItemsRegister.STEEL_INGOT, 1, 400, "steel_ingot");
+        oreBlasting(recipeOutput, STEEL_SMELTABLES, RecipeCategory.MISC, ItemsRegister.STEEL_INGOT, 1, 200, "steel_ingot");
+        oreSmelting(recipeOutput, RED_STEEL_SMELTABLES, RecipeCategory.MISC, ItemsRegister.RED_STEEL_INGOT, 5f, 6400, "red_steel_ingot");
+        oreBlasting(recipeOutput, RED_STEEL_SMELTABLES, RecipeCategory.MISC, ItemsRegister.RED_STEEL_INGOT, 5f, 3200, "red_steel_ingot");
+        oreSmelting(recipeOutput, MYSTIC_STEEL_SMELTABLES, RecipeCategory.MISC, ItemsRegister.MYSTIC_STEEL_INGOT, 100f, 204800, "mystic_steel_ingot");
+        oreBlasting(recipeOutput, MYSTIC_STEEL_SMELTABLES, RecipeCategory.MISC, ItemsRegister.MYSTIC_STEEL_INGOT, 100f, 102400, "mystic_steel_ingot");
+        oreSmelting(recipeOutput, MYSTIC_DUST_SMELTABLES, RecipeCategory.MISC, ItemsRegister.MYSTIC_GEM, 5f, 6400, "mystic_gem");
+        oreBlasting(recipeOutput, MYSTIC_DUST_SMELTABLES, RecipeCategory.MISC, ItemsRegister.MYSTIC_GEM, 5f, 3200, "mystic_gem");
     }
     protected static void oreSmelting(RecipeOutput recipeOutput, List<ItemLike> pIngredients, RecipeCategory pCategory, ItemLike pResult,
                                       float pExperience, int pCookingTIme, String pGroup) {

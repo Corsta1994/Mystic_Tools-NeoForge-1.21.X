@@ -14,6 +14,8 @@ import net.neoforged.neoforge.common.Tags;
 import net.neoforged.neoforge.common.data.BlockTagsProvider;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
 
+
+import java.lang.ref.Reference;
 import java.util.concurrent.CompletableFuture;
 
 public class MysticItemTagProvider extends ItemTagsProvider {
@@ -24,32 +26,102 @@ public class MysticItemTagProvider extends ItemTagsProvider {
 //        super(output, lookupProvider, blockTags, MysticTools.MOD_ID, existingFileHelper);
 //    }
     public static final TagKey<Item> RAW_TIN = forgeTag("raw_materials/tin");
-//    public static final TagKey<Item> INGOT_TIN = forgeTag("ingots/tin");
-//    public static final TagKey<Item> NUGGET_TIN = forgeTag("nuggets/tin");
-//    public static final TagKey<Item> DUST_TIN = forgeTag("dusts/tin");
+    public static final TagKey<Item> TIN_INGOT = forgeTag("ingots/tin");
+    public static final TagKey<Item> TIN_NUGGET = forgeTag("nuggets/tin");
+    public static final TagKey<Item> TIN_DUST = forgeTag("dusts/tin");
+
+    public static final TagKey<Item> BRONZE_INGOT = forgeTag("ingots/bronze");
+    public static final TagKey<Item> BRONZE_NUGGET = forgeTag("nuggets/bronze");
+    public static final TagKey<Item> BRONZE_DUST = forgeTag("dusts/bronze");
+
+    public static final TagKey<Item> STEEL_INGOT = forgeTag("ingots/steel");
+    public static final TagKey<Item> STEEL_NUGGET = forgeTag("nuggets/steel");
+    public static final TagKey<Item> STEEL_DUST = forgeTag("dusts/steel");
+
+    public static final TagKey<Item> RED_STEEL_INGOT = forgeTag("ingots/red_steel");
+    public static final TagKey<Item> RED_STEEL_NUGGET = forgeTag("nuggets/red_steel");
+    public static final TagKey<Item> RED_STEEL_DUST = forgeTag("dusts/red_steel");
+
+    public static final TagKey<Item> MYSTIC_STEEL_INGOT = forgeTag("ingots/mystic_steel");
+    public static final TagKey<Item> MYSTIC_STEEL_NUGGET = forgeTag("nuggets/mystic_steel");
+    public static final TagKey<Item> MYSTIC_STEEL_DUST = forgeTag("dusts/mystic_steel");
 
     public static final TagKey<Item> BOWS = forgeTag("tools/bow");
     public static final TagKey<Item> RANGED_WEAPON = forgeTag("tools/ranged_weapon");
     public static final TagKey<Item> MELEE_WEAPON = forgeTag("tools/melee_weapon");
 //    public static final TagKey<Item> STORAGEBLOCKS = forgeTag("storage_blocks");
 
+
     @Override
     protected void addTags(HolderLookup.Provider provider) {
         tag(ItemTags.SWORDS)
                 .add(ItemsRegister.TIN_SWORD.get())
-                .add(ItemsRegister.BRONZE_SWORD.get());
+                .add(ItemsRegister.BRONZE_SWORD.get())
+                .add(ItemsRegister.STEEL_SWORD.get())
+                .add(ItemsRegister.RED_STEEL_SWORD.get())
+                .add(ItemsRegister.MYSTIC_STEEL_SWORD.get());
+        tag(ItemTags.SWORD_ENCHANTABLE)
+                .add(ItemsRegister.TIN_SWORD.get())
+                .add(ItemsRegister.BRONZE_SWORD.get())
+                .add(ItemsRegister.STEEL_SWORD.get())
+                .add(ItemsRegister.RED_STEEL_SWORD.get())
+                .add(ItemsRegister.MYSTIC_STEEL_SWORD.get());
         tag(ItemTags.PICKAXES)
                 .add(ItemsRegister.TIN_PICKAXE.get())
-                .add(ItemsRegister.BRONZE_PICKAXE.get());
+                .add(ItemsRegister.BRONZE_PICKAXE.get())
+                .add(ItemsRegister.STEEL_PICKAXE.get())
+                .add(ItemsRegister.RED_STEEL_PICKAXE.get())
+                .add(ItemsRegister.MYSTIC_STEEL_PICKAXE.get());
         tag(ItemTags.AXES)
                 .add(ItemsRegister.TIN_AXE.get())
-                .add(ItemsRegister.BRONZE_AXE.get());
-        tag(ItemTags.SHOVELS)
-                .add(ItemsRegister.TIN_SHOVEL.get())
-                .add(ItemsRegister.BRONZE_SHOVEL.get());
+                .add(ItemsRegister.BRONZE_AXE.get())
+                .add(ItemsRegister.STEEL_AXE.get())
+                .add(ItemsRegister.RED_STEEL_AXE.get())
+                .add(ItemsRegister.MYSTIC_STEEL_AXE.get());
         tag(ItemTags.HOES)
                 .add(ItemsRegister.TIN_HOE.get())
-                .add(ItemsRegister.BRONZE_HOE.get());
+                .add(ItemsRegister.BRONZE_HOE.get())
+                .add(ItemsRegister.STEEL_HOE.get())
+                .add(ItemsRegister.RED_STEEL_HOE.get())
+                .add(ItemsRegister.MYSTIC_STEEL_HOE.get());
+        tag(ItemTags.SHOVELS)
+                .add(ItemsRegister.TIN_SHOVEL.get())
+                .add(ItemsRegister.BRONZE_SHOVEL.get())
+                .add(ItemsRegister.STEEL_SHOVEL.get())
+                .add(ItemsRegister.RED_STEEL_SHOVEL.get())
+                .add(ItemsRegister.MYSTIC_STEEL_SHOVEL.get());
+        tag(ItemTags.MINING_ENCHANTABLE)
+                .add(ItemsRegister.TIN_SHOVEL.get())
+                .add(ItemsRegister.BRONZE_SHOVEL.get())
+                .add(ItemsRegister.STEEL_SHOVEL.get())
+                .add(ItemsRegister.RED_STEEL_SHOVEL.get())
+                .add(ItemsRegister.MYSTIC_STEEL_SHOVEL.get())
+                .add(ItemsRegister.TIN_AXE.get())
+                .add(ItemsRegister.BRONZE_AXE.get())
+                .add(ItemsRegister.STEEL_AXE.get())
+                .add(ItemsRegister.RED_STEEL_AXE.get())
+                .add(ItemsRegister.MYSTIC_STEEL_AXE.get())
+                .add(ItemsRegister.TIN_PICKAXE.get())
+                .add(ItemsRegister.BRONZE_PICKAXE.get())
+                .add(ItemsRegister.STEEL_PICKAXE.get())
+                .add(ItemsRegister.RED_STEEL_PICKAXE.get())
+                .add(ItemsRegister.MYSTIC_STEEL_PICKAXE.get());
+        tag(ItemTags.MINING_LOOT_ENCHANTABLE)
+                .add(ItemsRegister.TIN_SHOVEL.get())
+                .add(ItemsRegister.BRONZE_SHOVEL.get())
+                .add(ItemsRegister.STEEL_SHOVEL.get())
+                .add(ItemsRegister.RED_STEEL_SHOVEL.get())
+                .add(ItemsRegister.MYSTIC_STEEL_SHOVEL.get())
+                .add(ItemsRegister.TIN_AXE.get())
+                .add(ItemsRegister.BRONZE_AXE.get())
+                .add(ItemsRegister.STEEL_AXE.get())
+                .add(ItemsRegister.RED_STEEL_AXE.get())
+                .add(ItemsRegister.MYSTIC_STEEL_AXE.get())
+                .add(ItemsRegister.TIN_PICKAXE.get())
+                .add(ItemsRegister.BRONZE_PICKAXE.get())
+                .add(ItemsRegister.STEEL_PICKAXE.get())
+                .add(ItemsRegister.RED_STEEL_PICKAXE.get())
+                .add(ItemsRegister.MYSTIC_STEEL_PICKAXE.get());
         tag(Tags.Items.RAW_MATERIALS)
                 .add(ItemsRegister.RAW_TIN.get());
         tag(Tags.Items.DUSTS)
@@ -109,7 +181,13 @@ public class MysticItemTagProvider extends ItemTagsProvider {
                 .add(ItemsRegister.TIN_SWORD.get())
                 .add(ItemsRegister.TIN_AXE.get())
                 .add(ItemsRegister.BRONZE_SWORD.get())
-                .add(ItemsRegister.BRONZE_AXE.get());
+                .add(ItemsRegister.BRONZE_AXE.get())
+                .add(ItemsRegister.STEEL_SWORD.get())
+                .add(ItemsRegister.STEEL_AXE.get())
+                .add(ItemsRegister.RED_STEEL_SWORD.get())
+                .add(ItemsRegister.RED_STEEL_AXE.get())
+                .add(ItemsRegister.MYSTIC_STEEL_SWORD.get())
+                .add(ItemsRegister.MYSTIC_STEEL_AXE.get());
         tag(RAW_TIN)
                 .add(ItemsRegister.RAW_TIN.get());
 //        tag(INGOT_TIN)

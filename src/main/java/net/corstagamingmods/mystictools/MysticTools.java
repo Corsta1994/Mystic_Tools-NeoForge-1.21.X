@@ -1,14 +1,22 @@
 package net.corstagamingmods.mystictools;
 
+import net.corstagamingmods.mystictools.block.entity.CustomBlockEntities;
+import net.corstagamingmods.mystictools.block.entity.renderer.PedestalBlockEntityRenderer;
 import net.corstagamingmods.mystictools.enchantment.CustomEnchantmentEffects;
 import net.corstagamingmods.mystictools.block.BlockRegister;
-import net.corstagamingmods.mystictools.loot.CustomItemModifier;
 import net.corstagamingmods.mystictools.loot.CustomLootModifier;
+import net.corstagamingmods.mystictools.screen.CustomMenuTypes;
+import net.corstagamingmods.mystictools.screen.custom.PedestalScreen;
 import net.corstagamingmods.mystictools.util.CustomCreativeModeTabs;
 import net.corstagamingmods.mystictools.item.ItemsRegister;
 import net.corstagamingmods.mystictools.sound.ThePartyNextDoorSounds;
+import net.corstagamingmods.mystictools.util.ModItemProperties;
 import net.minecraft.world.item.CreativeModeTabs;
+import net.neoforged.api.distmarker.Dist;
+import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
+import net.neoforged.neoforge.client.event.EntityRenderersEvent;
+import net.neoforged.neoforge.client.event.RegisterMenuScreensEvent;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
@@ -51,6 +59,8 @@ public class MysticTools {
         CustomCreativeModeTabs.register(modEventBus);
         CustomEnchantmentEffects.register(modEventBus);
         CustomLootModifier.register(modEventBus);
+        CustomBlockEntities.register(modEventBus);
+        CustomMenuTypes.register(modEventBus);
 
         // Register our mod's ModConfigSpec so that FML can create and load the config file for us
         modContainer.registerConfig(ModConfig.Type.COMMON, Config.SPEC);
@@ -79,6 +89,21 @@ public class MysticTools {
         if
         (event.getTabKey() == CreativeModeTabs.FOOD_AND_DRINKS){
 
+        }
+    }
+    @EventBusSubscriber(modid = MOD_ID, value = Dist.CLIENT)
+    public static class ClientModEvents {
+        @SubscribeEvent
+        public static void onClientSetup(FMLClientSetupEvent event) {
+            ModItemProperties.addCustomItemProperties();
+        }
+        @SubscribeEvent
+        public static void registerBER(EntityRenderersEvent.RegisterRenderers event) {
+            event.registerBlockEntityRenderer(CustomBlockEntities.PEDESTAL_BE.get(), PedestalBlockEntityRenderer::new);
+        }
+        @SubscribeEvent
+        public static void registerScreens(RegisterMenuScreensEvent event) {
+            event.register(CustomMenuTypes.PEDESTAL_MENU.get(), PedestalScreen::new);
         }
     }
 

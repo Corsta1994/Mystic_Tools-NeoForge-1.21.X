@@ -19,18 +19,36 @@ import net.corstagamingmods.mystictools.item.materials.nuggets.TinNuggetItem;
 import net.corstagamingmods.mystictools.item.materials.rare.MysticDustItem;
 import net.corstagamingmods.mystictools.item.materials.rare.MysticGemItem;
 import net.corstagamingmods.mystictools.item.materials.rare.RedCoalItem;
+import net.corstagamingmods.mystictools.item.materials.raw.MysticSteelCompoundItem;
 import net.corstagamingmods.mystictools.item.materials.raw.RawTinItem;
+import net.corstagamingmods.mystictools.item.materials.raw.RedSteelCompoundItem;
+import net.corstagamingmods.mystictools.item.materials.raw.SteelCompoundItem;
 import net.corstagamingmods.mystictools.item.music_discs.ThePartyNextDoorDisc;
 import net.corstagamingmods.mystictools.item.tools.bronze.BronzeAxeItem;
 import net.corstagamingmods.mystictools.item.tools.bronze.BronzeHoeItem;
 import net.corstagamingmods.mystictools.item.tools.bronze.BronzePickaxeItem;
 import net.corstagamingmods.mystictools.item.tools.bronze.BronzeShovelItem;
+import net.corstagamingmods.mystictools.item.tools.mystic_steel.MysticSteelAxeItem;
+import net.corstagamingmods.mystictools.item.tools.mystic_steel.MysticSteelHoeItem;
+import net.corstagamingmods.mystictools.item.tools.mystic_steel.MysticSteelPickaxeItem;
+import net.corstagamingmods.mystictools.item.tools.mystic_steel.MysticSteelShovelItem;
+import net.corstagamingmods.mystictools.item.tools.red_steel.RedSteelAxeItem;
+import net.corstagamingmods.mystictools.item.tools.red_steel.RedSteelHoeItem;
+import net.corstagamingmods.mystictools.item.tools.red_steel.RedSteelPickaxeItem;
+import net.corstagamingmods.mystictools.item.tools.red_steel.RedSteelShovelItem;
+import net.corstagamingmods.mystictools.item.tools.steel.SteelAxeItem;
+import net.corstagamingmods.mystictools.item.tools.steel.SteelHoeItem;
+import net.corstagamingmods.mystictools.item.tools.steel.SteelPickaxeItem;
+import net.corstagamingmods.mystictools.item.tools.steel.SteelShovelItem;
 import net.corstagamingmods.mystictools.item.tools.tin.TinAxeItem;
 import net.corstagamingmods.mystictools.item.tools.tin.TinHoeItem;
 import net.corstagamingmods.mystictools.item.tools.tin.TinPickaxeItem;
 import net.corstagamingmods.mystictools.item.tools.tin.TinShovelItem;
 import net.corstagamingmods.mystictools.item.weapons.bronze.BronzeSwordItem;
+import net.corstagamingmods.mystictools.item.weapons.mystic_steel.MysticSteelSwordItem;
 import net.corstagamingmods.mystictools.item.weapons.ranged.ReinforcedBowItem;
+import net.corstagamingmods.mystictools.item.weapons.red_steel.RedSteelSwordItem;
+import net.corstagamingmods.mystictools.item.weapons.steel.SteelSwordItem;
 import net.corstagamingmods.mystictools.item.weapons.tin.*;
 import net.minecraft.network.chat.Component;
 import net.minecraft.resources.ResourceLocation;
@@ -68,33 +86,44 @@ public class ItemsRegister {
     public static final DeferredItem<Item> RED_STEEL_INGOT = ITEMS.register("red_steel_ingot", RedSteelIngotItem::new);
     public static final DeferredItem<Item> COAL_DUST = ITEMS.register("coal_dust", CoalDustItem::new);
     public static final DeferredItem<Item> RED_COAL_DUST = ITEMS.register("red_coal_dust", RedCoalDustItem::new);
+    public static final DeferredItem<Item> STEEL_COMPOUND = ITEMS.register("steel_compound", SteelCompoundItem::new);
+    public static final DeferredItem<Item> RED_STEEL_COMPOUND = ITEMS.register("red_steel_compound", RedSteelCompoundItem::new);
+    public static final DeferredItem<Item> MYSTIC_STEEL_COMPOUND = ITEMS.register("mystic_steel_compound", MysticSteelCompoundItem::new);
     //Music
     public static final DeferredItem<Item> THE_PARTY_NEXT_DOOR_MUSIC_DISC = ITEMS.register("the_party_next_door_music_disc", ThePartyNextDoorDisc::new);
 
     //Tools and Weapons
-//    public static final DeferredItem<SwordItem> TIN_SWORD = ITEMS.register("tin_sword", TinSwordItem::new);
-//    public static final DeferredItem<PickaxeItem> TIN_PICKAXE = ITEMS.register("tin_pickaxe", TinPickaxeItem::new);
-//    public static final DeferredItem<ShovelItem> TIN_SHOVEL = ITEMS.register("tin_shovel", TinShovelItem::new);
-//    public static final DeferredItem<AxeItem> TIN_AXE = ITEMS.register("tin_axe", TinAxeItem::new);
-//    public static final DeferredItem<Item> TIN_HOE = ITEMS.register("tin_hoe", TinHoeItem::new);
-//    public static final DeferredItem<Item> REINFORCED_BOW = ITEMS.register("reinforced_bow", ReinforcedBowItem::new); //Currently Broken
-//    public static final DeferredItem<SwordItem> BRONZE_SWORD = ITEMS.register("bronze_sword", BronzeSwordItem::new);
-//    public static final DeferredItem<PickaxeItem> BRONZE_PICKAXE = ITEMS.register("bronze_pickaxe", BronzePickaxeItem::new);
-//    public static final DeferredItem<ShovelItem> BRONZE_SHOVEL = ITEMS.register("bronze_shovel", BronzeShovelItem::new);
-//    public static final DeferredItem<AxeItem> BRONZE_AXE = ITEMS.register("bronze_axe", BronzeAxeItem::new);
-//    public static final DeferredItem<Item> BRONZE_HOE = ITEMS.register("bronze_hoe", BronzeHoeItem::new);
+    public static final DeferredItem<Item> REINFORCED_BOW = BOWS.register("reinforced_bow", ReinforcedBowItem::new); //Currently Broken
+
     public static final DeferredItem<Item> TIN_SWORD = TOOLS.register("tin_sword", TinSwordItem::new);
     public static final DeferredItem<Item> TIN_PICKAXE = TOOLS.register("tin_pickaxe", TinPickaxeItem::new);
     public static final DeferredItem<Item> TIN_SHOVEL = TOOLS.register("tin_shovel", TinShovelItem::new);
     public static final DeferredItem<Item> TIN_AXE = TOOLS.register("tin_axe", TinAxeItem::new);
     public static final DeferredItem<Item> TIN_HOE = TOOLS.register("tin_hoe", TinHoeItem::new);
-    public static final DeferredItem<Item> REINFORCED_BOW = BOWS.register("reinforced_bow", ReinforcedBowItem::new); //Currently Broken
+
     public static final DeferredItem<Item> BRONZE_SWORD = TOOLS.register("bronze_sword", BronzeSwordItem::new);
     public static final DeferredItem<Item> BRONZE_PICKAXE = TOOLS.register("bronze_pickaxe", BronzePickaxeItem::new);
     public static final DeferredItem<Item> BRONZE_SHOVEL = TOOLS.register("bronze_shovel", BronzeShovelItem::new);
     public static final DeferredItem<Item> BRONZE_AXE = TOOLS.register("bronze_axe", BronzeAxeItem::new);
     public static final DeferredItem<Item> BRONZE_HOE = TOOLS.register("bronze_hoe", BronzeHoeItem::new);
 
+    public static final DeferredItem<Item> STEEL_SWORD = TOOLS.register("steel_sword", SteelSwordItem::new);
+    public static final DeferredItem<Item> STEEL_PICKAXE = TOOLS.register("steel_pickaxe", SteelPickaxeItem::new);
+    public static final DeferredItem<Item> STEEL_SHOVEL = TOOLS.register("steel_shovel", SteelShovelItem::new);
+    public static final DeferredItem<Item> STEEL_AXE = TOOLS.register("steel_axe", SteelAxeItem::new);
+    public static final DeferredItem<Item> STEEL_HOE = TOOLS.register("steel_hoe", SteelHoeItem::new);
+
+    public static final DeferredItem<Item> RED_STEEL_SWORD = TOOLS.register("red_steel_sword", RedSteelSwordItem::new);
+    public static final DeferredItem<Item> RED_STEEL_PICKAXE = TOOLS.register("red_steel_pickaxe", RedSteelPickaxeItem::new);
+    public static final DeferredItem<Item> RED_STEEL_SHOVEL = TOOLS.register("red_steel_shovel", RedSteelShovelItem::new);
+    public static final DeferredItem<Item> RED_STEEL_AXE = TOOLS.register("red_steel_axe", RedSteelAxeItem::new);
+    public static final DeferredItem<Item> RED_STEEL_HOE = TOOLS.register("red_steel_hoe", RedSteelHoeItem::new);
+
+    public static final DeferredItem<Item> MYSTIC_STEEL_SWORD = TOOLS.register("mystic_steel_sword", MysticSteelSwordItem::new);
+    public static final DeferredItem<Item> MYSTIC_STEEL_PICKAXE = TOOLS.register("mystic_steel_pickaxe", MysticSteelPickaxeItem::new);
+    public static final DeferredItem<Item> MYSTIC_STEEL_SHOVEL = TOOLS.register("mystic_steel_shovel", MysticSteelShovelItem::new);
+    public static final DeferredItem<Item> MYSTIC_STEEL_AXE = TOOLS.register("mystic_steel_axe", MysticSteelAxeItem::new);
+    public static final DeferredItem<Item> MYSTIC_STEEL_HOE = TOOLS.register("mystic_steel_hoe", MysticSteelHoeItem::new);
     //Armor
     public static final DeferredItem<ArmorItem> TIN_HELMET =ITEMS.register("tin_helmet", TinHelmetItem::new);
     public static final DeferredItem<ArmorItem> TIN_CHESTPLATE =ITEMS.register("tin_chestplate", TinChestplateItem::new);

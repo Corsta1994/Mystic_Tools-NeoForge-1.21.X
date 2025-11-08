@@ -1,0 +1,14 @@
+In IntelliJ on right hand side, click gradle
+Open Tasks
+Open Build
+Double Click Build
+
+Jar location in folder
+Build -> libs -> "File"
+
+"Cannot resolve symbol" error
+Solution = Invalidate caches and restart
+Go to File | Invalidate Caches
+Check the first three boxes
+Click Invalidate & Restart
+Wait for indexing to finish, ensuring that no tasks are running in the status bar at the bottom

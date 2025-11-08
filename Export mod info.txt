@@ -1,7 +1,0 @@
-In IntelliJ on right hand side, click gradle
-Open Tasks
-Open Build
-Double Click Build
-
-Jar location in folder
-Build -> libs -> "File"

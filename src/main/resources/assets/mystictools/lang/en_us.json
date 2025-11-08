@@ -96,6 +96,9 @@
   "item.mystictools.enchanted_mystic_apple": "Enchanted Mystic Apple",
   "item.mystictools.mystic_apple": "Mystic Apple",
   "item.mystictools.coffee_bean_seeds": "Coffee Bean Seeds",
+  "item.mystictools.steel_compound": "Steel Compound",
+  "item.mystictools.red_steel_compound": "Steel Compound",
+  "item.mystictools.mystic_steel_compound": "Steel Compound",
 
   "painting.mystictools.fox.title": "Cute Lil Fox",
   "painting.mystictools.fox.author": "CorstaGaming",
@@ -205,6 +208,8 @@
   "block.mystictools.test_block_door": "Test Block Door",
   "block.mystictools.test_block_trapdoor": "Test Block Trapdoor",
   "block.mystictools.test_block_wall": "Test Block Wall",
+
+  "block.mystictools.pedestal": "Pedestal",
 
   "creativetab.mystictools.mystic_tools_items": "Mystic Tools Items",
   "creativetab.mystictools.mystic_tools_foods": "Mystic Tools Foods",

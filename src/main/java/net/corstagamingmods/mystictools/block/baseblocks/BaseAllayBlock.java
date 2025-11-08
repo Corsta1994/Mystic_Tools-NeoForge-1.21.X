@@ -20,6 +20,7 @@ public class BaseAllayBlock extends HorizontalDirectionalBlock {
        super(properties);
     }
 
+
     @Override
     protected VoxelShape getShape(BlockState state, BlockGetter level, BlockPos pos, CollisionContext context) {
         return SHAPE;
