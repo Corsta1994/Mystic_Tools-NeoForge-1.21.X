@@ -9,6 +9,6 @@ public class MysticSteelSwordItem extends SwordItem {
 
     public MysticSteelSwordItem() {
         super(MysticMythicToolTiers.MYSTIC_STEEL, new Properties()
-                .attributes(SwordItem.createAttributes(MysticMythicToolTiers.MYSTIC_STEEL, 3,-2.4f)).component(DataComponents.UNBREAKABLE, new Unbreakable(false)));
+                .attributes(SwordItem.createAttributes(MysticMythicToolTiers.MYSTIC_STEEL, 23,-2.0f)).fireResistant());
     }
 }

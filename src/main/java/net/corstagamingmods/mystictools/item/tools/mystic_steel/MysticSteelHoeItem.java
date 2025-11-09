@@ -8,6 +8,6 @@ import net.minecraft.world.item.component.Unbreakable;
 public class MysticSteelHoeItem extends HoeItem {
     public MysticSteelHoeItem() {
         super(MysticMythicToolTiers.MYSTIC_STEEL, new Properties()
-                .attributes(HoeItem.createAttributes(MysticMythicToolTiers.MYSTIC_STEEL, 5,-3.1f)).component(DataComponents.UNBREAKABLE, new Unbreakable(false)));
+                .attributes(HoeItem.createAttributes(MysticMythicToolTiers.MYSTIC_STEEL, 12,-1.0f)));
     }
 }

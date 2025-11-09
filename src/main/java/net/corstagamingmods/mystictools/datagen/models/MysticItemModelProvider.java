@@ -54,12 +54,19 @@ public class MysticItemModelProvider extends ItemModelProvider {
         withExistingParent(BlockRegister.DEEPSLATE_RED_COAL_ORE.getId().getPath(), modLoc("block/deepslate_red_coal_ore"));
         withExistingParent(BlockRegister.NETHER_MYSTIC_ORE.getId().getPath(), modLoc("block/nether_mystic_ore"));
         withExistingParent(BlockRegister.END_MYSTIC_ORE.getId().getPath(), modLoc("block/end_mystic_ore"));
+        withExistingParent(BlockRegister.EXPERIENCE_ORE.getId().getPath(), modLoc("block/experience_ore"));
+        withExistingParent(BlockRegister.DEEPSLATE_EXPERIENCE_ORE.getId().getPath(), modLoc("block/deepslate_experience_ore"));
+        withExistingParent(BlockRegister.NETHER_EXPERIENCE_ORE.getId().getPath(), modLoc("block/nether_experience_ore"));
+        withExistingParent(BlockRegister.END_EXPERIENCE_ORE.getId().getPath(), modLoc("block/end_experience_ore"));
         //Block
         withExistingParent(BlockRegister.RAW_TIN_BLOCK.getId().getPath(), modLoc("block/raw_tin_block"));
         withExistingParent(BlockRegister.TIN_BLOCK.getId().getPath(), modLoc("block/tin_block"));
         withExistingParent(BlockRegister.BRONZE_BLOCK.getId().getPath(), modLoc("block/bronze_block"));
         withExistingParent(BlockRegister.RED_COAL_BLOCK.getId().getPath(), modLoc("block/red_coal_block"));
         withExistingParent(BlockRegister.TEST_BLOCK.getId().getPath(), modLoc("block/test_block"));
+        withExistingParent(BlockRegister.STEEL_BLOCK.getId().getPath(), modLoc("block/steel_block"));
+        withExistingParent(BlockRegister.RED_STEEL_BLOCK.getId().getPath(), modLoc("block/red_steel_block"));
+        withExistingParent(BlockRegister.MYSTIC_STEEL_BLOCK.getId().getPath(), modLoc("block/mystic_steel_block"));
 
         buttonItem(BlockRegister.BLOODWOOD_BUTTON, BlockRegister.BLOODWOOD_PLANKS);
         buttonItem(BlockRegister.BOW_ELDER_BUTTON, BlockRegister.BOW_ELDER_PLANKS);
@@ -105,11 +112,12 @@ public class MysticItemModelProvider extends ItemModelProvider {
         singleTexture(ItemsRegister.STEEL_COMPOUND.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/materials/misc/steel_compound"));
         singleTexture(ItemsRegister.RED_STEEL_COMPOUND.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/materials/misc/red_steel_compound"));
         singleTexture(ItemsRegister.MYSTIC_STEEL_COMPOUND.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/materials/misc/mystic_steel_compound"));
-//        //Tools
-//        singleTexture(ItemsRegister.TIN_PICKAXE.getId().getPath(), mcLoc("item/handheld"), "layer0", modLoc("item/tin_pickaxe"));
-//
-//        //Weapons
-//        singleTexture(ItemsRegister.TIN_SWORD.getId().getPath(), mcLoc("item/handheld"), "layer0", modLoc("item/tin_sword"));
+        singleTexture(ItemsRegister.STEEL_DUST.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/materials/dusts/steel_dust"));
+        singleTexture(ItemsRegister.RED_STEEL_DUST.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/materials/dusts/red_steel_dust"));
+        singleTexture(ItemsRegister.MYSTIC_STEEL_DUST.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/materials/dusts/mystic_steel_dust"));
+        singleTexture(ItemsRegister.STEEL_NUGGET.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/materials/nuggets/steel_nugget"));
+        singleTexture(ItemsRegister.RED_STEEL_NUGGET.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/materials/nuggets/red_steel_nugget"));
+        singleTexture(ItemsRegister.MYSTIC_STEEL_NUGGET.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/materials/nuggets/mystic_steel_nugget"));
         //Armor
         singleTexture(ItemsRegister.MYSTIC_SMITHING_TEMPLATE.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/armors/mystic_armor_trim_smithing_template"));
 
@@ -127,6 +135,7 @@ public class MysticItemModelProvider extends ItemModelProvider {
         singleTexture(ItemsRegister.COFFEE_BEAN.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/foods/coffee_bean"));
         singleTexture(ItemsRegister.COOKED_CHICKEN_BREAST.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/foods/cooked_chicken_breast"));
         singleTexture(ItemsRegister.CORN.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/foods/corn"));
+        singleTexture(ItemsRegister.ENCHANTED_MYSTIC_APPLE.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/foods/enchanted_mystic_apple"));
         singleTexture(ItemsRegister.FLOUR.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/foods/flour"));
         singleTexture(ItemsRegister.FRIES.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/foods/fries"));
         singleTexture(ItemsRegister.HAM.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/foods/ham"));
@@ -143,6 +152,8 @@ public class MysticItemModelProvider extends ItemModelProvider {
         singleTexture(ItemsRegister.HARD_TACO.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/foods/hard_taco"));
         singleTexture(ItemsRegister.MAYO.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/foods/mayo"));
         singleTexture(ItemsRegister.MINECRAFT_DEW.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/foods/minecraft_dew"));
+        singleTexture(ItemsRegister.MYSTIC_APPLE.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/foods/mystic_apple"));
+        singleTexture(ItemsRegister.MYSTIC_CARROT.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/foods/mystic_carrot"));
         singleTexture(ItemsRegister.ORANGE.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/foods/orange"));
         singleTexture(ItemsRegister.PASTA.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/foods/pasta"));
         singleTexture(ItemsRegister.PEPPER.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/foods/pepper"));
@@ -159,8 +170,6 @@ public class MysticItemModelProvider extends ItemModelProvider {
         singleTexture(ItemsRegister.TACO_SHELL.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/foods/taco_shell"));
         singleTexture(ItemsRegister.TOMATO.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/foods/tomato"));
         singleTexture(ItemsRegister.TORTILLA.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/foods/tortilla"));
-        singleTexture(ItemsRegister.MYSTIC_APPLE.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/foods/mystic_apple"));
-        singleTexture(ItemsRegister.ENCHANTED_MYSTIC_APPLE.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/foods/enchanted_mystic_apple"));
 
         //Kitchenware
         singleTexture(ItemsRegister.MIXING_BOWL.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/mixing_bowl"));
@@ -192,6 +201,22 @@ public class MysticItemModelProvider extends ItemModelProvider {
         trimmedArmorItem(ItemsRegister.BRONZE_CHESTPLATE);
         trimmedArmorItem(ItemsRegister.BRONZE_LEGGINGS);
         trimmedArmorItem(ItemsRegister.BRONZE_BOOTS);
+        trimmedArmorItem(ItemsRegister.STEEL_HELMET);
+        trimmedArmorItem(ItemsRegister.STEEL_CHESTPLATE);
+        trimmedArmorItem(ItemsRegister.STEEL_LEGGINGS);
+        trimmedArmorItem(ItemsRegister.STEEL_BOOTS);
+        trimmedArmorItem(ItemsRegister.RED_STEEL_HELMET);
+        trimmedArmorItem(ItemsRegister.RED_STEEL_CHESTPLATE);
+        trimmedArmorItem(ItemsRegister.RED_STEEL_LEGGINGS);
+        trimmedArmorItem(ItemsRegister.RED_STEEL_BOOTS);
+        trimmedArmorItem(ItemsRegister.MYSTIC_STEEL_HELMET);
+        trimmedArmorItem(ItemsRegister.MYSTIC_STEEL_CHESTPLATE);
+        trimmedArmorItem(ItemsRegister.MYSTIC_STEEL_LEGGINGS);
+        trimmedArmorItem(ItemsRegister.MYSTIC_STEEL_BOOTS);
+        trimmedArmorItem(ItemsRegister.MYTHIC_MYSTIC_HELMET);
+        trimmedArmorItem(ItemsRegister.MYTHIC_MYSTIC_CHESTPLATE);
+        trimmedArmorItem(ItemsRegister.MYTHIC_MYSTIC_LEGGINGS);
+        trimmedArmorItem(ItemsRegister.MYTHIC_MYSTIC_BOOTS);
 
         saplingItem(BlockRegister.BLOODWOOD_SAPLING);
         saplingItem(BlockRegister.BOW_ELDER_SAPLING);

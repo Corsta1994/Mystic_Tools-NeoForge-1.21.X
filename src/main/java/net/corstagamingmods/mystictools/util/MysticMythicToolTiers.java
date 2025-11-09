@@ -17,8 +17,9 @@ public class MysticMythicToolTiers implements Tier {
         private float speed;
         private int uses;
 
-    public static final MysticMythicToolTiers RED_STEEL = createTier(MysticTagRegister.INCORRECT_FOR_RED_STEEL_TOOL, 35.0F, 9001,  65.0F, 200, () -> Ingredient.of(MysticItemTagProvider.RED_STEEL_INGOT));
-    public static final MysticMythicToolTiers MYSTIC_STEEL = createTier(MysticTagRegister.INCORRECT_FOR_MYSTIC_STEEL_TOOL, 35.0F, 9001,  65.0F, 200, () -> Ingredient.of(MysticItemTagProvider.MYSTIC_STEEL_INGOT));
+    public static final MysticMythicToolTiers RED_STEEL = createTier(MysticTagRegister.INCORRECT_FOR_RED_STEEL_TOOL, 12.0F, 9001,  0.0F, 20, () -> Ingredient.of(MysticItemTagProvider.MYSTIC_STEEL_INGOT));
+    public static final MysticMythicToolTiers MYSTIC_STEEL = createTier(MysticTagRegister.INCORRECT_FOR_MYSTIC_STEEL_TOOL, 15.0F, 9001,  0.0F, 50, () -> Ingredient.of(MysticItemTagProvider.MYSTIC_STEEL_INGOT));
+    public static final MysticMythicToolTiers MYTHIC = createTier(MysticTagRegister.INCORRECT_FOR_MYTHIC_TOOL, 20.0F, 9001,  0.0F, 200, () -> Ingredient.of(MysticItemTagProvider.MYTHIC_CRYSTAL));
     public MysticMythicToolTiers(TagKey<Block> incorrectBlocksForDrops, float speed, int uses, float attackBonus, int enchantmentValue, Supplier<Ingredient> repairIngredient) {
         this.attackBonus = attackBonus;
         this.enchantmentValue = enchantmentValue;

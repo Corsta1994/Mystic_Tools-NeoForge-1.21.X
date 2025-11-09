@@ -1,11 +1,11 @@
 package net.corstagamingmods.mystictools.item.tools.bronze;
 
-import net.corstagamingmods.mystictools.util.BasicToolTIers;
+import net.corstagamingmods.mystictools.util.MysticBasicToolTIers;
 import net.minecraft.world.item.HoeItem;
 
 public class BronzeHoeItem extends HoeItem {
     public BronzeHoeItem() {
-        super(BasicToolTIers.BRONZE, new Properties()
-                .attributes(HoeItem.createAttributes(BasicToolTIers.BRONZE, -2,-1f)));
+        super(MysticBasicToolTIers.BRONZE, new Properties()
+                .attributes(HoeItem.createAttributes(MysticBasicToolTIers.BRONZE, -3,-1f)));
     }
 }

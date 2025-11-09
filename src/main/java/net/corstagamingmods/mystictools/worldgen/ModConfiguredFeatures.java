@@ -25,10 +25,17 @@ import net.minecraft.world.level.levelgen.structure.templatesystem.TagMatchTest;
 import java.util.List;
 
 public class ModConfiguredFeatures {
-    public static ResourceKey<ConfiguredFeature<?, ?>> OVERWORLD_TIN_ORE_KEY = registerKey("overworld_tin_ore");
-    public static ResourceKey<ConfiguredFeature<?, ?>> OVERWORLD_RED_COAL_ORE_KEY = registerKey("overworld_red_coal_ore");
-    public static ResourceKey<ConfiguredFeature<?, ?>> NETHER_MYSTIC_ORE_KEY = registerKey("nether_mystic_ore");
-    public static ResourceKey<ConfiguredFeature<?, ?>> END_MYSTIC_ORE_KEY = registerKey("end_mystic_ore");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> OVERWORLD_TIN_ORE_KEY = registerKey("tin_ore");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> OVERWORLD_RED_COAL_ORE_KEY = registerKey("red_coal_ore");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> OVERWORLD_EXPERIENCE_ORE_KEY = registerKey("experience_ore");
+
+    public static final ResourceKey<ConfiguredFeature<?, ?>> NETHER_MYSTIC_ORE_KEY = registerKey("nether_mystic_ore");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> END_MYSTIC_ORE_KEY = registerKey("end_mystic_ore");
+
+    public static final ResourceKey<ConfiguredFeature<?, ?>> NETHER_EXPERIENCE_ORE_KEY = registerKey("nether_experience_ore");
+    public static final ResourceKey<ConfiguredFeature<?, ?>> END_EXPERIENCE_ORE_KEY = registerKey("end_experience_ore");
+
+
 
     public static final ResourceKey<ConfiguredFeature<?, ?>> BLOODWOOD_KEY = registerKey("bloodwood");
     public static final ResourceKey<ConfiguredFeature<?, ?>> BOW_ELDER_KEY = registerKey("bow_elder");
@@ -45,21 +52,25 @@ public class ModConfiguredFeatures {
 
         List<OreConfiguration.TargetBlockState> overworldTinOres = List.of(
                 OreConfiguration.target(stoneReplaceables, BlockRegister.TIN_ORE.get().defaultBlockState()),
-                OreConfiguration.target(deepslateReplaceables, BlockRegister.DEEPSLATE_TIN_ORE.get().defaultBlockState())
-        );
-
+                OreConfiguration.target(deepslateReplaceables, BlockRegister.DEEPSLATE_TIN_ORE.get().defaultBlockState()));
         List<OreConfiguration.TargetBlockState> overworldRedCoalOres = List.of(
                 OreConfiguration.target(stoneReplaceables, BlockRegister.RED_COAL_ORE.get().defaultBlockState()),
-                OreConfiguration.target(deepslateReplaceables, BlockRegister.DEEPSLATE_RED_COAL_ORE.get().defaultBlockState())
-        );
+                OreConfiguration.target(deepslateReplaceables, BlockRegister.DEEPSLATE_RED_COAL_ORE.get().defaultBlockState()));
+        List<OreConfiguration.TargetBlockState> overworldExperienceOres = List.of(
+                OreConfiguration.target(stoneReplaceables, BlockRegister.EXPERIENCE_ORE.get().defaultBlockState()),
+                OreConfiguration.target(deepslateReplaceables, BlockRegister.DEEPSLATE_EXPERIENCE_ORE.get().defaultBlockState()));
 
         register(context, OVERWORLD_TIN_ORE_KEY, Feature.ORE, new OreConfiguration(overworldTinOres, 9));
-        register(context, OVERWORLD_RED_COAL_ORE_KEY, Feature.ORE, new OreConfiguration(overworldRedCoalOres, 3));
+        register(context, OVERWORLD_RED_COAL_ORE_KEY, Feature.ORE, new OreConfiguration(overworldRedCoalOres, 5));
+        register(context, OVERWORLD_EXPERIENCE_ORE_KEY, Feature.ORE, new OreConfiguration(overworldExperienceOres, 3));
+        register(context, NETHER_EXPERIENCE_ORE_KEY, Feature.ORE, new OreConfiguration(netherrackReplaceables,
+                BlockRegister.NETHER_EXPERIENCE_ORE.get().defaultBlockState(), 3));
+        register(context, END_EXPERIENCE_ORE_KEY, Feature.ORE, new OreConfiguration(endReplaceables,
+                BlockRegister.END_EXPERIENCE_ORE.get().defaultBlockState(), 3));
         register(context, NETHER_MYSTIC_ORE_KEY, Feature.ORE, new OreConfiguration(netherrackReplaceables,
-                BlockRegister.NETHER_MYSTIC_ORE.get().defaultBlockState(),3));
-
+                BlockRegister.NETHER_MYSTIC_ORE.get().defaultBlockState(), 3));
         register(context, END_MYSTIC_ORE_KEY, Feature.ORE, new OreConfiguration(endReplaceables,
-                BlockRegister.END_MYSTIC_ORE.get().defaultBlockState(),5));
+                BlockRegister.END_MYSTIC_ORE.get().defaultBlockState(), 3));
 
         register(context, BLOODWOOD_KEY, Feature.TREE, new TreeConfiguration.TreeConfigurationBuilder(
                 BlockStateProvider.simple(BlockRegister.BLOODWOOD_LOG.get()),

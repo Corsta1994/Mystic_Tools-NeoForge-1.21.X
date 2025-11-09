@@ -8,6 +8,6 @@ import net.minecraft.world.item.component.Unbreakable;
 public class MysticSteelPickaxeItem extends PickaxeItem {
     public MysticSteelPickaxeItem() {
         super(MysticMythicToolTiers.MYSTIC_STEEL, new Properties()
-                .attributes(PickaxeItem.createAttributes(MysticMythicToolTiers.MYSTIC_STEEL, 5,-3.1f)).component(DataComponents.UNBREAKABLE, new Unbreakable(false)));
+                .attributes(PickaxeItem.createAttributes(MysticMythicToolTiers.MYSTIC_STEEL, 23,-2.4f)));
     }
 }

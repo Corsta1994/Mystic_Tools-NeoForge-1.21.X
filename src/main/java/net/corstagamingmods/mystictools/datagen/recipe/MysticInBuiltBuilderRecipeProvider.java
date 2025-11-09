@@ -20,7 +20,6 @@ public class MysticInBuiltBuilderRecipeProvider extends RecipeProvider implement
     }
     @Override
     protected void buildRecipes(RecipeOutput recipeOutput) {
-
         woodFromLogs(recipeOutput, BlockRegister.BLOODWOOD_WOOD.get(), BlockRegister.BLOODWOOD_LOG.get());
         woodFromLogs(recipeOutput, BlockRegister.BOW_ELDER_WOOD.get(), BlockRegister.BOW_ELDER_LOG.get());
         woodFromLogs(recipeOutput, BlockRegister.PURPLE_HEART_WOOD.get(), BlockRegister.PURPLE_HEART_LOG.get());

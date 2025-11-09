@@ -14,10 +14,14 @@ import net.neoforged.neoforge.common.world.BiomeModifiers;
 import net.neoforged.neoforge.registries.NeoForgeRegistries;
 
 public class ModBiomeModifiers {
-    public static final ResourceKey<BiomeModifier> ADD_OVERWORLD_TIN_ORE = registerKey("add_overworld_tin_ore");
-    public static final ResourceKey<BiomeModifier> ADD_OVERWORLD_RED_COAL_ORE = registerKey("add_overworld_red_coal_ore");
-    public static final ResourceKey<BiomeModifier> ADD_NETHER_ORE = registerKey("add_nether_ore");
-    public static final ResourceKey<BiomeModifier> ADD_END_ORE = registerKey("add_end_ore");
+    public static final ResourceKey<BiomeModifier> ADD_TIN_ORE = registerKey("add_tin_ore");
+    public static final ResourceKey<BiomeModifier> ADD_RED_COAL_ORE = registerKey("add_red_coal_ore");
+    public static final ResourceKey<BiomeModifier> ADD_EXPERIENCE_ORE = registerKey("add_experience_ore");
+    public static final ResourceKey<BiomeModifier> ADD_NETHER_EXPERIENCE_ORE = registerKey("add_nether_experience_ore");
+    public static final ResourceKey<BiomeModifier> ADD_END_EXPERIENCE_ORE = registerKey("add_end_experience_ore");
+    public static final ResourceKey<BiomeModifier> ADD_NETHER_MYSTIC_ORE = registerKey("add_nether_mystic_ore");
+    public static final ResourceKey<BiomeModifier> ADD_END_MYSTIC_ORE = registerKey("add_end_mystic_ore");
+
     public static final ResourceKey<BiomeModifier> ADD_TREE_BLOODWOOD = registerKey("add_tree_bloodwood");
     public static final ResourceKey<BiomeModifier> ADD_TREE_BOW_ELDER = registerKey("add_tree_bow_elder");
     public static final ResourceKey<BiomeModifier> ADD_TREE_PURPLE_HEART = registerKey("add_tree_purple_heart");
@@ -26,23 +30,41 @@ public class ModBiomeModifiers {
     public static void bootstrap(BootstrapContext<BiomeModifier> context) {
         var placedFeatures = context.lookup(Registries.PLACED_FEATURE);
         var biomes = context.lookup(Registries.BIOME);
-
-        context.register(ADD_OVERWORLD_TIN_ORE, new BiomeModifiers.AddFeaturesBiomeModifier(
+        context.register(ADD_TIN_ORE, new BiomeModifiers.AddFeaturesBiomeModifier(
            biomes.getOrThrow(BiomeTags.IS_OVERWORLD),
-                HolderSet.direct(placedFeatures.getOrThrow(ModPlacedFeatures.OVERWORLD_TIN_ORE_PLACED_KEY)),
-                GenerationStep.Decoration.UNDERGROUND_ORES));
-        context.register(ADD_OVERWORLD_RED_COAL_ORE, new BiomeModifiers.AddFeaturesBiomeModifier(
+           HolderSet.direct(placedFeatures.getOrThrow(ModPlacedFeatures.TIN_ORE_PLACED_KEY)),
+                GenerationStep.Decoration.UNDERGROUND_ORES
+        ));
+        context.register(ADD_RED_COAL_ORE, new BiomeModifiers.AddFeaturesBiomeModifier(
            biomes.getOrThrow(BiomeTags.IS_OVERWORLD),
-                HolderSet.direct(placedFeatures.getOrThrow(ModPlacedFeatures.OVERWORLD_RED_COAL_ORE_PLACED_KEY)),
-                GenerationStep.Decoration.UNDERGROUND_ORES));
-        context.register(ADD_NETHER_ORE, new BiomeModifiers.AddFeaturesBiomeModifier(
+           HolderSet.direct(placedFeatures.getOrThrow(ModPlacedFeatures.RED_COAL_ORE_PLACED_KEY)),
+                GenerationStep.Decoration.UNDERGROUND_ORES
+        ));
+        context.register(ADD_EXPERIENCE_ORE, new BiomeModifiers.AddFeaturesBiomeModifier(
+           biomes.getOrThrow(BiomeTags.IS_OVERWORLD),
+           HolderSet.direct(placedFeatures.getOrThrow(ModPlacedFeatures.EXPERIENCE_ORE_PLACED_KEY)),
+                GenerationStep.Decoration.UNDERGROUND_ORES
+        ));
+        context.register(ADD_NETHER_EXPERIENCE_ORE, new BiomeModifiers.AddFeaturesBiomeModifier(
            biomes.getOrThrow(BiomeTags.IS_NETHER),
-                HolderSet.direct(placedFeatures.getOrThrow(ModPlacedFeatures.NETHER_ORE_PLACED_KEY)),
-                GenerationStep.Decoration.UNDERGROUND_ORES));
-        context.register(ADD_END_ORE, new BiomeModifiers.AddFeaturesBiomeModifier(
-                HolderSet.direct(biomes.getOrThrow(Biomes.END_BARRENS), biomes.getOrThrow(Biomes.END_HIGHLANDS), biomes.getOrThrow(Biomes.END_MIDLANDS)),
-                HolderSet.direct(placedFeatures.getOrThrow(ModPlacedFeatures.END_ORE_PLACED_KEY)),
-                GenerationStep.Decoration.UNDERGROUND_ORES));
+           HolderSet.direct(placedFeatures.getOrThrow(ModPlacedFeatures.NETHER_EXPERIENCE_ORE_PLACED_KEY)),
+                GenerationStep.Decoration.UNDERGROUND_ORES
+        ));
+        context.register(ADD_NETHER_MYSTIC_ORE, new BiomeModifiers.AddFeaturesBiomeModifier(
+           biomes.getOrThrow(BiomeTags.IS_NETHER),
+           HolderSet.direct(placedFeatures.getOrThrow(ModPlacedFeatures.NETHER_MYSTIC_ORE_PLACED_KEY)),
+                GenerationStep.Decoration.UNDERGROUND_ORES
+        ));
+        context.register(ADD_END_EXPERIENCE_ORE, new BiomeModifiers.AddFeaturesBiomeModifier(
+                HolderSet.direct(biomes.getOrThrow(Biomes.END_BARRENS), biomes.getOrThrow(Biomes.END_MIDLANDS), biomes.getOrThrow(Biomes.END_MIDLANDS)),
+           HolderSet.direct(placedFeatures.getOrThrow(ModPlacedFeatures.END_EXPERIENCE_ORE_PLACED_KEY)),
+                GenerationStep.Decoration.UNDERGROUND_ORES
+        ));
+        context.register(ADD_END_MYSTIC_ORE, new BiomeModifiers.AddFeaturesBiomeModifier(
+                HolderSet.direct(biomes.getOrThrow(Biomes.END_BARRENS), biomes.getOrThrow(Biomes.END_MIDLANDS), biomes.getOrThrow(Biomes.END_MIDLANDS)),
+           HolderSet.direct(placedFeatures.getOrThrow(ModPlacedFeatures.END_MYSTIC_ORE_PLACED_KEY)),
+                GenerationStep.Decoration.UNDERGROUND_ORES
+        ));
 
         context.register(ADD_TREE_BLOODWOOD, new BiomeModifiers.AddFeaturesBiomeModifier(
                 HolderSet.direct(biomes.getOrThrow(Biomes.PLAINS), biomes.getOrThrow(Biomes.SAVANNA), biomes.getOrThrow(Biomes.BIRCH_FOREST)),

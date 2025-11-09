@@ -18,6 +18,5 @@ public class MysticTrimRecipeProvider extends RecipeProvider implements IConditi
     @Override
     protected void buildRecipes(RecipeOutput recipeOutput) {
         trimSmithing(recipeOutput, ItemsRegister.MYSTIC_SMITHING_TEMPLATE.get(), ResourceLocation.fromNamespaceAndPath(MysticTools.MOD_ID, "mystic"));
-
     }
 }

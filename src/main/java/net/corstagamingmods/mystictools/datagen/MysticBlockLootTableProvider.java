@@ -43,6 +43,9 @@ public class MysticBlockLootTableProvider extends BlockLootSubProvider {
         dropSelf(BlockRegister.ALLAY.get());
         dropSelf(BlockRegister.YELLOW_ALLAY.get());
         dropSelf(BlockRegister.TEST_BLOCK.get());
+        dropSelf(BlockRegister.STEEL_BLOCK.get());
+        dropSelf(BlockRegister.RED_STEEL_BLOCK.get());
+        dropSelf(BlockRegister.MYSTIC_STEEL_BLOCK.get());
         //Woods
         dropSelf(BlockRegister.BLOODWOOD_LOG.get());
         dropSelf(BlockRegister.BLOODWOOD_WOOD.get());
@@ -88,6 +91,14 @@ public class MysticBlockLootTableProvider extends BlockLootSubProvider {
                 block -> createMultipleDrops(BlockRegister.DEEPSLATE_TIN_ORE.get(), ItemsRegister.RAW_TIN.get(),1,1));
         add(BlockRegister.DEEPSLATE_RED_COAL_ORE.get(),
                 block -> createMultipleDrops(BlockRegister.DEEPSLATE_RED_COAL_ORE.get(), ItemsRegister.RED_COAL.get(),1,2));
+        add(BlockRegister.EXPERIENCE_ORE.get(),
+                block -> createMultipleDrops(BlockRegister.EXPERIENCE_ORE.get(), ItemsRegister.DUMMY_ITEM.get(),0,0));
+        add(BlockRegister.DEEPSLATE_EXPERIENCE_ORE.get(),
+                block -> createMultipleDrops(BlockRegister.DEEPSLATE_EXPERIENCE_ORE.get(), ItemsRegister.DUMMY_ITEM.get(),0,0));
+        add(BlockRegister.NETHER_EXPERIENCE_ORE.get(),
+                block -> createMultipleDrops(BlockRegister.NETHER_EXPERIENCE_ORE.get(), ItemsRegister.DUMMY_ITEM.get(),0,0));
+        add(BlockRegister.END_EXPERIENCE_ORE.get(),
+                block -> createMultipleDrops(BlockRegister.END_EXPERIENCE_ORE.get(), ItemsRegister.DUMMY_ITEM.get(),0,0));
 
         addCrop(BlockRegister.CHILLI_CROP, ItemsRegister.CHILLI, ItemsRegister.CHILLI_SEEDS);
         addCrop(BlockRegister.LETTUCE_CROP, ItemsRegister.LETTUCE, ItemsRegister.LETTUCE_SEEDS);

@@ -10,7 +10,7 @@ import net.corstagamingmods.mystictools.screen.custom.PedestalScreen;
 import net.corstagamingmods.mystictools.util.CustomCreativeModeTabs;
 import net.corstagamingmods.mystictools.item.ItemsRegister;
 import net.corstagamingmods.mystictools.sound.ThePartyNextDoorSounds;
-import net.corstagamingmods.mystictools.util.ModItemProperties;
+import net.corstagamingmods.mystictools.util.CustomItemProperties;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.fml.common.EventBusSubscriber;
@@ -95,7 +95,7 @@ public class MysticTools {
     public static class ClientModEvents {
         @SubscribeEvent
         public static void onClientSetup(FMLClientSetupEvent event) {
-            ModItemProperties.addCustomItemProperties();
+            CustomItemProperties.addCustomItemProperties();
         }
         @SubscribeEvent
         public static void registerBER(EntityRenderersEvent.RegisterRenderers event) {

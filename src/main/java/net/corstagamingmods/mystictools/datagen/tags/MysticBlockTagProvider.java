@@ -2,10 +2,14 @@ package net.corstagamingmods.mystictools.datagen.tags;
 
 import net.corstagamingmods.mystictools.MysticTools;
 import net.corstagamingmods.mystictools.block.BlockRegister;
+import net.corstagamingmods.mystictools.util.MysticBasicToolTIers;
+import net.corstagamingmods.mystictools.util.MysticMythicToolTiers;
 import net.corstagamingmods.mystictools.util.MysticTagRegister;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
+import net.minecraft.resources.ResourceLocation;
 import net.minecraft.tags.BlockTags;
+import net.minecraft.tags.TagEntry;
 import net.neoforged.neoforge.common.Tags;
 import net.neoforged.neoforge.common.data.BlockTagsProvider;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
@@ -13,11 +17,11 @@ import org.jetbrains.annotations.Nullable;
 
 import java.util.concurrent.CompletableFuture;
 
-
 public class MysticBlockTagProvider extends BlockTagsProvider {
     public MysticBlockTagProvider(PackOutput output, CompletableFuture<HolderLookup.Provider> lookupProvider, @Nullable ExistingFileHelper existingFileHelper) {
         super(output, lookupProvider, MysticTools.MOD_ID, existingFileHelper);
     }
+
 
     @Override
     protected void addTags(HolderLookup.Provider provider) {
@@ -41,9 +45,22 @@ public class MysticBlockTagProvider extends BlockTagsProvider {
         tag(BlockTags.MINEABLE_WITH_PICKAXE).add(BlockRegister.TEST_BLOCK_TRAPDOOR.get());
         tag(BlockTags.MINEABLE_WITH_PICKAXE).add(BlockRegister.TEST_BLOCK_DOOR.get());
         tag(BlockTags.MINEABLE_WITH_PICKAXE).add(BlockRegister.TEST_BLOCK_WALL.get());
+        tag(BlockTags.MINEABLE_WITH_PICKAXE).add(BlockRegister.EXPERIENCE_ORE.get());
+        tag(BlockTags.MINEABLE_WITH_PICKAXE).add(BlockRegister.DEEPSLATE_EXPERIENCE_ORE.get());
+        tag(BlockTags.MINEABLE_WITH_PICKAXE).add(BlockRegister.NETHER_EXPERIENCE_ORE.get());
+        tag(BlockTags.MINEABLE_WITH_PICKAXE).add(BlockRegister.END_EXPERIENCE_ORE.get());
+        tag(BlockTags.MINEABLE_WITH_PICKAXE).add(BlockRegister.STEEL_BLOCK.get());
+        tag(BlockTags.MINEABLE_WITH_PICKAXE).add(BlockRegister.RED_STEEL_BLOCK.get());
+        tag(BlockTags.MINEABLE_WITH_PICKAXE).add(BlockRegister.MYSTIC_STEEL_BLOCK.get());
 
         tag(BlockTags.INCORRECT_FOR_WOODEN_TOOL).add(BlockRegister.NETHER_MYSTIC_ORE.get());
         tag(BlockTags.INCORRECT_FOR_WOODEN_TOOL).add(BlockRegister.END_MYSTIC_ORE.get());
+        tag(BlockTags.INCORRECT_FOR_WOODEN_TOOL).add(BlockRegister.TIN_ORE.get());
+        tag(BlockTags.INCORRECT_FOR_WOODEN_TOOL).add(BlockRegister.DEEPSLATE_TIN_ORE.get());
+        tag(BlockTags.INCORRECT_FOR_WOODEN_TOOL).add(BlockRegister.EXPERIENCE_ORE.get());
+        tag(BlockTags.INCORRECT_FOR_WOODEN_TOOL).add(BlockRegister.STEEL_BLOCK.get());
+        tag(BlockTags.INCORRECT_FOR_WOODEN_TOOL).add(BlockRegister.RED_STEEL_BLOCK.get());
+        tag(BlockTags.INCORRECT_FOR_WOODEN_TOOL).add(BlockRegister.MYSTIC_STEEL_BLOCK.get());
 
         tag(BlockTags.NEEDS_STONE_TOOL).add(BlockRegister.TIN_BLOCK.get());
         tag(BlockTags.NEEDS_STONE_TOOL).add(BlockRegister.BRONZE_BLOCK.get());
@@ -57,8 +74,18 @@ public class MysticBlockTagProvider extends BlockTagsProvider {
         tag(BlockTags.INCORRECT_FOR_STONE_TOOL).add(BlockRegister.RED_COAL_ORE.get());
         tag(BlockTags.INCORRECT_FOR_STONE_TOOL).add(BlockRegister.NETHER_MYSTIC_ORE.get());
         tag(BlockTags.INCORRECT_FOR_STONE_TOOL).add(BlockRegister.END_MYSTIC_ORE.get());
+        tag(BlockTags.INCORRECT_FOR_STONE_TOOL).add(BlockRegister.EXPERIENCE_ORE.get());
+        tag(BlockTags.INCORRECT_FOR_STONE_TOOL).add(BlockRegister.STEEL_BLOCK.get());
+        tag(BlockTags.INCORRECT_FOR_STONE_TOOL).add(BlockRegister.RED_STEEL_BLOCK.get());
+        tag(BlockTags.INCORRECT_FOR_STONE_TOOL).add(BlockRegister.MYSTIC_STEEL_BLOCK.get());
 
-        tag(BlockTags.NEEDS_IRON_TOOL);
+        tag(BlockTags.NEEDS_IRON_TOOL).add(BlockRegister.EXPERIENCE_ORE.get());
+        tag(BlockTags.NEEDS_IRON_TOOL).add(BlockRegister.DEEPSLATE_EXPERIENCE_ORE.get());
+        tag(BlockTags.NEEDS_IRON_TOOL).add(BlockRegister.NETHER_EXPERIENCE_ORE.get());
+        tag(BlockTags.NEEDS_IRON_TOOL).add(BlockRegister.END_EXPERIENCE_ORE.get());
+        tag(BlockTags.NEEDS_IRON_TOOL).add(BlockRegister.STEEL_BLOCK.get());
+        tag(BlockTags.NEEDS_IRON_TOOL).add(BlockRegister.RED_STEEL_BLOCK.get());
+        tag(BlockTags.NEEDS_IRON_TOOL).add(BlockRegister.MYSTIC_STEEL_BLOCK.get());
 
         tag(BlockTags.INCORRECT_FOR_GOLD_TOOL).add(BlockRegister.RED_COAL_BLOCK.get());
         tag(BlockTags.INCORRECT_FOR_GOLD_TOOL).add(BlockRegister.DEEPSLATE_RED_COAL_ORE.get());
@@ -77,6 +104,9 @@ public class MysticBlockTagProvider extends BlockTagsProvider {
 
         tag(MysticTagRegister.NEEDS_RED_STEEL_TOOL).add(BlockRegister.NETHER_MYSTIC_ORE.get());
         tag(MysticTagRegister.NEEDS_RED_STEEL_TOOL).add(BlockRegister.END_MYSTIC_ORE.get());
+
+        tag(Tags.Blocks.RELOCATION_NOT_SUPPORTED).add(BlockRegister.NETHER_MYSTIC_ORE.get());
+        tag(Tags.Blocks.RELOCATION_NOT_SUPPORTED).add(BlockRegister.END_MYSTIC_ORE.get());
 
         this.tag(BlockTags.LOGS_THAT_BURN).add(BlockRegister.BLOODWOOD_LOG.get());
         this.tag(BlockTags.LOGS_THAT_BURN).add(BlockRegister.BOW_ELDER_LOG.get());

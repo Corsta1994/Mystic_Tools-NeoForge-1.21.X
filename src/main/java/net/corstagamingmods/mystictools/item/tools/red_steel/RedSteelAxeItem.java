@@ -1,11 +1,12 @@
 package net.corstagamingmods.mystictools.item.tools.red_steel;
 
+import net.corstagamingmods.mystictools.util.MysticBasicToolTIers;
 import net.corstagamingmods.mystictools.util.MysticMythicToolTiers;
 import net.minecraft.world.item.AxeItem;
 
 public class RedSteelAxeItem extends AxeItem {
     public RedSteelAxeItem() {
-        super(MysticMythicToolTiers.RED_STEEL, new Properties()
-                .attributes(AxeItem.createAttributes(MysticMythicToolTiers.RED_STEEL, 5,-3.1f)));
+        super(MysticBasicToolTIers.RED_STEEL, new Properties()
+                .attributes(AxeItem.createAttributes(MysticBasicToolTIers.RED_STEEL, 10,-2.8f)));
     }
 }

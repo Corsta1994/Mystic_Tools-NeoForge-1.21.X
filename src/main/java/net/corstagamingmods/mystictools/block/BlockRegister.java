@@ -39,18 +39,27 @@ public abstract class BlockRegister {
     public static final DeferredBlock<Block> DEEPSLATE_TIN_ORE = registerBlock("deepslate_tin_ore", () -> new BaseOreBlock(SoundType.STONE, 3.0F, 3.0F,0,0));
     public static final DeferredBlock<Block> RED_COAL_ORE = registerBlock("red_coal_ore", () -> new BaseOreBlock(SoundType.STONE, 3.0F, 3.0F, 2, 5));
     public static final DeferredBlock<Block> DEEPSLATE_RED_COAL_ORE = registerBlock("deepslate_red_coal_ore", () -> new BaseOreBlock(SoundType.STONE, 3.0F, 3.0F, 2, 5));
+    public static final DeferredBlock<Block> EXPERIENCE_ORE = registerBlock("experience_ore", () -> new BaseOreBlock(SoundType.STONE, 3.0F, 3.0F, 5, 10));
+    public static final DeferredBlock<Block> DEEPSLATE_EXPERIENCE_ORE = registerBlock("deepslate_experience_ore", () -> new BaseOreBlock(SoundType.STONE, 3.0F, 3.0F, 5, 10));
+    public static final DeferredBlock<Block> NETHER_EXPERIENCE_ORE = registerBlock("nether_experience_ore", () -> new BaseOreBlock(SoundType.STONE, 3.0F, 3.0F, 5, 10));
+    public static final DeferredBlock<Block> END_EXPERIENCE_ORE = registerBlock("end_experience_ore", () -> new BaseOreBlock(SoundType.STONE, 3.0F, 3.0F, 5, 10));
     public static final DeferredBlock<Block> NETHER_MYSTIC_ORE = registerBlock("nether_mystic_ore", () -> new BaseOreBlock(SoundType.NETHERRACK, 3.0F, 3.0F, 10, 20) {
     @Override public void appendHoverText(ItemStack stack, Item.TooltipContext context, List<Component> tooltipComponents, TooltipFlag tooltipFlag) {
-        tooltipComponents.add(Component.translatable("tooltip.mystictools.nether_mystic_ore.tooltip"));super.appendHoverText(stack, context, tooltipComponents, tooltipFlag);}});
+        tooltipComponents.add(Component.translatable("tooltip.mystictools.nether_mystic_ore.tooltip"));super.appendHoverText(stack, context, tooltipComponents, tooltipFlag);
+        tooltipComponents.add(Component.translatable("tooltip.mystictools.nether_mystic_ore_line2.tooltip"));super.appendHoverText(stack, context, tooltipComponents, tooltipFlag);}});
     public static final DeferredBlock<Block> END_MYSTIC_ORE = registerBlock("end_mystic_ore", () -> new BaseOreBlock(SoundType.ANCIENT_DEBRIS, 3.0F, 3.0F, 10, 20) {
         @Override public void appendHoverText(ItemStack stack, Item.TooltipContext context, List<Component> tooltipComponents, TooltipFlag tooltipFlag) {
-            tooltipComponents.add(Component.translatable("tooltip.mystictools.end_mystic_ore.tooltip"));super.appendHoverText(stack, context, tooltipComponents, tooltipFlag);}});
+            tooltipComponents.add(Component.translatable("tooltip.mystictools.end_mystic_ore.tooltip"));super.appendHoverText(stack, context, tooltipComponents, tooltipFlag);
+            tooltipComponents.add(Component.translatable("tooltip.mystictools.end_mystic_ore_line2.tooltip"));super.appendHoverText(stack, context, tooltipComponents, tooltipFlag);}});
     //Storage Blocks
     public static final DeferredBlock<Block> RAW_TIN_BLOCK = registerBlock("raw_tin_block", () -> new BaseBlock(SoundType.METAL, 3.0F, 3.0F, true));
     public static final DeferredBlock<Block> TIN_BLOCK = registerBlock("tin_block", () -> new BaseBlock(SoundType.METAL,3.0F,3.0F,true));
     public static final DeferredBlock<Block> RED_COAL_BLOCK = registerBlock("red_coal_block", () -> new BaseBlock(SoundType.CALCITE, 3.0F, 3.0F,true));
     public static final DeferredBlock<Block> BRONZE_BLOCK = registerBlock("bronze_block", () -> new BaseBlock(SoundType.METAL, 3.0F, 3.0F,true));
     public static final DeferredBlock<Block> TEST_BLOCK = registerBlock("test_block", () -> new BaseBlock(SoundType.AMETHYST, 3.0F, 3.0F, false));
+    public static final DeferredBlock<Block> STEEL_BLOCK = registerBlock("steel_block", () -> new BaseBlock(SoundType.METAL, 3.0F, 3.0F, false));
+    public static final DeferredBlock<Block> RED_STEEL_BLOCK = registerBlock("red_steel_block", () -> new BaseBlock(SoundType.METAL, 3.0F, 3.0F, false));
+    public static final DeferredBlock<Block> MYSTIC_STEEL_BLOCK = registerBlock("mystic_steel_block", () -> new BaseBlock(SoundType.METAL, 3.0F, 3.0F, false));
     //Log
     public static final DeferredBlock<Block> BLOODWOOD_LOG = registerBlock("bloodwood_log", () -> new CustomFlammableRotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LOG)));
     public static final DeferredBlock<Block> BOW_ELDER_LOG = registerBlock("bow_elder_log", () -> new CustomFlammableRotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LOG)));

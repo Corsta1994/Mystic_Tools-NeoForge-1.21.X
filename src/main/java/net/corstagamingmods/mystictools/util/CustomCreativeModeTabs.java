@@ -40,6 +40,9 @@ public class CustomCreativeModeTabs {
                         output.accept(ItemsRegister.MYSTIC_STEEL_COMPOUND);
                         //Weapons and Tools
                         output.accept(ItemsRegister.REINFORCED_BOW);
+                        output.accept(ItemsRegister.MYSTIC_BOW);
+                        output.accept(ItemsRegister.TEST_BOW);
+                        output.accept(ItemsRegister.MYTHIC_BOW);
                         output.accept(ItemsRegister.TIN_SWORD);
                         output.accept(ItemsRegister.TIN_AXE);
                         output.accept(ItemsRegister.TIN_PICKAXE);
@@ -65,6 +68,11 @@ public class CustomCreativeModeTabs {
                         output.accept(ItemsRegister.MYSTIC_STEEL_PICKAXE);
                         output.accept(ItemsRegister.MYSTIC_STEEL_HOE);
                         output.accept(ItemsRegister.MYSTIC_STEEL_SHOVEL);
+                        output.accept(ItemsRegister.MYTHIC_SWORD);
+                        output.accept(ItemsRegister.MYTHIC_AXE);
+                        output.accept(ItemsRegister.MYTHIC_PICKAXE);
+                        output.accept(ItemsRegister.MYTHIC_HOE);
+                        output.accept(ItemsRegister.MYTHIC_SHOVEL);
                         //Armor
                         output.accept(ItemsRegister.TIN_HELMET);
                         output.accept(ItemsRegister.TIN_CHESTPLATE);
@@ -74,6 +82,22 @@ public class CustomCreativeModeTabs {
                         output.accept(ItemsRegister.BRONZE_CHESTPLATE);
                         output.accept(ItemsRegister.BRONZE_LEGGINGS);
                         output.accept(ItemsRegister.BRONZE_BOOTS);
+                        output.accept(ItemsRegister.STEEL_HELMET);
+                        output.accept(ItemsRegister.STEEL_CHESTPLATE);
+                        output.accept(ItemsRegister.STEEL_LEGGINGS);
+                        output.accept(ItemsRegister.STEEL_BOOTS);
+                        output.accept(ItemsRegister.RED_STEEL_HELMET);
+                        output.accept(ItemsRegister.RED_STEEL_CHESTPLATE);
+                        output.accept(ItemsRegister.RED_STEEL_LEGGINGS);
+                        output.accept(ItemsRegister.RED_STEEL_BOOTS);
+                        output.accept(ItemsRegister.MYSTIC_STEEL_HELMET);
+                        output.accept(ItemsRegister.MYSTIC_STEEL_CHESTPLATE);
+                        output.accept(ItemsRegister.MYSTIC_STEEL_LEGGINGS);
+                        output.accept(ItemsRegister.MYSTIC_STEEL_BOOTS);
+                        output.accept(ItemsRegister.MYTHIC_MYSTIC_HELMET);
+                        output.accept(ItemsRegister.MYTHIC_MYSTIC_CHESTPLATE);
+                        output.accept(ItemsRegister.MYTHIC_MYSTIC_LEGGINGS);
+                        output.accept(ItemsRegister.MYTHIC_MYSTIC_BOOTS);
                         output.accept(ItemsRegister.MYSTIC_SMITHING_TEMPLATE);
                         //Food Prep Items
                         output.accept(ItemsRegister.MIXING_BOWL);
@@ -108,6 +132,9 @@ public class CustomCreativeModeTabs {
                         output.accept(BlockRegister.RED_COAL_BLOCK);
                         output.accept(BlockRegister.DEEPSLATE_RED_COAL_ORE);
                         output.accept(BlockRegister.TEST_BLOCK);
+                        output.accept(BlockRegister.STEEL_BLOCK);
+                        output.accept(BlockRegister.RED_STEEL_BLOCK);
+                        output.accept(BlockRegister.MYSTIC_STEEL_BLOCK);
                         output.accept(BlockRegister.END_MYSTIC_ORE);
                         output.accept(BlockRegister.NETHER_MYSTIC_ORE);
                         output.accept(BlockRegister.BLOODWOOD_LOG);
@@ -237,6 +264,7 @@ public class CustomCreativeModeTabs {
                         output.accept(ItemsRegister.HOT_COFFEE);
                         output.accept(ItemsRegister.MYSTIC_APPLE);
                         output.accept(ItemsRegister.ENCHANTED_MYSTIC_APPLE);
+                        output.accept(ItemsRegister.MYSTIC_CARROT);
                     }).build());
 
     public static final Supplier<CreativeModeTab> MYSTIC_TOOLS_PLUSH_TAB = CREATIVE_MODE_TAB.register("mystic_tools_plush_tab",

@@ -1,11 +1,11 @@
 package net.corstagamingmods.mystictools.item.tools.steel;
 
-import net.corstagamingmods.mystictools.util.BasicToolTIers;
+import net.corstagamingmods.mystictools.util.MysticBasicToolTIers;
 import net.minecraft.world.item.AxeItem;
 
 public class SteelAxeItem extends AxeItem {
     public SteelAxeItem() {
-        super(BasicToolTIers.STEEL, new Properties()
-                .attributes(AxeItem.createAttributes(BasicToolTIers.STEEL, 5,-3.1f)));
+        super(MysticBasicToolTIers.STEEL, new Properties()
+                .attributes(AxeItem.createAttributes(MysticBasicToolTIers.STEEL, 4,-3.0f)));
     }
 }

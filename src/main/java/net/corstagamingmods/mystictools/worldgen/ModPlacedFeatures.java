@@ -16,10 +16,14 @@ import net.minecraft.world.level.levelgen.placement.*;
 import java.util.List;
 
 public class ModPlacedFeatures {
-    public static final ResourceKey<PlacedFeature> OVERWORLD_TIN_ORE_PLACED_KEY = registerKey("overworld_tin_ore_placed");
-    public static final ResourceKey<PlacedFeature> OVERWORLD_RED_COAL_ORE_PLACED_KEY = registerKey("overworld_red_coal_ore_placed");
-    public static final ResourceKey<PlacedFeature> NETHER_ORE_PLACED_KEY = registerKey("nether_ore_placed");
-    public static final ResourceKey<PlacedFeature> END_ORE_PLACED_KEY = registerKey("end_ore_placed");
+    public static final ResourceKey<PlacedFeature> TIN_ORE_PLACED_KEY = registerKey("tin_ore_placed");
+    public static final ResourceKey<PlacedFeature> RED_COAL_ORE_PLACED_KEY = registerKey("red_coal_ore_placed");
+    public static final ResourceKey<PlacedFeature> EXPERIENCE_ORE_PLACED_KEY = registerKey("experience_ore_placed");
+    public static final ResourceKey<PlacedFeature> NETHER_EXPERIENCE_ORE_PLACED_KEY = registerKey("nether_experience_ore_placed");
+    public static final ResourceKey<PlacedFeature> END_EXPERIENCE_ORE_PLACED_KEY = registerKey("end_experience_ore_placed");
+    public static final ResourceKey<PlacedFeature> NETHER_MYSTIC_ORE_PLACED_KEY = registerKey("nether_mystic_ore_placed");
+    public static final ResourceKey<PlacedFeature> END_MYSTIC_ORE_PLACED_KEY = registerKey("end_mystic_ore_placed");
+
     public static final ResourceKey<PlacedFeature> BLOODWOOD_PLACED_KEY = registerKey("bloodwood_placed");
     public static final ResourceKey<PlacedFeature> BOW_ELDER_PLACE_KEY = registerKey("bow_elder_placed");
     public static final ResourceKey<PlacedFeature> PURPLE_HEART_PLACED_KEY = registerKey("purple_heart_placed");
@@ -27,14 +31,25 @@ public class ModPlacedFeatures {
 
     public static void bootstrap(BootstrapContext<PlacedFeature> context) {
         var configuredFeatures = context.lookup(Registries.CONFIGURED_FEATURE);
-        register(context, OVERWORLD_TIN_ORE_PLACED_KEY, configuredFeatures.getOrThrow(ModConfiguredFeatures.OVERWORLD_TIN_ORE_KEY),
-                ModOrePlacement.commonOrePlacement(15, HeightRangePlacement.uniform(VerticalAnchor.absolute(-64), VerticalAnchor.absolute(120))));
-        register(context, OVERWORLD_RED_COAL_ORE_PLACED_KEY, configuredFeatures.getOrThrow(ModConfiguredFeatures.OVERWORLD_RED_COAL_ORE_KEY),
-                ModOrePlacement.rareOrePlacement(6, HeightRangePlacement.uniform(VerticalAnchor.absolute(-48), VerticalAnchor.absolute(72))));
-        register(context, NETHER_ORE_PLACED_KEY, configuredFeatures.getOrThrow(ModConfiguredFeatures.NETHER_MYSTIC_ORE_KEY),
-                ModOrePlacement.commonOrePlacement(15, HeightRangePlacement.uniform(VerticalAnchor.absolute(-64), VerticalAnchor.absolute(120))));
-        register(context, END_ORE_PLACED_KEY, configuredFeatures.getOrThrow(ModConfiguredFeatures.END_MYSTIC_ORE_KEY),
-                ModOrePlacement.commonOrePlacement(15, HeightRangePlacement.uniform(VerticalAnchor.absolute(-64), VerticalAnchor.absolute(120))));
+        register(context, TIN_ORE_PLACED_KEY, configuredFeatures.getOrThrow(ModConfiguredFeatures.OVERWORLD_TIN_ORE_KEY),
+                ModOrePlacement.commonOrePlacement(12, HeightRangePlacement.uniform(VerticalAnchor.absolute(-64), VerticalAnchor.absolute(120))));
+        register(context, RED_COAL_ORE_PLACED_KEY, configuredFeatures.getOrThrow(ModConfiguredFeatures.OVERWORLD_RED_COAL_ORE_KEY),
+                ModOrePlacement.commonOrePlacement(8, HeightRangePlacement.uniform(VerticalAnchor.absolute(-64), VerticalAnchor.absolute(120))));
+        register(context, EXPERIENCE_ORE_PLACED_KEY, configuredFeatures.getOrThrow(ModConfiguredFeatures.OVERWORLD_EXPERIENCE_ORE_KEY),
+                ModOrePlacement.commonOrePlacement(10, HeightRangePlacement.uniform(VerticalAnchor.absolute(-64), VerticalAnchor.absolute(120))));
+
+        register(context, NETHER_EXPERIENCE_ORE_PLACED_KEY, configuredFeatures.getOrThrow(ModConfiguredFeatures.NETHER_EXPERIENCE_ORE_KEY),
+                ModOrePlacement.commonOrePlacement(10, HeightRangePlacement.uniform(VerticalAnchor.absolute(-64), VerticalAnchor.absolute(120))));
+        register(context, NETHER_MYSTIC_ORE_PLACED_KEY, configuredFeatures.getOrThrow(ModConfiguredFeatures.NETHER_MYSTIC_ORE_KEY),
+                ModOrePlacement.commonOrePlacement(12, HeightRangePlacement.uniform(VerticalAnchor.absolute(-64), VerticalAnchor.absolute(120))));
+
+        register(context, END_EXPERIENCE_ORE_PLACED_KEY, configuredFeatures.getOrThrow(ModConfiguredFeatures.END_EXPERIENCE_ORE_KEY),
+                ModOrePlacement.commonOrePlacement(10, HeightRangePlacement.uniform(VerticalAnchor.absolute(-64), VerticalAnchor.absolute(120))));
+        register(context, END_MYSTIC_ORE_PLACED_KEY, configuredFeatures.getOrThrow(ModConfiguredFeatures.END_MYSTIC_ORE_KEY),
+                ModOrePlacement.commonOrePlacement(12, HeightRangePlacement.uniform(VerticalAnchor.absolute(-64), VerticalAnchor.absolute(120))));
+
+
+
         register(context, BLOODWOOD_PLACED_KEY, configuredFeatures.getOrThrow(ModConfiguredFeatures.BLOODWOOD_KEY),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(2,0.1f,2),
                         BlockRegister.BLOODWOOD_SAPLING.get()));

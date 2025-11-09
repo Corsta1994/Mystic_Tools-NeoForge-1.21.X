@@ -38,6 +38,13 @@ public class MysticBlockStateProvider extends BlockStateProvider {
         blockWithItem(BlockRegister.TEST_BLOCK);
         blockWithItem(BlockRegister.END_MYSTIC_ORE);
         blockWithItem(BlockRegister.NETHER_MYSTIC_ORE);
+        blockWithItem(BlockRegister.EXPERIENCE_ORE);
+        blockWithItem(BlockRegister.DEEPSLATE_EXPERIENCE_ORE);
+        blockWithItem(BlockRegister.END_EXPERIENCE_ORE);
+        blockWithItem(BlockRegister.NETHER_EXPERIENCE_ORE);
+        blockWithItem(BlockRegister.STEEL_BLOCK);
+        blockWithItem(BlockRegister.RED_STEEL_BLOCK);
+        blockWithItem(BlockRegister.MYSTIC_STEEL_BLOCK);
 
         blockWithItem(BlockRegister.BLOODWOOD_PLANKS);
         blockWithItem(BlockRegister.BOW_ELDER_PLANKS);

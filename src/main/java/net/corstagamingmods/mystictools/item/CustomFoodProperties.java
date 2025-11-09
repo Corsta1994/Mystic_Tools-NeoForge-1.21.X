@@ -171,6 +171,13 @@ public class CustomFoodProperties {
             .effect(() -> new MobEffectInstance(MobEffects.REGENERATION,400,2),1)
             .effect(() -> new MobEffectInstance(MobEffects.FIRE_RESISTANCE,6000,0),1)
             .build();
+    public static final FoodProperties MYSTIC_CARROT = new FoodProperties.Builder()
+            .nutrition(10)
+            .saturationModifier(1f)
+            .alwaysEdible()
+            .effect(() -> new MobEffectInstance(MobEffects.SATURATION,400,0),1)
+            .effect(() -> new MobEffectInstance(MobEffects.NIGHT_VISION,6000,0),1)
+            .build();
     public static final FoodProperties ENCHANTED_MYSTIC_APPLE = new FoodProperties.Builder()
             .nutrition(20)
             .saturationModifier(1f)
