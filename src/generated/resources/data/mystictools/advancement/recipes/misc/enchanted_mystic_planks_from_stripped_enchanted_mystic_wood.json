@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_stripped_enchanted_mystic_wood": {
+      "conditions": {
+        "items": [
+          {
+            "items": "mystictools:stripped_enchanted_mystic_wood"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "mystictools:enchanted_mystic_planks_from_stripped_enchanted_mystic_wood"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_stripped_enchanted_mystic_wood"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "mystictools:enchanted_mystic_planks_from_stripped_enchanted_mystic_wood"
+    ]
+  }
+}

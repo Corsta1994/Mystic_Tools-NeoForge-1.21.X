@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "mystictools:block/bloodwood_log",
+    "side": "mystictools:block/bloodwood_log"
+  }
+}

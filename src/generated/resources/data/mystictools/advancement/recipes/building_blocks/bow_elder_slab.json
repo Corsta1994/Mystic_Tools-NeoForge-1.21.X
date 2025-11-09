@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_bow_elder_planks": {
+      "conditions": {
+        "items": [
+          {
+            "items": "mystictools:bow_elder_planks"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "mystictools:bow_elder_slab"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_bow_elder_planks"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "mystictools:bow_elder_slab"
+    ]
+  }
+}

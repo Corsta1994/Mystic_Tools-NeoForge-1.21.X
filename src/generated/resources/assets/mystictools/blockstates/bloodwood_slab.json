@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "mystictools:block/bloodwood_slab"
+    },
+    "type=double": {
+      "model": "mystictools:block/bloodwood_planks"
+    },
+    "type=top": {
+      "model": "mystictools:block/bloodwood_slab_top"
+    }
+  }
+}

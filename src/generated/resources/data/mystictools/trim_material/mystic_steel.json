@@ -1,0 +1,9 @@
+{
+  "asset_name": "mystic_steel",
+  "description": {
+    "color": "#BD009D",
+    "translate": "trim_material.mystictools.mystic_steel"
+  },
+  "ingredient": "mystictools:mystic_steel_ingot",
+  "item_model_index": 0.8
+}

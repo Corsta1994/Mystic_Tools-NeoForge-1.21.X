@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_mystic_steel_compound": {
+      "conditions": {
+        "items": [
+          {
+            "items": "mystictools:mystic_steel_compound"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "mystictools:mystic_steel_ingot_from_blasting_mystic_steel_compound"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_mystic_steel_compound"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "mystictools:mystic_steel_ingot_from_blasting_mystic_steel_compound"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_stripped_purple_heart_wood": {
+      "conditions": {
+        "items": [
+          {
+            "items": "mystictools:stripped_purple_heart_wood"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "mystictools:purple_heart_planks_from_stripped_purple_heart_wood"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_stripped_purple_heart_wood"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "mystictools:purple_heart_planks_from_stripped_purple_heart_wood"
+    ]
+  }
+}

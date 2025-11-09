@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "group": "enchanted_mystic",
+  "ingredients": [
+    {
+      "item": "mystictools:enchanted_mystic_planks"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "mystictools:enchanted_mystic_button"
+  }
+}

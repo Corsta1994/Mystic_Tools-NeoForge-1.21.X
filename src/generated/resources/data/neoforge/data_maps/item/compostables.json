@@ -1,0 +1,43 @@
+{
+  "values": {
+    "mystictools:chilli": {
+      "chance": 0.25
+    },
+    "mystictools:chilli_seeds": {
+      "chance": 0.1
+    },
+    "mystictools:coffee_bean": {
+      "chance": 0.1
+    },
+    "mystictools:lettuce": {
+      "chance": 0.25
+    },
+    "mystictools:lettuce_seeds": {
+      "chance": 0.1
+    },
+    "mystictools:pepper": {
+      "chance": 0.25
+    },
+    "mystictools:pepper_seeds": {
+      "chance": 0.1
+    },
+    "mystictools:pineapple": {
+      "chance": 0.25
+    },
+    "mystictools:pineapple_seeds": {
+      "chance": 0.1
+    },
+    "mystictools:rice": {
+      "chance": 0.25
+    },
+    "mystictools:rice_seeds": {
+      "chance": 0.1
+    },
+    "mystictools:tomato": {
+      "chance": 0.25
+    },
+    "mystictools:tomato_seeds": {
+      "chance": 0.1
+    }
+  }
+}

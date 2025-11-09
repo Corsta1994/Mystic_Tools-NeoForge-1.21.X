@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "mystictools:item/music_disc/the_party_next_door_music_disc"
+  }
+}

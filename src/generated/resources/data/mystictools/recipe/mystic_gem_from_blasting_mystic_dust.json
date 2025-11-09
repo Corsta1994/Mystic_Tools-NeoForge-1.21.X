@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "cookingtime": 3200,
+  "experience": 5.0,
+  "group": "mystic_gem",
+  "ingredient": {
+    "item": "mystictools:mystic_dust"
+  },
+  "result": {
+    "count": 1,
+    "id": "mystictools:mystic_gem"
+  }
+}

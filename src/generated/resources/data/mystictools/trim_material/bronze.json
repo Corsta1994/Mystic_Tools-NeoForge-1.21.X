@@ -1,0 +1,9 @@
+{
+  "asset_name": "bronze",
+  "description": {
+    "color": "#F5AE25",
+    "translate": "trim_material.mystictools.bronze"
+  },
+  "ingredient": "mystictools:bronze_ingot",
+  "item_model_index": 0.8
+}

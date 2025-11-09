@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "redstone",
+  "group": "bow_elder",
+  "key": {
+    "#": {
+      "item": "mystictools:bow_elder_planks"
+    }
+  },
+  "pattern": [
+    "##"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mystictools:bow_elder_pressure_plate"
+  }
+}

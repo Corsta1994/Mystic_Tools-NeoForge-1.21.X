@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 200,
+  "experience": 0.25,
+  "group": "mystic_steel_ingot",
+  "ingredient": {
+    "item": "mystictools:mystic_steel_dust"
+  },
+  "result": {
+    "count": 1,
+    "id": "mystictools:mystic_steel_ingot"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "mystictools:block/purple_heart_slab"
+    },
+    "type=double": {
+      "model": "mystictools:block/purple_heart_planks"
+    },
+    "type=top": {
+      "model": "mystictools:block/purple_heart_slab_top"
+    }
+  }
+}

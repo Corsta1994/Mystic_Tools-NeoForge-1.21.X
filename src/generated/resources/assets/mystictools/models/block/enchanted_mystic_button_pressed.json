@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/button_pressed",
+  "textures": {
+    "texture": "mystictools:block/enchanted_mystic_planks"
+  }
+}

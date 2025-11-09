@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "mystictools:stripped_bow_elder_wood"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "mystictools:bow_elder_planks"
+  }
+}

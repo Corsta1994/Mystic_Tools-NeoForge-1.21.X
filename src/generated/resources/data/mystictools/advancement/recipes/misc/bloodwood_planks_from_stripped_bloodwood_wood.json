@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_stripped_bloodwood_wood": {
+      "conditions": {
+        "items": [
+          {
+            "items": "mystictools:stripped_bloodwood_wood"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "mystictools:bloodwood_planks_from_stripped_bloodwood_wood"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_the_recipe",
+      "has_stripped_bloodwood_wood"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "mystictools:bloodwood_planks_from_stripped_bloodwood_wood"
+    ]
+  }
+}

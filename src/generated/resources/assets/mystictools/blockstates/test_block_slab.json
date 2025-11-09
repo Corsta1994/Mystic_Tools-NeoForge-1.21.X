@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "mystictools:block/test_block_slab"
+    },
+    "type=double": {
+      "model": "mystictools:block/test_block"
+    },
+    "type=top": {
+      "model": "mystictools:block/test_block_slab_top"
+    }
+  }
+}

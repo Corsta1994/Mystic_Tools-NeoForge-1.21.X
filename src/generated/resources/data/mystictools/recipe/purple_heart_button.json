@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "redstone",
+  "group": "purple_heart",
+  "ingredients": [
+    {
+      "item": "mystictools:purple_heart_planks"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "id": "mystictools:purple_heart_button"
+  }
+}

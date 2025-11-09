@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "mystictools:block/purple_heart_log_top",
+    "side": "mystictools:block/purple_heart_log"
+  }
+}

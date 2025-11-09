@@ -1,0 +1,19 @@
+{
+  "entries": [
+    "mystictools:chilli_seeds_to_short_grass",
+    "mystictools:corn_seeds_to_short_grass",
+    "mystictools:pineapple_seeds_to_short_grass",
+    "mystictools:tomato_seeds_to_short_grass",
+    "mystictools:pepper_seeds_to_short_grass",
+    "mystictools:lettuce_seeds_to_short_grass",
+    "mystictools:rice_seeds_to_short_grass",
+    "mystictools:chilli_seeds_to_tall_grass",
+    "mystictools:corn_seeds_to_tall_grass",
+    "mystictools:pineapple_seeds_to_tall_grass",
+    "mystictools:tomato_seeds_to_tall_grass",
+    "mystictools:pepper_seeds_to_tall_grass",
+    "mystictools:lettuce_seeds_to_tall_grass",
+    "mystictools:rice_seeds_to_tall_grass"
+  ],
+  "replace": false
+}

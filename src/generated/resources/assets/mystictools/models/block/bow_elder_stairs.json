@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "mystictools:block/bow_elder_planks",
+    "side": "mystictools:block/bow_elder_planks",
+    "top": "mystictools:block/bow_elder_planks"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "mystictools:item/tools/red_steel_axe_active"
+  }
+}

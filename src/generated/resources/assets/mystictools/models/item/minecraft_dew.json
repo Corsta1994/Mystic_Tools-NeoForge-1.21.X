@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "mystictools:item/foods/minecraft_dew"
+  }
+}
