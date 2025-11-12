@@ -37,8 +37,6 @@ public class MysticFurnaceRecipeProvider extends RecipeProvider implements ICond
 
         oreSmelting(recipeOutput, TIN_SMELTABLES, RecipeCategory.MISC, ItemsRegister.TIN_INGOT.get(), 0.25f, 200, "tin_ingot");
         oreBlasting(recipeOutput, TIN_SMELTABLES, RecipeCategory.MISC, ItemsRegister.TIN_INGOT.get(), 0.25f, 100, "tin_ingot");
-        oreSmelting(recipeOutput, TIN_SMELTABLES, RecipeCategory.MISC, ItemsRegister.TIN_DUST.get(), 0.25f, 200, "tin_ingot");
-        oreBlasting(recipeOutput, TIN_SMELTABLES, RecipeCategory.MISC, ItemsRegister.TIN_DUST.get(), 0.25f, 100, "tin_ingot");
         oreSmelting(recipeOutput, BRONZE_SMELTABLES, RecipeCategory.MISC, ItemsRegister.BRONZE_INGOT.get(), 0.25f, 200, "bronze_ingot");
         oreBlasting(recipeOutput, BRONZE_SMELTABLES, RecipeCategory.MISC, ItemsRegister.BRONZE_INGOT.get(), 0.25f, 100, "bronze_ingot");
         oreSmelting(recipeOutput, COPPER_SMELTABLES, RecipeCategory.MISC, Items.COPPER_INGOT, 0.25f, 200, "copper_ingot");

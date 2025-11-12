@@ -5,11 +5,18 @@ import net.corstagamingmods.mystictools.item.ItemsRegister;
 import net.corstagamingmods.mystictools.loot.CustomItemModifier;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
+import net.minecraft.resources.ResourceLocation;
+import net.minecraft.world.entity.Entity;
+import net.minecraft.world.entity.boss.enderdragon.EnderDragon;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.storage.loot.predicates.LootItemBlockStatePropertyCondition;
 import net.minecraft.world.level.storage.loot.predicates.LootItemCondition;
 import net.minecraft.world.level.storage.loot.predicates.LootItemRandomChanceCondition;
+import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.neoforge.common.data.GlobalLootModifierProvider;
+import net.neoforged.neoforge.common.loot.AddTableLootModifier;
+import net.neoforged.neoforge.common.loot.LootTableIdCondition;
+import net.neoforged.neoforge.event.entity.living.LivingDropsEvent;
 
 import java.util.concurrent.CompletableFuture;
 
@@ -76,5 +83,12 @@ public class MysticGlobalLootTableModifierProvider extends GlobalLootModifierPro
                 new CustomItemModifier(new LootItemCondition[]{
                         LootItemBlockStatePropertyCondition.hasBlockStateProperties(Blocks.TALL_GRASS).build(),
                         LootItemRandomChanceCondition.randomChance(0.125f).build()}, ItemsRegister.RICE_SEEDS.get()));
+
+        this.add("dragon_heart_from_ender_dragonr",
+                new CustomItemModifier(new LootItemCondition[] {
+                        new LootTableIdCondition.Builder(ResourceLocation.withDefaultNamespace("entities/ender_dragon")).build(),
+                        LootItemRandomChanceCondition.randomChance(0.1f).build()
+                }, ItemsRegister.DRAGON_HEART.get()));
     }
 }
+

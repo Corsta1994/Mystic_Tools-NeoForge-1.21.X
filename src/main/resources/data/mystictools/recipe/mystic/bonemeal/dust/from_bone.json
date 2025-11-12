@@ -1,0 +1,10 @@
+{
+  "type": "mystictools:mystic_crusher",
+  "ingredient": {
+    "item": "minecraft:bone"
+  },
+  "result": {
+    "count": 6,
+    "id": "minecraft:bone_meal"
+  }
+}

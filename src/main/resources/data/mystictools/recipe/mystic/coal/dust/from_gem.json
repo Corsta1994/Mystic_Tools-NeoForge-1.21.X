@@ -1,0 +1,9 @@
+{
+  "type": "mystictools:mystic_crusher",
+  "ingredient": {
+    "item": "minecraft:coal"
+  },
+  "result": {
+    "id": "mystictools:coal_dust"
+  }
+}

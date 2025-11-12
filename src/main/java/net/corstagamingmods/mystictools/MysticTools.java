@@ -4,17 +4,22 @@ import net.corstagamingmods.mystictools.block.entity.CustomBlockEntities;
 import net.corstagamingmods.mystictools.block.entity.renderer.PedestalBlockEntityRenderer;
 import net.corstagamingmods.mystictools.enchantment.CustomEnchantmentEffects;
 import net.corstagamingmods.mystictools.block.BlockRegister;
+import net.corstagamingmods.mystictools.item.curios.MysticCurioBase;
 import net.corstagamingmods.mystictools.loot.CustomLootModifier;
+import net.corstagamingmods.mystictools.recipe.MysticRecipes;
 import net.corstagamingmods.mystictools.screen.CustomMenuTypes;
+import net.corstagamingmods.mystictools.screen.custom.MysticCrusherScreen;
 import net.corstagamingmods.mystictools.screen.custom.PedestalScreen;
 import net.corstagamingmods.mystictools.util.CustomCreativeModeTabs;
 import net.corstagamingmods.mystictools.item.ItemsRegister;
 import net.corstagamingmods.mystictools.sound.ThePartyNextDoorSounds;
 import net.corstagamingmods.mystictools.util.CustomItemProperties;
 import net.minecraft.world.item.CreativeModeTabs;
+import net.minecraft.world.item.ItemStack;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
+import net.neoforged.neoforge.capabilities.RegisterCapabilitiesEvent;
 import net.neoforged.neoforge.client.event.EntityRenderersEvent;
 import net.neoforged.neoforge.client.event.RegisterMenuScreensEvent;
 import org.slf4j.Logger;
@@ -31,6 +36,7 @@ import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent;
 import net.neoforged.neoforge.event.server.ServerStartingEvent;
 
+
 @Mod(MysticTools.MOD_ID)
 public class MysticTools {
     public static final String MOD_ID = "mystictools";
@@ -42,8 +48,6 @@ public class MysticTools {
     public MysticTools(IEventBus modEventBus, ModContainer modContainer) {
         // Register the commonSetup method for modloading
         modEventBus.addListener(this::commonSetup);
-
-
 
         // Register ourselves for server and other game events we are interested in.
         // Note that this is necessary if and only if we want *this* class (ExampleMod) to respond directly to events.
@@ -61,6 +65,7 @@ public class MysticTools {
         CustomLootModifier.register(modEventBus);
         CustomBlockEntities.register(modEventBus);
         CustomMenuTypes.register(modEventBus);
+        MysticRecipes.register(modEventBus);
 
         // Register our mod's ModConfigSpec so that FML can create and load the config file for us
         modContainer.registerConfig(ModConfig.Type.COMMON, Config.SPEC);
@@ -91,6 +96,8 @@ public class MysticTools {
 
         }
     }
+
+
     @EventBusSubscriber(modid = MOD_ID, value = Dist.CLIENT)
     public static class ClientModEvents {
         @SubscribeEvent
@@ -104,6 +111,7 @@ public class MysticTools {
         @SubscribeEvent
         public static void registerScreens(RegisterMenuScreensEvent event) {
             event.register(CustomMenuTypes.PEDESTAL_MENU.get(), PedestalScreen::new);
+            event.register(CustomMenuTypes.MYSTIC_CRUSHER_MENU.get(), MysticCrusherScreen::new);
         }
     }
 

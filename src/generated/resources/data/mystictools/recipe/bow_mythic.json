@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "mystictools:mystic_steel_block"
+    },
+    "B": {
+      "item": "mystictools:mystic_gem"
+    },
+    "C": {
+      "item": "mystictools:dragon_heart"
+    },
+    "D": {
+      "item": "mystictools:carbon_fiber_infused_string"
+    }
+  },
+  "pattern": [
+    " AD",
+    "BCD",
+    " AD"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mystictools:bow_mythic"
+  }
+}

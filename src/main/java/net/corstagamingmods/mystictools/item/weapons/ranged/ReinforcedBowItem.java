@@ -6,6 +6,6 @@ import net.minecraft.world.item.*;
 public class ReinforcedBowItem extends ReinforcedBaseBow {
 
     public ReinforcedBowItem() {
-        super(new Properties().durability(1024).fireResistant().rarity(Rarity.RARE));
+        super(new Properties().durability(1024).fireResistant().rarity(Rarity.UNCOMMON));
     }
 }

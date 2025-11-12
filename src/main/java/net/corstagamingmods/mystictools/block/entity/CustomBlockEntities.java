@@ -17,7 +17,12 @@ public class CustomBlockEntities {
             BLOCK_ENTITIES.register("pedestal_be", () -> BlockEntityType.Builder.of(
                     PedestalBlockEntity::new, BlockRegister.PEDESTAL.get()).build(null));
 
+    public static final Supplier<BlockEntityType<MysticCrusherEntity>> MYSTIC_CRUSHER_BE =
+            BLOCK_ENTITIES.register("mystic_crusher_be", () -> BlockEntityType.Builder.of(
+                    MysticCrusherEntity::new, BlockRegister.MYSTIC_CRUSHER.get()).build(null));
+
     public static void register(IEventBus eventBus) {
         BLOCK_ENTITIES.register(eventBus);
     }
 }
+

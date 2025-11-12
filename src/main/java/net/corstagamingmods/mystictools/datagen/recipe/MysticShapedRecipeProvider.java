@@ -84,19 +84,21 @@ public class MysticShapedRecipeProvider extends RecipeProvider implements ICondi
 
         ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ItemsRegister.STEEL_COMPOUND.get())
                 .pattern("AAA").pattern("ABA").pattern("AAA")
-                .define('A', ItemsRegister.COAL_DUST.get()).define('B', Items.IRON_INGOT)
+                .define('A', ItemsRegister.COAL_DUST.get()).define('B', ItemsRegister.IRON_DUST)
                 .unlockedBy("has_bronze_ingot", has(ItemsRegister.COAL_DUST)).save(recipeOutput);
 
         ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ItemsRegister.RED_STEEL_COMPOUND.get())
-                .pattern("AAA").pattern("ABA").pattern("AAA")
+                .pattern("CAC").pattern("ABA").pattern("CAC")
                 .define('A', ItemsRegister.RED_COAL_DUST.get())
                 .define('B', ItemsRegister.STEEL_INGOT)
+                .define('C', Items.NETHERITE_INGOT)
                 .unlockedBy("has_bronze_ingot", has(ItemsRegister.RED_COAL_DUST)).save(recipeOutput);
 
         ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ItemsRegister.MYSTIC_STEEL_COMPOUND.get())
-                .pattern("AAA").pattern("ABA").pattern("AAA")
+                .pattern("CAC").pattern("ABA").pattern("CAC")
                 .define('A', ItemsRegister.MYSTIC_DUST.get())
                 .define('B', ItemsRegister.RED_STEEL_INGOT)
+                .define('C', Items.NETHER_STAR)
                 .unlockedBy("has_bronze_ingot", has(ItemsRegister.MYSTIC_DUST)).save(recipeOutput);
         //Foods
         ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ItemsRegister.ENCHANTED_MYSTIC_APPLE.get())
@@ -110,5 +112,16 @@ public class MysticShapedRecipeProvider extends RecipeProvider implements ICondi
                 .define('A', ItemsRegister.MYSTIC_STEEL_NUGGET.get())
                 .define('B', Items.GOLDEN_CARROT)
                 .unlockedBy("has_mystic_steel_nugget", has(ItemsRegister.MYSTIC_STEEL_NUGGET)).save(recipeOutput);
+        //Misc
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ItemsRegister.CARBON_FIBER_INFUSED_STRING.get())
+                .pattern(" A ").pattern("ABA").pattern(" A ")
+                .define('A', ItemsRegister.COAL_DUST.get())
+                .define('B', Items.STRING)
+                .unlockedBy("has_coal_dust", has(ItemsRegister.COAL_DUST)).save(recipeOutput);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ItemsRegister.MYSTIC_ROD.get())
+                .pattern("  A").pattern(" A ").pattern("A  ")
+                .define('A', BlockRegister.ENCHANTED_MYSTIC_LOG.get())
+                .unlockedBy("has_mystic_log", has(BlockRegister.ENCHANTED_MYSTIC_LOG)).save(recipeOutput);
     }
 }

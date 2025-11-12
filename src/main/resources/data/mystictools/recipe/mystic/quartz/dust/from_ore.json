@@ -1,0 +1,10 @@
+{
+  "type": "mystictools:mystic_crusher",
+  "ingredient": {
+    "item": "minecraft:nether_quartz_ore"
+  },
+  "result": {
+    "count": 4,
+    "id": "minecraft:quartz"
+  }
+}

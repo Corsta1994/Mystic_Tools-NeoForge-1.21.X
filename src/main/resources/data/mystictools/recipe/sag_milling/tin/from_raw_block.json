@@ -1,0 +1,35 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "enderio_machines"
+    }
+  ],
+  "type": "enderio:sag_milling",
+  "energy": 2400,
+  "input": {
+    "id": "mystictools:raw_tin_block"
+  },
+  "outputs": [
+    {
+      "item": {
+        "count": 9,
+        "id": "mystictools:tin_dust"
+      }
+    },
+    {
+      "chance": 0.25,
+      "item": {
+        "count": 9,
+        "id": "mystictools:tin_dust"
+      }
+    },
+    {
+      "chance": 0.2,
+      "item": {
+        "count": 9,
+        "id": "mystictools:iron_dust"
+      }
+    }
+  ]
+}

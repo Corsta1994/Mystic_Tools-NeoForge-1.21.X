@@ -7,13 +7,13 @@ import net.minecraft.core.HolderLookup;
 import net.minecraft.data.PackOutput;
 import net.minecraft.data.tags.ItemTagsProvider;
 import net.minecraft.resources.ResourceLocation;
-import net.minecraft.tags.BlockTags;
 import net.minecraft.tags.ItemTags;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.item.Item;
 import net.neoforged.neoforge.common.Tags;
 import net.neoforged.neoforge.common.data.BlockTagsProvider;
 import net.neoforged.neoforge.common.data.ExistingFileHelper;
+import top.theillusivec4.curios.api.extensions.ICurioSlotExtension;
 
 import java.util.concurrent.CompletableFuture;
 
@@ -50,8 +50,6 @@ public class MysticItemTagProvider extends ItemTagsProvider {
     public static final TagKey<Item> BOWS = forgeTag("tools/bow");
     public static final TagKey<Item> RANGED_WEAPON = forgeTag("tools/ranged_weapon");
     public static final TagKey<Item> MELEE_WEAPON = forgeTag("tools/melee_weapon");
-
-    public static final TagKey<Item> ALLTHEMODIUM = forgeTag("ores/allthemodium");
 
 //    public static final TagKey<Item> STORAGEBLOCKS = forgeTag("storage_blocks");
 

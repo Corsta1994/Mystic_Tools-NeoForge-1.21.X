@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "mystictools:mystic_steel_block"
+    },
+    "B": {
+      "item": "mystictools:mystic_gem"
+    },
+    "C": {
+      "item": "mystictools:dragon_heart"
+    }
+  },
+  "pattern": [
+    "ABA",
+    "BCB",
+    "A A"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mystictools:mythic_mystic_leggings"
+  }
+}

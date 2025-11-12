@@ -100,10 +100,10 @@
   "item.mystictools.mythic_axe": "Mythic Mystic Axe",
   "item.mystictools.mythic_hoe": "Mythic Mystic hoe",
   "item.mystictools.bow_mythic": "Mythic Bow",
-  "item.mystictools.mythic_helmet": "Mythic Mystic helmet",
-  "item.mystictools.mythic_chestplate": "Mythic Mystic Chestplate",
-  "item.mystictools.mythic_leggings": "Mythic Mystic Leggings",
-  "item.mystictools.mythic_boots": "Mythic Mystic Boots",
+  "item.mystictools.mythic_mystic_helmet": "Mythic Mystic helmet",
+  "item.mystictools.mythic_mystic_chestplate": "Mythic Mystic Chestplate",
+  "item.mystictools.mythic_mystic_leggings": "Mythic Mystic Leggings",
+  "item.mystictools.mythic_mystic_boots": "Mythic Mystic Boots",
   "trim_material.mystictools.mythic_mystic": "Mythic Mystic Material",
 
   "storage_block_comment" : "Storage Blocks",
@@ -111,6 +111,9 @@
   "block.mystictools.tin_block": "Block of Tin",
   "block.mystictools.bronze_block": "Block of Bronze",
   "block.mystictools.red_coal_block": "Red Coal Block",
+  "block.mystictools.steel_block": "Steel Block",
+  "block.mystictools.red_steel_block": "Red Steel Block",
+  "block.mystictools.mystic_steel_block": "Mystic Steel Block",
 
   "ores_comment" : "Ores",
   "block.mystictools.tin_ore": "Tin Ore",
@@ -177,6 +180,7 @@
   "item.mystictools.hot_chocolate": "Hot Chocolate",
   "item.mystictools.enchanted_mystic_apple": "Enchanted Mystic Apple",
   "item.mystictools.mystic_apple": "Mystic Apple",
+  "item.mystictools.mystic_carrot": "Mystic Carrot",
 
   "seeds_comment" : "Seeds",
   "item.mystictools.chilli_seeds": "Chilli Seeds",
@@ -192,7 +196,7 @@
   "block.mystictools.lettuce_crop": "Lettuce Crop",
   "block.mystictools.pineapple_crop": "Pineapple Crop",
   "block.mystictools.rice_crop": "Rice Crop",
-  "block.mystictools.core_crop": "Corn Crop",
+  "block.mystictools.corn_crop": "Corn Crop",
   "block.mystictools.tomato_crop": "Tomato Crop",
   "block.mystictools.pepper_crop": "Tomato Crop",
   "block.mystictools.coffee_bush": "Coffee Bean Bush",
@@ -288,6 +292,7 @@
 
   "block_entity_comment" : "Block Entity",
   "block.mystictools.pedestal": "Pedestal",
+  "block.mystictools.mystic_crusher" : "Mystic Crusher",
 
   "misc_comment" : "Misc",
   "item.mystictools.bow_test": "Bow o' Testing",
@@ -295,6 +300,8 @@
   "item.mystictools.mystic_armor_trim_smithing_template": "Mystic Smithing Template",
   "trim_pattern.mystictools.mystic": "Mystic Armor Trim",
   "item.mystictools.carbon_fiber_infused_string": "Carbon Infused String",
+  "item.mystictools.dragon_heart": "Heart of the Ender Dragon",
+  "item.mystictools.mystic_rod": "Enchanted Mystic Rod",
 
   "music_disc_comment" : "Music Disc",
   "item.mystictools.the_party_next_door_music_disc": "Mystic Music Disc",
@@ -322,5 +329,12 @@
   "tooltip.mystictools.allayplush.tooltip": "Makes Allay sounds when right clicked in world!.",
   "block.mystictools.allay": "Allay",
   "block.mystictools.yellow_allay": "Allay (Yellow)",
-  "tooltip.mystictools.axolotlplush.tooltip": "Makes Axolotl sounds when right clicked in world!."
+  "tooltip.mystictools.axolotlplush.tooltip": "Makes Axolotl sounds when right clicked in world!.",
+
+  "curios_comment" : "Curios",
+  "curios.identifier.mystic_ring_slot": "Mystic Ring",
+  "curios.identifier.mystic_back_slot": "Mystic Back",
+  "curios.identifier.mystic_necklace_slot": "Mystic Necklace",
+  "curios.identifier.mystic_belt_slot": "Mystic Belt",
+  "item.mystictools.mystic_flight_ring": "Mystic Ring of Flight"
 }

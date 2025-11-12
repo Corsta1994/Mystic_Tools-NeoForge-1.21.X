@@ -24,7 +24,7 @@ public class RedSteelGearRecipeProvider extends RecipeProvider implements ICondi
                 .pattern(" S ")
                 .pattern(" S ")
                 .define('T', ItemsRegister.RED_STEEL_INGOT.get())
-                .define('S', Items.STICK).unlockedBy("has_red_steel",
+                .define('S', ItemsRegister.MYSTIC_ROD).unlockedBy("has_red_steel",
                         has(ItemsRegister.RED_STEEL_INGOT)).save(recipeOutput);
 
         ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ItemsRegister.RED_STEEL_AXE.get())
@@ -32,7 +32,7 @@ public class RedSteelGearRecipeProvider extends RecipeProvider implements ICondi
                 .pattern("TS ")
                 .pattern(" S ")
                 .define('T', ItemsRegister.RED_STEEL_INGOT.get())
-                .define('S', Items.STICK).unlockedBy("has_red_steel",
+                .define('S', ItemsRegister.MYSTIC_ROD).unlockedBy("has_red_steel",
                         has(ItemsRegister.RED_STEEL_INGOT)).save(recipeOutput);
 
         ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ItemsRegister.RED_STEEL_SHOVEL.get())
@@ -40,7 +40,7 @@ public class RedSteelGearRecipeProvider extends RecipeProvider implements ICondi
                 .pattern(" S ")
                 .pattern(" S ")
                 .define('T', ItemsRegister.RED_STEEL_INGOT.get())
-                .define('S', Items.STICK).unlockedBy("has_red_steel",
+                .define('S', ItemsRegister.MYSTIC_ROD).unlockedBy("has_red_steel",
                         has(ItemsRegister.RED_STEEL_INGOT)).save(recipeOutput);
 
         ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ItemsRegister.RED_STEEL_SWORD.get())
@@ -48,7 +48,7 @@ public class RedSteelGearRecipeProvider extends RecipeProvider implements ICondi
                 .pattern(" T ")
                 .pattern(" S ")
                 .define('T', ItemsRegister.RED_STEEL_INGOT.get())
-                .define('S', Items.STICK).unlockedBy("has_red_steel",
+                .define('S', ItemsRegister.MYSTIC_ROD).unlockedBy("has_red_steel",
                         has(ItemsRegister.RED_STEEL_INGOT)).save(recipeOutput);
 
         ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ItemsRegister.RED_STEEL_PICKAXE.get())
@@ -56,36 +56,45 @@ public class RedSteelGearRecipeProvider extends RecipeProvider implements ICondi
                 .pattern(" S ")
                 .pattern(" S ")
                 .define('T', ItemsRegister.RED_STEEL_INGOT.get())
-                .define('S', Items.STICK).unlockedBy("has_red_steel",
+                .define('S', ItemsRegister.MYSTIC_ROD).unlockedBy("has_red_steel",
+                        has(ItemsRegister.RED_STEEL_INGOT)).save(recipeOutput);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ItemsRegister.REINFORCED_BOW.get())
+                .pattern(" TS")
+                .pattern("TNS")
+                .pattern(" TS")
+                .define('T', ItemsRegister.RED_STEEL_INGOT.get())
+                .define('S', ItemsRegister.CARBON_FIBER_INFUSED_STRING)
+                .define('N', Items.NETHER_STAR).unlockedBy("has_red_steel",
                         has(ItemsRegister.RED_STEEL_INGOT)).save(recipeOutput);
 
         //Armor
-//        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ItemsRegister.RED_STEEL_HELMET.get())
-//                .pattern("TTT")
-//                .pattern("T T")
-//                .pattern("   ")
-//                .define('T', ItemsRegister.RED_STEEL_INGOT.get()).unlockedBy("has_red_steel",
-//                        has(ItemsRegister.RED_STEEL_INGOT)).save(recipeOutput);
-//
-//        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ItemsRegister.RED_STEEL_CHESTPLATE.get())
-//                .pattern("T T")
-//                .pattern("TTT")
-//                .pattern("TTT")
-//                .define('T', ItemsRegister.RED_STEEL_INGOT.get()).unlockedBy("has_red_steel",
-//                        has(ItemsRegister.RED_STEEL_INGOT)).save(recipeOutput);
-//
-//        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ItemsRegister.RED_STEEL_LEGGINGS.get())
-//                .pattern("TTT")
-//                .pattern("T T")
-//                .pattern("T T")
-//                .define('T', ItemsRegister.RED_STEEL_INGOT.get()).unlockedBy("has_red_steel",
-//                        has(ItemsRegister.RED_STEEL_INGOT)).save(recipeOutput);
-//
-//        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ItemsRegister.RED_STEEL_BOOTS.get())
-//                .pattern("T T")
-//                .pattern("T T")
-//                .pattern("   ")
-//                .define('T', ItemsRegister.RED_STEEL_INGOT.get()).unlockedBy("has_red_steel",
-//                        has(ItemsRegister.RED_STEEL_INGOT)).save(recipeOutput);
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ItemsRegister.RED_STEEL_HELMET.get())
+                .pattern("TTT")
+                .pattern("T T")
+                .pattern("   ")
+                .define('T', ItemsRegister.RED_STEEL_INGOT.get()).unlockedBy("has_red_steel",
+                        has(ItemsRegister.RED_STEEL_INGOT)).save(recipeOutput);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ItemsRegister.RED_STEEL_CHESTPLATE.get())
+                .pattern("T T")
+                .pattern("TTT")
+                .pattern("TTT")
+                .define('T', ItemsRegister.RED_STEEL_INGOT.get()).unlockedBy("has_red_steel",
+                        has(ItemsRegister.RED_STEEL_INGOT)).save(recipeOutput);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ItemsRegister.RED_STEEL_LEGGINGS.get())
+                .pattern("TTT")
+                .pattern("T T")
+                .pattern("T T")
+                .define('T', ItemsRegister.RED_STEEL_INGOT.get()).unlockedBy("has_red_steel",
+                        has(ItemsRegister.RED_STEEL_INGOT)).save(recipeOutput);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ItemsRegister.RED_STEEL_BOOTS.get())
+                .pattern("T T")
+                .pattern("T T")
+                .pattern("   ")
+                .define('T', ItemsRegister.RED_STEEL_INGOT.get()).unlockedBy("has_red_steel",
+                        has(ItemsRegister.RED_STEEL_INGOT)).save(recipeOutput);
     }
 }

@@ -7,12 +7,15 @@
     },
     "B": {
       "item": "mystictools:red_steel_ingot"
+    },
+    "C": {
+      "item": "minecraft:nether_star"
     }
   },
   "pattern": [
-    "AAA",
+    "CAC",
     "ABA",
-    "AAA"
+    "CAC"
   ],
   "result": {
     "count": 1,

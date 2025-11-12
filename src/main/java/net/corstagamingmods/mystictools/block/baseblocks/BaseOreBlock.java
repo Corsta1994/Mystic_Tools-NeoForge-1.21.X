@@ -15,7 +15,6 @@ import net.minecraft.world.level.block.state.BlockState;
 
 import java.util.function.Function;
 
-
 //Thank You BlakeBr0 of CucumberLib (Used Under MIT Licence)
 public class BaseOreBlock extends BaseBlock {
     private final IntProvider xpRange;

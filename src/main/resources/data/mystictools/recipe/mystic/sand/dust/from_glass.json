@@ -1,0 +1,9 @@
+{
+  "type": "mystictools:mystic_crusher",
+  "ingredient": {
+    "tag": "c:glass_blocks"
+  },
+  "result": {
+    "id": "minecraft:sand"
+  }
+}

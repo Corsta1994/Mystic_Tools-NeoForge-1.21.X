@@ -1,0 +1,9 @@
+{
+  "type": "mystictools:mystic_crusher",
+  "ingredient": {
+    "item": "mystictools:bronze_ingot"
+  },
+  "result": {
+    "id": "mystictools:bronze_dust"
+  }
+}

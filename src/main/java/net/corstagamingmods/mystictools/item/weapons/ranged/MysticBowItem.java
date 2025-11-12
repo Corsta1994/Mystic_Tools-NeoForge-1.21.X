@@ -6,6 +6,6 @@ import net.minecraft.world.item.*;
 public class MysticBowItem extends MysticBaseBow {
 
     public MysticBowItem() {
-        super(new Properties().durability(1024).fireResistant().rarity(Rarity.EPIC));
+        super(new Properties().durability(1024).fireResistant().rarity(Rarity.RARE));
     }
 }

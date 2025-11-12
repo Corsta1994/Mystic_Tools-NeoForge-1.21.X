@@ -52,6 +52,7 @@ public class MysticBlockTagProvider extends BlockTagsProvider {
         tag(BlockTags.MINEABLE_WITH_PICKAXE).add(BlockRegister.STEEL_BLOCK.get());
         tag(BlockTags.MINEABLE_WITH_PICKAXE).add(BlockRegister.RED_STEEL_BLOCK.get());
         tag(BlockTags.MINEABLE_WITH_PICKAXE).add(BlockRegister.MYSTIC_STEEL_BLOCK.get());
+        tag(BlockTags.MINEABLE_WITH_PICKAXE).add(BlockRegister.MYSTIC_CRUSHER.get());
 
         tag(BlockTags.INCORRECT_FOR_WOODEN_TOOL).add(BlockRegister.NETHER_MYSTIC_ORE.get());
         tag(BlockTags.INCORRECT_FOR_WOODEN_TOOL).add(BlockRegister.END_MYSTIC_ORE.get());

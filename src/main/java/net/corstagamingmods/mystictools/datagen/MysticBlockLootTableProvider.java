@@ -152,11 +152,7 @@ public class MysticBlockLootTableProvider extends BlockLootSubProvider {
 
         //Entity Blocks
         dropSelf(BlockRegister.PEDESTAL.get());
-
-
-
-
-
+        dropSelf(BlockRegister.MYSTIC_CRUSHER.get());
 
         HolderLookup.RegistryLookup<Enchantment> registrylookup = this.registries.lookupOrThrow(Registries.ENCHANTMENT);
 

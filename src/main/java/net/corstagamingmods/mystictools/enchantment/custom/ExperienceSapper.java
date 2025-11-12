@@ -10,7 +10,6 @@ import net.minecraft.world.item.enchantment.effects.EnchantmentEntityEffect;
 
 import net.minecraft.world.phys.Vec3;
 
-
 public record ExperienceSapper() implements EnchantmentEntityEffect {
     public static final MapCodec<ExperienceSapper> CODEC = MapCodec.unit(ExperienceSapper::new);
 

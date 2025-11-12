@@ -1,0 +1,9 @@
+{
+  "type": "mystictools:mystic_crusher",
+  "ingredient": {
+    "item": "minecraft:iron_ingot"
+  },
+  "result": {
+    "id": "mystictools:iron_dust"
+  }
+}

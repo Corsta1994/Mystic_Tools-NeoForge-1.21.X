@@ -1,6 +1,7 @@
 package net.corstagamingmods.mystictools.screen;
 
 import net.corstagamingmods.mystictools.MysticTools;
+import net.corstagamingmods.mystictools.screen.custom.MysticCrusherMenu;
 import net.corstagamingmods.mystictools.screen.custom.PedestalMenu;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.world.inventory.AbstractContainerMenu;
@@ -17,6 +18,9 @@ public class CustomMenuTypes {
 
     public static final DeferredHolder<MenuType<?>, MenuType<PedestalMenu>> PEDESTAL_MENU =
             registerMenuType("pedestal_menu", PedestalMenu::new);
+
+    public static final DeferredHolder<MenuType<?>, MenuType<MysticCrusherMenu>> MYSTIC_CRUSHER_MENU =
+            registerMenuType("mystic_crusher_menu", MysticCrusherMenu::new);
 
     private static <T extends AbstractContainerMenu>DeferredHolder<MenuType<?>, MenuType<T>> registerMenuType(String name,
                                                                                                               IContainerFactory<T> factory) {

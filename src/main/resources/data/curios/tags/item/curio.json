@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "mystictools:red_fox",
+    "mystictools:sleeping_red_fox",
+    "mystictools:snow_fox",
+    "mystictools:sleeping_snow_fox",
+    "mystictools:allay",
+    "mystictools:yellow_allay"
+  ]
+}

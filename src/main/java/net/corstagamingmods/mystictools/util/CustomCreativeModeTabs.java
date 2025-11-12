@@ -38,6 +38,16 @@ public class CustomCreativeModeTabs {
                         output.accept(ItemsRegister.STEEL_COMPOUND);
                         output.accept(ItemsRegister.RED_STEEL_COMPOUND);
                         output.accept(ItemsRegister.MYSTIC_STEEL_COMPOUND);
+                        output.accept(ItemsRegister.RED_STEEL_INGOT);
+                        output.accept(ItemsRegister.STEEL_INGOT);
+                        output.accept(ItemsRegister.STEEL_DUST);
+                        output.accept(ItemsRegister.RED_STEEL_DUST);
+                        output.accept(ItemsRegister.MYSTIC_STEEL_DUST);
+                        output.accept(ItemsRegister.STEEL_NUGGET);
+                        output.accept(ItemsRegister.RED_STEEL_NUGGET);
+                        output.accept(ItemsRegister.MYSTIC_STEEL_NUGGET);
+                        output.accept(ItemsRegister.DRAGON_HEART);
+                        output.accept(ItemsRegister.MYSTIC_ROD);
                         //Weapons and Tools
                         output.accept(ItemsRegister.REINFORCED_BOW);
                         output.accept(ItemsRegister.MYSTIC_BOW);
@@ -161,6 +171,10 @@ public class CustomCreativeModeTabs {
                         output.accept(BlockRegister.STRIPPED_ENCHANTED_MYSTIC_WOOD);
                         output.accept(BlockRegister.ENCHANTED_MYSTIC_PLANKS);
                         output.accept(BlockRegister.ENCHANTED_MYSTIC_LEAVES);
+                        output.accept(BlockRegister.EXPERIENCE_ORE);
+                        output.accept(BlockRegister.END_EXPERIENCE_ORE);
+                        output.accept(BlockRegister.DEEPSLATE_EXPERIENCE_ORE);
+                        output.accept(BlockRegister.NETHER_EXPERIENCE_ORE);
 
                         output.accept(BlockRegister.BLOODWOOD_STAIRS);
                         output.accept(BlockRegister.BLOODWOOD_SLAB);
@@ -209,6 +223,7 @@ public class CustomCreativeModeTabs {
                         output.accept(BlockRegister.TEST_BLOCK_WALL);
 
                         output.accept(BlockRegister.PEDESTAL);
+                        output.accept(BlockRegister.MYSTIC_CRUSHER);
 
                     }).build());
     public static final Supplier<CreativeModeTab> MYSTIC_TOOLS_FOOD_TAB = CREATIVE_MODE_TAB.register("mystic_tools_foods_tab",

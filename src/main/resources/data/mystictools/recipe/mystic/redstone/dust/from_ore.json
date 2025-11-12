@@ -1,0 +1,10 @@
+{
+  "type": "mystictools:mystic_crusher",
+  "ingredient": {
+    "item": "minecraft:redstone_ore"
+  },
+  "result": {
+    "count": 8,
+    "id": "minecraft:redstone"
+  }
+}

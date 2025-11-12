@@ -1,6 +1,7 @@
 package net.corstagamingmods.mystictools.item;
 
 import net.corstagamingmods.mystictools.block.BlockRegister;
+import net.corstagamingmods.mystictools.item.curios.rings.MysticFlightRing;
 import net.corstagamingmods.mystictools.item.armors.bronze.BronzeBootsItem;
 import net.corstagamingmods.mystictools.item.armors.bronze.BronzeChestplateItem;
 import net.corstagamingmods.mystictools.item.armors.bronze.BronzeHelmetItem;
@@ -28,7 +29,9 @@ import net.corstagamingmods.mystictools.item.armors.tin.TinLeggingsItem;
 import net.corstagamingmods.mystictools.item.foods.*;
 import net.corstagamingmods.mystictools.item.foods.kitchenware.MixingBowlItem;
 import net.corstagamingmods.mystictools.item.materials.CarbonFiberStringItem;
+import net.corstagamingmods.mystictools.item.materials.DragonHeartItem;
 import net.corstagamingmods.mystictools.item.materials.DummyItem;
+import net.corstagamingmods.mystictools.item.materials.MysticRodItem;
 import net.corstagamingmods.mystictools.item.materials.dusts.*;
 import net.corstagamingmods.mystictools.item.materials.ingots.*;
 import net.corstagamingmods.mystictools.item.materials.nuggets.*;
@@ -117,6 +120,8 @@ public class ItemsRegister {
     public static final DeferredItem<Item> STEEL_DUST = ITEMS.register("steel_dust", SteelDustItem::new);
     public static final DeferredItem<Item> RED_STEEL_DUST = ITEMS.register("red_steel_dust", RedSteelDustItem::new);
     public static final DeferredItem<Item> MYSTIC_STEEL_DUST = ITEMS.register("mystic_steel_dust", MysticSteelDustItem::new);
+    public static final DeferredItem<Item> DRAGON_HEART = ITEMS.register("dragon_heart", DragonHeartItem::new);
+    public static final DeferredItem<Item> MYSTIC_ROD = ITEMS.register("mystic_rod", MysticRodItem::new);
     //Music
     public static final DeferredItem<Item> THE_PARTY_NEXT_DOOR_MUSIC_DISC = ITEMS.register("the_party_next_door_music_disc", ThePartyNextDoorDisc::new);
 
@@ -252,6 +257,9 @@ public class ItemsRegister {
     public static final DeferredItem<Item> ICED_MOCHA = ITEMS.register("iced_mocha", IcedMochaItem::new);
     public static final DeferredItem<Item> HOT_COFFEE = ITEMS.register("hot_coffee", HotCoffeeItem::new);
     public static final DeferredItem<Item> ICED_COFFEE = ITEMS.register("iced_coffee", IcedCoffeeItem::new);
+    //Curios
+    public static final DeferredItem<Item> MYSTIC_FLIGHT_RING = ITEMS.register("mystic_flight_ring", MysticFlightRing::new);
+
     //KitchenWare
     public static final DeferredItem<Item> MIXING_BOWL = ITEMS.register("mixing_bowl", MixingBowlItem::new);
     //Trims

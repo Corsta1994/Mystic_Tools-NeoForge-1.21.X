@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": {
+      "item": "mystictools:mystic_steel_ingot"
+    },
+    "S": {
+      "item": "mystictools:mystic_rod"
+    }
+  },
+  "pattern": [
+    "AA ",
+    "AS ",
+    " S "
+  ],
+  "result": {
+    "count": 1,
+    "id": "mystictools:mystic_steel_axe"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "mystictools:mystic_crusher",
+  "ingredient": {
+    "item": "mystictools:raw_tin_block"
+  },
+  "result": {
+    "count": 18,
+    "id": "mystictools:tin_dust"
+  }
+}

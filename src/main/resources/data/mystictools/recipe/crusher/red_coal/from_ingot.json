@@ -1,0 +1,16 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "immersiveengineering"
+    }
+  ],
+  "type": "immersiveengineering:crusher",
+  "energy": 51200,
+  "input": {
+    "item": "mystictools:red_coal"
+  },
+  "result": {
+    "item": "mystictools:red_coal_dust"
+  }
+}

@@ -7,12 +7,15 @@
     },
     "B": {
       "item": "mystictools:steel_ingot"
+    },
+    "C": {
+      "item": "minecraft:netherite_ingot"
     }
   },
   "pattern": [
-    "AAA",
+    "CAC",
     "ABA",
-    "AAA"
+    "CAC"
   ],
   "result": {
     "count": 1,
