@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "mystictools:mystic_gem_from_blasting_mystic_dust"
+        "recipe": "mystictools:mystic_diamond"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -26,7 +26,7 @@
   ],
   "rewards": {
     "recipes": [
-      "mystictools:mystic_gem_from_blasting_mystic_dust"
+      "mystictools:mystic_diamond"
     ]
   }
 }

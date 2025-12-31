@@ -123,5 +123,11 @@ public class MysticShapedRecipeProvider extends RecipeProvider implements ICondi
                 .pattern("  A").pattern(" A ").pattern("A  ")
                 .define('A', BlockRegister.ENCHANTED_MYSTIC_LOG.get())
                 .unlockedBy("has_mystic_log", has(BlockRegister.ENCHANTED_MYSTIC_LOG)).save(recipeOutput);
+
+        ShapedRecipeBuilder.shaped(RecipeCategory.MISC, ItemsRegister.MYSTIC_DIAMOND.get())
+                .pattern("AAA").pattern("ABA").pattern("AAA")
+                .define('A', ItemsRegister.MYSTIC_DUST.get())
+                .define('B', Items.DIAMOND)
+                .unlockedBy("has_mystic_dust", has(ItemsRegister.MYSTIC_DUST)).save(recipeOutput);
     }
 }

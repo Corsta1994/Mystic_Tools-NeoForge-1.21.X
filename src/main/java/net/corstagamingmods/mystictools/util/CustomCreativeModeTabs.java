@@ -48,6 +48,7 @@ public class CustomCreativeModeTabs {
                         output.accept(ItemsRegister.MYSTIC_STEEL_NUGGET);
                         output.accept(ItemsRegister.DRAGON_HEART);
                         output.accept(ItemsRegister.MYSTIC_ROD);
+                        output.accept(ItemsRegister.MYSTIC_DIAMOND);
                         //Weapons and Tools
                         output.accept(ItemsRegister.REINFORCED_BOW);
                         output.accept(ItemsRegister.MYSTIC_BOW);

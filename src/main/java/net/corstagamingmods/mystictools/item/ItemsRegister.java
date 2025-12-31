@@ -35,6 +35,7 @@ import net.corstagamingmods.mystictools.item.materials.MysticRodItem;
 import net.corstagamingmods.mystictools.item.materials.dusts.*;
 import net.corstagamingmods.mystictools.item.materials.ingots.*;
 import net.corstagamingmods.mystictools.item.materials.nuggets.*;
+import net.corstagamingmods.mystictools.item.materials.rare.MysticDiamondItem;
 import net.corstagamingmods.mystictools.item.materials.rare.MysticDustItem;
 import net.corstagamingmods.mystictools.item.materials.rare.MysticGemItem;
 import net.corstagamingmods.mystictools.item.materials.rare.RedCoalItem;
@@ -94,6 +95,7 @@ public class ItemsRegister {
     public static final DeferredItem<Item> TIN_INGOT = ITEMS.register("tin_ingot", TinIngotItem::new);
     public static final DeferredItem<Item> MYSTIC_DUST = ITEMS.register("mystic_dust", MysticDustItem::new);
     public static final DeferredItem<Item> MYSTIC_GEM = ITEMS.register("mystic_gem", MysticGemItem::new);
+    public static final DeferredItem<Item> MYSTIC_DIAMOND = ITEMS.register("mystic_diamond", MysticDiamondItem::new);
     public static final DeferredItem<Item> BRONZE_INGOT = ITEMS.register("bronze_ingot", BronzeIngotItem::new);
     public static final DeferredItem<Item> RAW_TIN = ITEMS.register("raw_tin", RawTinItem::new);
     public static final DeferredItem<Item> TIN_DUST = ITEMS.register("tin_dust", TinDustItem::new);

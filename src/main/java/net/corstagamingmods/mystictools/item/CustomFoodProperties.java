@@ -14,8 +14,8 @@ public class CustomFoodProperties {
             .saturationModifier(0.25f)
             .build();
     public static final FoodProperties PINEAPPLE = new FoodProperties.Builder()
-            .nutrition(1)
-            .saturationModifier(0.25f)
+            .nutrition(2)
+            .saturationModifier(0.5f)
             .build();
     public static final FoodProperties TOMATO = new FoodProperties.Builder()
             .nutrition(1)

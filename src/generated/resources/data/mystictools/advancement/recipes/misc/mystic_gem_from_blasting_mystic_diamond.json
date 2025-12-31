@@ -1,11 +1,11 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "has_mystic_dust": {
+    "has_mystic_diamond": {
       "conditions": {
         "items": [
           {
-            "items": "mystictools:mystic_dust"
+            "items": "mystictools:mystic_diamond"
           }
         ]
       },
@@ -13,7 +13,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "mystictools:mystic_gem_from_smelting_mystic_dust"
+        "recipe": "mystictools:mystic_gem_from_blasting_mystic_diamond"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
@@ -21,12 +21,12 @@
   "requirements": [
     [
       "has_the_recipe",
-      "has_mystic_dust"
+      "has_mystic_diamond"
     ]
   ],
   "rewards": {
     "recipes": [
-      "mystictools:mystic_gem_from_smelting_mystic_dust"
+      "mystictools:mystic_gem_from_blasting_mystic_diamond"
     ]
   }
 }

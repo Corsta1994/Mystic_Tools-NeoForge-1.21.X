@@ -121,6 +121,7 @@ public class MysticItemModelProvider extends ItemModelProvider {
         singleTexture(ItemsRegister.DUMMY_ITEM.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/dummy_item"));
         singleTexture(ItemsRegister.DRAGON_HEART.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/dragon_heart"));
         singleTexture(ItemsRegister.MYSTIC_ROD.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/mystic_rod"));
+        singleTexture(ItemsRegister.MYSTIC_DIAMOND.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/materials/gems/mystic_diamond"));
         //Curio
         singleTexture(ItemsRegister.MYSTIC_FLIGHT_RING.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/curios/rings/mystic_flight_ring"));
         //Armor
