@@ -9,6 +9,6 @@ import net.minecraft.world.item.component.Unbreakable;
 public class MysticSteelPickaxeItem extends PickaxeItem {
     public MysticSteelPickaxeItem() {
         super(MysticMythicToolTiers.MYSTIC_STEEL, new Properties()
-                .attributes(PickaxeItem.createAttributes(MysticMythicToolTiers.MYSTIC_STEEL, 23,-2.4f)).rarity(Rarity.RARE));
+                .attributes(PickaxeItem.createAttributes(MysticMythicToolTiers.MYSTIC_STEEL, 23,-2.4f)).rarity(Rarity.RARE).fireResistant());
     }
 }

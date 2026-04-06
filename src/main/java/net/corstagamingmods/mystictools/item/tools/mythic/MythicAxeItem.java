@@ -9,6 +9,6 @@ import net.minecraft.world.item.component.Unbreakable;
 public class MythicAxeItem extends AxeItem {
     public MythicAxeItem() {
         super(MysticMythicToolTiers.MYTHIC, new Properties()
-                .attributes(AxeItem.createAttributes(MysticMythicToolTiers.MYTHIC, 73,-1.5f)).component(DataComponents.UNBREAKABLE, new Unbreakable(false)).rarity(Rarity.EPIC));
+                .attributes(AxeItem.createAttributes(MysticMythicToolTiers.MYTHIC, 73,-1.5f)).component(DataComponents.UNBREAKABLE, new Unbreakable(false)).rarity(Rarity.EPIC).fireResistant());
     }
 }

@@ -9,6 +9,6 @@ import net.minecraft.world.item.component.Unbreakable;
 public class MysticSteelShovelItem extends ShovelItem {
     public MysticSteelShovelItem() {
         super(MysticMythicToolTiers.MYSTIC_STEEL, new Properties()
-                .attributes(ShovelItem.createAttributes(MysticMythicToolTiers.MYSTIC_STEEL, 20.5f,-3.0f)).rarity(Rarity.RARE));
+                .attributes(ShovelItem.createAttributes(MysticMythicToolTiers.MYSTIC_STEEL, 20.5f,-3.0f)).rarity(Rarity.RARE).fireResistant());
     }
 }

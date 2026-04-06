@@ -2,6 +2,6 @@
   "parent": "minecraft:block/template_orientable_trapdoor_bottom",
   "render_type": "minecraft:cutout",
   "textures": {
-    "texture": "mystictools:block/bow_elder_door_bottom"
+    "texture": "mystictools:block/bow_elder_trapdoor"
   }
 }

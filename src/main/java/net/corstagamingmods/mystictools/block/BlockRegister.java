@@ -191,11 +191,11 @@ public abstract class BlockRegister {
     public static final DeferredBlock<DoorBlock> ENCHANTED_MYSTIC_DOOR = registerBlock("enchanted_mystic_door", () -> new DoorBlock(BlockSetType.CHERRY, BlockBehaviour.Properties.of().strength(1f).noOcclusion()));
     public static final DeferredBlock<DoorBlock> TEST_BLOCK_DOOR = registerBlock("test_block_door", () -> new DoorBlock(BlockSetType.IRON, BlockBehaviour.Properties.of().strength(1f).noOcclusion().requiresCorrectToolForDrops()));
     //Trap Door
-    public static final DeferredBlock<TrapDoorBlock> BLOODWOOD_TRAPDOOR= registerBlock("bloodwood_trapdoor", () -> new TrapDoorBlock(BlockSetType.CHERRY, BlockBehaviour.Properties.of().strength(1f)));
-    public static final DeferredBlock<TrapDoorBlock> BOW_ELDER_TRAPDOOR = registerBlock("bow_elder_trapdoor", () -> new TrapDoorBlock(BlockSetType.CHERRY, BlockBehaviour.Properties.of().strength(1f)));
-    public static final DeferredBlock<TrapDoorBlock> PURPLE_HEART_TRAPDOOR = registerBlock("purple_heart_trapdoor", () -> new TrapDoorBlock(BlockSetType.CHERRY, BlockBehaviour.Properties.of().strength(1f)));
-    public static final DeferredBlock<TrapDoorBlock> ENCHANTED_MYSTIC_TRAPDOOR = registerBlock("enchanted_mystic_trapdoor", () -> new TrapDoorBlock(BlockSetType.CHERRY, BlockBehaviour.Properties.of().strength(1f)));
-    public static final DeferredBlock<TrapDoorBlock> TEST_BLOCK_TRAPDOOR = registerBlock("test_block_trapdoor", () -> new TrapDoorBlock(BlockSetType.IRON, BlockBehaviour.Properties.of().strength(1f).requiresCorrectToolForDrops()));
+    public static final DeferredBlock<TrapDoorBlock> BLOODWOOD_TRAPDOOR= registerBlock("bloodwood_trapdoor", () -> new TrapDoorBlock(BlockSetType.CHERRY, BlockBehaviour.Properties.of().noOcclusion().strength(1f)));
+    public static final DeferredBlock<TrapDoorBlock> BOW_ELDER_TRAPDOOR = registerBlock("bow_elder_trapdoor", () -> new TrapDoorBlock(BlockSetType.CHERRY, BlockBehaviour.Properties.of().noOcclusion().strength(1f)));
+    public static final DeferredBlock<TrapDoorBlock> PURPLE_HEART_TRAPDOOR = registerBlock("purple_heart_trapdoor", () -> new TrapDoorBlock(BlockSetType.CHERRY, BlockBehaviour.Properties.of().noOcclusion().strength(1f)));
+    public static final DeferredBlock<TrapDoorBlock> ENCHANTED_MYSTIC_TRAPDOOR = registerBlock("enchanted_mystic_trapdoor", () -> new TrapDoorBlock(BlockSetType.CHERRY, BlockBehaviour.Properties.of().noOcclusion().strength(1f)));
+    public static final DeferredBlock<TrapDoorBlock> TEST_BLOCK_TRAPDOOR = registerBlock("test_block_trapdoor", () -> new TrapDoorBlock(BlockSetType.IRON, BlockBehaviour.Properties.of().noOcclusion().strength(1f).requiresCorrectToolForDrops()));
     //Sign
     //Hanging Sign
     //Leaves
@@ -297,12 +297,12 @@ public abstract class BlockRegister {
     public static final DeferredBlock<Block> PEDESTAL = registerBlock("pedestal", () -> new PedestalBlock(BlockBehaviour.Properties.of().strength(2f).noOcclusion()));
     public static final DeferredBlock<Block> MYSTIC_CRUSHER = registerBlock("mystic_crusher", () -> new MysticCrusher(BlockBehaviour.Properties.of().strength(2f).noOcclusion().requiresCorrectToolForDrops()));
     //Plush
-    public static final DeferredBlock<Block> RED_FOX = registerBlock("red_fox", () -> new FoxPlush(BlockBehaviour.Properties.of().noOcclusion().noCollission().strength(1f)));
-    public static final DeferredBlock<Block> SLEEPING_RED_FOX = registerBlock("sleeping_red_fox", () -> new FoxPlush(BlockBehaviour.Properties.of().noOcclusion().noCollission().strength(1f)));
-    public static final DeferredBlock<Block> SNOW_FOX = registerBlock("snow_fox", () -> new FoxPlush(BlockBehaviour.Properties.of().noCollission().noCollission().strength(1f)));
-    public static final DeferredBlock<Block> SLEEPING_SNOW_FOX = registerBlock("sleeping_snow_fox", () -> new FoxPlush(BlockBehaviour.Properties.of().noOcclusion().noCollission().strength(1f)));
-    public static final DeferredBlock<Block> ALLAY = registerBlock("allay", () -> new AllayPlush(BlockBehaviour.Properties.of().noOcclusion().noCollission().strength(1f)));
-    public static final DeferredBlock<Block> YELLOW_ALLAY = registerBlock("yellow_allay", () -> new AllayPlush(BlockBehaviour.Properties.of().noOcclusion().noCollission().strength(1f)));
+    public static final DeferredBlock<Block> RED_FOX = registerBlock("red_fox", () -> new FoxPlush(BlockBehaviour.Properties.of().sound(SoundType.WOOL).noOcclusion().noCollission().strength(1f)));
+    public static final DeferredBlock<Block> SLEEPING_RED_FOX = registerBlock("sleeping_red_fox", () -> new FoxPlush(BlockBehaviour.Properties.of().sound(SoundType.WOOL).noOcclusion().noCollission().strength(1f)));
+    public static final DeferredBlock<Block> SNOW_FOX = registerBlock("snow_fox", () -> new FoxPlush(BlockBehaviour.Properties.of().noCollission().sound(SoundType.WOOL).noCollission().strength(1f)));
+    public static final DeferredBlock<Block> SLEEPING_SNOW_FOX = registerBlock("sleeping_snow_fox", () -> new FoxPlush(BlockBehaviour.Properties.of().sound(SoundType.WOOL).noOcclusion().noCollission().strength(1f)));
+    public static final DeferredBlock<Block> ALLAY = registerBlock("allay", () -> new AllayPlush(BlockBehaviour.Properties.of().noOcclusion().sound(SoundType.WOOL).noCollission().strength(1f)));
+    public static final DeferredBlock<Block> YELLOW_ALLAY = registerBlock("yellow_allay", () -> new AllayPlush(BlockBehaviour.Properties.of().sound(SoundType.WOOL).noOcclusion().noCollission().strength(1f)));
     //Crops
     public static final DeferredBlock<Block> CHILLI_CROP = registerBlock("chilli_crop", () -> new ChilliCropBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.WHEAT)));
     public static final DeferredBlock<Block> LETTUCE_CROP = registerBlock("lettuce_crop", () -> new LettuceCropBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.WHEAT)));

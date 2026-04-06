@@ -9,6 +9,6 @@ import net.minecraft.world.item.component.Unbreakable;
 public class MythicHoeItem extends HoeItem {
     public MythicHoeItem() {
         super(MysticMythicToolTiers.MYTHIC, new Properties()
-                .attributes(HoeItem.createAttributes(MysticMythicToolTiers.MYTHIC, 19,-1.0f)).component(DataComponents.UNBREAKABLE, new Unbreakable(false)).rarity(Rarity.EPIC));
+                .attributes(HoeItem.createAttributes(MysticMythicToolTiers.MYTHIC, 19,-1.0f)).component(DataComponents.UNBREAKABLE, new Unbreakable(false)).rarity(Rarity.EPIC).fireResistant());
     }
 }

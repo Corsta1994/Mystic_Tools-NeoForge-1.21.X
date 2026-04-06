@@ -93,11 +93,11 @@ public class MysticBlockStateProvider extends BlockStateProvider {
         doorBlockWithRenderType(BlockRegister.ENCHANTED_MYSTIC_DOOR.get(), modLoc("block/enchanted_mystic_door_bottom"), modLoc("block/enchanted_mystic_door_top"), "cutout");
         doorBlockWithRenderType(BlockRegister.TEST_BLOCK_DOOR.get(), modLoc("block/test_block_door_bottom"), modLoc("block/test_block_door_top"), "cutout");
 
-        trapdoorBlockWithRenderType(BlockRegister.BLOODWOOD_TRAPDOOR.get(), modLoc("block/bloodwood_door_bottom"), true, "cutout");
-        trapdoorBlockWithRenderType(BlockRegister.BOW_ELDER_TRAPDOOR.get(), modLoc("block/bow_elder_door_bottom"), true, "cutout");
-        trapdoorBlockWithRenderType(BlockRegister.PURPLE_HEART_TRAPDOOR.get(), modLoc("block/purple_heart_door_bottom"),true, "cutout");
-        trapdoorBlockWithRenderType(BlockRegister.ENCHANTED_MYSTIC_TRAPDOOR.get(), modLoc("block/enchanted_mystic_door_bottom"), true, "cutout");
-        trapdoorBlockWithRenderType(BlockRegister.TEST_BLOCK_TRAPDOOR.get(), modLoc("block/test_block_door_bottom"),true, "cutout");
+        trapdoorBlockWithRenderType(BlockRegister.BLOODWOOD_TRAPDOOR.get(), modLoc("block/bloodwood_trapdoor"), true, "cutout");
+        trapdoorBlockWithRenderType(BlockRegister.BOW_ELDER_TRAPDOOR.get(), modLoc("block/bow_elder_trapdoor"), true, "cutout");
+        trapdoorBlockWithRenderType(BlockRegister.PURPLE_HEART_TRAPDOOR.get(), modLoc("block/purple_heart_trapdoor"),true, "cutout");
+        trapdoorBlockWithRenderType(BlockRegister.ENCHANTED_MYSTIC_TRAPDOOR.get(), modLoc("block/enchanted_mystic_trapdoor"), true, "cutout");
+        trapdoorBlockWithRenderType(BlockRegister.TEST_BLOCK_TRAPDOOR.get(), modLoc("block/test_block_trapdoor"),true, "cutout");
 
         wallBlock(BlockRegister.TEST_BLOCK_WALL.get(), blockTexture(BlockRegister.TEST_BLOCK.get()));
 
