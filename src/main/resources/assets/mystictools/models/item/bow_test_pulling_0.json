@@ -1,6 +1,0 @@
-{
-    "parent": "item/bow",
-    "textures": {
-        "layer0": "mystictools:item/bows/bow_test_pulling_0"
-    }
-}

@@ -1,6 +1,6 @@
 package net.corstagamingmods.mystictools.block.custom;
 
-import net.corstagamingmods.mystictools.block.BlockRegister;
+import net.corstagamingmods.mystictools.block.BlocksRegister;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.world.item.AxeItem;
@@ -34,29 +34,29 @@ public class CustomFlammableRotatedPillarBlock extends RotatedPillarBlock {
     @Override
     public @Nullable BlockState getToolModifiedState(BlockState state, UseOnContext context, ItemAbility itemAbility, boolean simulate) {
         if(context.getItemInHand().getItem()instanceof AxeItem) {
-            if(state.is(BlockRegister.BLOODWOOD_LOG)) {
-                    BlockRegister.STRIPPED_BLOODWOOD_LOG.get().defaultBlockState().setValue(AXIS, state.getValue(AXIS));
+            if(state.is(BlocksRegister.BLOODWOOD_LOG)) {
+                    BlocksRegister.STRIPPED_BLOODWOOD_LOG.get().defaultBlockState().setValue(AXIS, state.getValue(AXIS));
                     }
-            if(state.is(BlockRegister.BLOODWOOD_WOOD)) {
-                    BlockRegister.STRIPPED_BLOODWOOD_WOOD.get().defaultBlockState().setValue(AXIS, state.getValue(AXIS));
+            if(state.is(BlocksRegister.BLOODWOOD_WOOD)) {
+                    BlocksRegister.STRIPPED_BLOODWOOD_WOOD.get().defaultBlockState().setValue(AXIS, state.getValue(AXIS));
                     }
-            if(state.is(BlockRegister.BOW_ELDER_LOG)) {
-                    BlockRegister.STRIPPED_BOW_ELDER_LOG.get().defaultBlockState().setValue(AXIS, state.getValue(AXIS));
+            if(state.is(BlocksRegister.BOW_ELDER_LOG)) {
+                    BlocksRegister.STRIPPED_BOW_ELDER_LOG.get().defaultBlockState().setValue(AXIS, state.getValue(AXIS));
                     }
-            if(state.is(BlockRegister.BOW_ELDER_WOOD)) {
-                    BlockRegister.STRIPPED_BOW_ELDER_WOOD.get().defaultBlockState().setValue(AXIS, state.getValue(AXIS));
+            if(state.is(BlocksRegister.BOW_ELDER_WOOD)) {
+                    BlocksRegister.STRIPPED_BOW_ELDER_WOOD.get().defaultBlockState().setValue(AXIS, state.getValue(AXIS));
                     }
-            if(state.is(BlockRegister.PURPLE_HEART_LOG)) {
-                    BlockRegister.STRIPPED_PURPLE_HEART_LOG.get().defaultBlockState().setValue(AXIS, state.getValue(AXIS));
+            if(state.is(BlocksRegister.PURPLE_HEART_LOG)) {
+                    BlocksRegister.STRIPPED_PURPLE_HEART_LOG.get().defaultBlockState().setValue(AXIS, state.getValue(AXIS));
                     }
-            if(state.is(BlockRegister.PURPLE_HEART_WOOD)) {
-                    BlockRegister.STRIPPED_PURPLE_HEART_WOOD.get().defaultBlockState().setValue(AXIS, state.getValue(AXIS));
+            if(state.is(BlocksRegister.PURPLE_HEART_WOOD)) {
+                    BlocksRegister.STRIPPED_PURPLE_HEART_WOOD.get().defaultBlockState().setValue(AXIS, state.getValue(AXIS));
                     }
-            if(state.is(BlockRegister.ENCHANTED_MYSTIC_LOG)) {
-                    BlockRegister.STRIPPED_ENCHANTED_MYSTIC_LOG.get().defaultBlockState().setValue(AXIS, state.getValue(AXIS));
+            if(state.is(BlocksRegister.ENCHANTED_MYSTIC_LOG)) {
+                    BlocksRegister.STRIPPED_ENCHANTED_MYSTIC_LOG.get().defaultBlockState().setValue(AXIS, state.getValue(AXIS));
                     }
-            if(state.is(BlockRegister.ENCHANTED_MYSTIC_WOOD)) {
-                    BlockRegister.STRIPPED_ENCHANTED_MYSTIC_WOOD.get().defaultBlockState().setValue(AXIS, state.getValue(AXIS));
+            if(state.is(BlocksRegister.ENCHANTED_MYSTIC_WOOD)) {
+                    BlocksRegister.STRIPPED_ENCHANTED_MYSTIC_WOOD.get().defaultBlockState().setValue(AXIS, state.getValue(AXIS));
                     }
         }
         return super.getToolModifiedState(state, context, itemAbility, simulate);

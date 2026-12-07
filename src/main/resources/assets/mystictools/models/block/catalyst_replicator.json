@@ -1,0 +1,12 @@
+{
+"parent": "minecraft:block/cube",
+"textures": {
+"particle": "mystictools:block/catalyst_replicator_front",
+"north": "mystictools:block/catalyst_replicator_front",
+"south": "mystictools:block/machine_casing_side",
+"east": "mystictools:block/machine_casing_side",
+"west": "mystictools:block/machine_casing_side",
+"up": "mystictools:block/catalyst_replicator_top",
+"down": "mystictools:block/machine_casing_side"
+}
+}

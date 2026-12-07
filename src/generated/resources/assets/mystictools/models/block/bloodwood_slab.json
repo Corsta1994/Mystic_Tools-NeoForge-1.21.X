@@ -1,8 +1,0 @@
-{
-  "parent": "minecraft:block/slab",
-  "textures": {
-    "bottom": "mystictools:block/bloodwood_planks",
-    "side": "mystictools:block/bloodwood_planks",
-    "top": "mystictools:block/bloodwood_planks"
-  }
-}

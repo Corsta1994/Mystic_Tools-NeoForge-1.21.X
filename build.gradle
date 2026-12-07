@@ -19,9 +19,23 @@ group = mod_group_id
 
 repositories {
     // Add here additional repositories if required by some of the dependencies below.
+//    maven {
+//        name = "Illusive Soulworks maven"
+//        url = "https://theillusivec4.top"
+//    }
+    maven {
+        name = "Jared's maven"
+        url = "https://maven.blamejared.com"
+    }
     maven {
         name = "Illusive Soulworks maven"
         url = "https://maven.theillusivec4.top/"
+    }
+    maven {
+        url "https://cursemaven.com"
+        content {
+            includeGroup "curse.maven"
+        }
     }
 }
 
@@ -118,7 +132,17 @@ configurations {
 dependencies {
     compileOnly "top.theillusivec4.curios:curios-neoforge:9.5.1+1.21.1:api"
     // Use the full Curios API jar at runtime
-    runtimeOnly "top.theillusivec4.curios:curios-neoforge:9.5.1+1.21.1"
+    localRuntime "top.theillusivec4.curios:curios-neoforge:9.5.1+1.21.1"
+
+    // JEI for NeoForge 1.21.1 (via CurseMaven)
+    compileOnly "mezz.jei:jei-1.21.1-common-api:19.70.0.469"
+    compileOnly "mezz.jei:jei-1.21.1-neoforge-api:19.70.0.469"
+    localRuntime "mezz.jei:jei-1.21.1-neoforge:19.70.0.469"
+
+    // Optional compile-time compatibility with Draconic Evolution & Brandon's Core (1.21.1)
+    // Replace the file IDs at the end with the exact CurseForge file IDs of the jars in your run/mods folder!
+    compileOnly "curse.maven:draconic-evolution-223565:8797042"
+    compileOnly "curse.maven:brandons-core-231382:7130990"
     // Example optional mod dependency with JEI
     // The JEI API is declared for compile time use, while the full JEI artifact is used at runtime
     // compileOnly "mezz.jei:jei-${mc_version}-common-api:${jei_version}"

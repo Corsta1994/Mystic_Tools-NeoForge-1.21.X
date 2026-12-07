@@ -144,6 +144,7 @@ public class CustomFoodProperties {
     public static final FoodProperties HOT_CHOCOLATE = new FoodProperties.Builder()
             .nutrition(1)
             .saturationModifier(0.25f)
+            .effect(() -> new MobEffectInstance(MobEffects.MOVEMENT_SPEED,1000,0),1)
             .build();
     public static final FoodProperties HOT_COFFEE = new FoodProperties.Builder()
             .nutrition(1)
@@ -156,6 +157,7 @@ public class CustomFoodProperties {
     public static final FoodProperties CHILLI_CON_CARNE_WITH_RICE = new FoodProperties.Builder()
             .nutrition(1)
             .saturationModifier(0.25f)
+            .effect(() -> new MobEffectInstance(MobEffects.FIRE_RESISTANCE,6000,0),1)
             .build();
     public static final FoodProperties COFFEE_BEAN = new FoodProperties.Builder()
             .nutrition(1)
@@ -165,7 +167,7 @@ public class CustomFoodProperties {
             .effect(() -> new MobEffectInstance(MobEffects.WEAKNESS,200,2),1)
             .build();
     public static final FoodProperties MYSTIC_APPLE = new FoodProperties.Builder()
-            .nutrition(10)
+            .nutrition(20)
             .saturationModifier(1f)
             .alwaysEdible()
             .effect(() -> new MobEffectInstance(MobEffects.REGENERATION,400,2),1)
@@ -179,7 +181,7 @@ public class CustomFoodProperties {
             .effect(() -> new MobEffectInstance(MobEffects.NIGHT_VISION,6000,0),1)
             .build();
     public static final FoodProperties ENCHANTED_MYSTIC_APPLE = new FoodProperties.Builder()
-            .nutrition(20)
+            .nutrition(40)
             .saturationModifier(1f)
             .alwaysEdible()
             .effect(() -> new MobEffectInstance(MobEffects.REGENERATION,12000,4),1)
@@ -188,7 +190,7 @@ public class CustomFoodProperties {
             .effect(() -> new MobEffectInstance(MobEffects.WATER_BREATHING,12000,0),1)
             .effect(() -> new MobEffectInstance(MobEffects.GLOWING,12000,0),1)
             .effect(() -> new MobEffectInstance(MobEffects.ABSORPTION,12000,9),1)
-            .effect(() -> new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE,12000,1),1)
+            .effect(() -> new MobEffectInstance(MobEffects.DAMAGE_RESISTANCE,12000,3),1)
             .effect(() -> new MobEffectInstance(MobEffects.NIGHT_VISION,12000,0),1)
             .build();
 }

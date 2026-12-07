@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/template_anvil",
+  "textures": {
+    "particle": "mystictools:block/red_steel_anvil_bottom",
+    "body": "mystictools:block/red_steel_anvil_bottom",
+    "top": "mystictools:block/red_steel_anvil_top"
+  }
+}

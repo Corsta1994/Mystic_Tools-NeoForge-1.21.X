@@ -1,6 +1,6 @@
 package net.corstagamingmods.mystictools.screen.custom;
 
-import net.corstagamingmods.mystictools.block.BlockRegister;
+import net.corstagamingmods.mystictools.block.BlocksRegister;
 import net.corstagamingmods.mystictools.block.entity.PedestalBlockEntity;
 import net.corstagamingmods.mystictools.screen.CustomMenuTypes;
 import net.minecraft.network.FriendlyByteBuf;
@@ -86,7 +86,7 @@ public class PedestalMenu extends AbstractContainerMenu {
     @Override
     public boolean stillValid(Player player) {
         return stillValid(ContainerLevelAccess.create(level, blockEntity.getBlockPos()),
-                player, BlockRegister.PEDESTAL.get());
+                player, BlocksRegister.PEDESTAL.get());
     }
 
     private void addPlayerInventory(Inventory playerInventory) {

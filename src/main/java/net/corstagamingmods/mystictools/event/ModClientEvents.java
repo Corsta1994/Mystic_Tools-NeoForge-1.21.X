@@ -34,7 +34,7 @@ public class ModClientEvents {
             fovModifier *= 1f - deltaTicks * 0.15f;
             event.setNewFovModifier(fovModifier);
         }
-        if(event.getPlayer().isUsingItem() && event.getPlayer().getUseItem().getItem() == ItemsRegister.TEST_BOW.get()) {
+        if(event.getPlayer().isUsingItem() && event.getPlayer().getUseItem().getItem() == ItemsRegister.MYTHIC_BOW.get()) {
             float fovModifier = 1f;
             int ticksUsingItem = event.getPlayer().getTicksUsingItem();
             float deltaTicks = (float)ticksUsingItem / 20f;

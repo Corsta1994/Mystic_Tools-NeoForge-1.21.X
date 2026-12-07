@@ -7,9 +7,9 @@ import net.corstagamingmods.mystictools.datagen.data.MysticDataProvider;
 import net.corstagamingmods.mystictools.datagen.loottable.MysticGlobalLootTableModifierProvider;
 import net.corstagamingmods.mystictools.datagen.models.MysticItemModelProvider;
 import net.corstagamingmods.mystictools.datagen.models.MysticBlockStateProvider;
-import net.corstagamingmods.mystictools.datagen.recipe.*;
-import net.corstagamingmods.mystictools.datagen.tags.MysticBlockTagProvider;
-import net.corstagamingmods.mystictools.datagen.tags.MysticItemTagProvider;
+import net.corstagamingmods.mystictools.datagen.recipes.*;
+import net.corstagamingmods.mystictools.datagen.recipes.builders.AlloySmeltingRecipeProvider;
+import net.corstagamingmods.mystictools.datagen.tags.*;
 import net.minecraft.Util;
 import net.minecraft.core.HolderLookup;
 import net.minecraft.data.DataGenerator;
@@ -39,26 +39,40 @@ public class DataGenerators {
         CompletableFuture<HolderLookup.Provider> lookupProvider = CompletableFuture.supplyAsync(VanillaRegistries::createLookup, Util.backgroundExecutor());
 
         MysticDataProvider mysticgenerator = new MysticDataProvider();
-        //Data Generator
-        mysticgenerator.addSubProvider(event.includeServer(), new ModDataMapProvider(packOutput, lookupProvider));
-
 
         // Asset Generator
         mysticgenerator.addSubProvider(event.includeClient(), new MysticBlockStateProvider(generator, fileHelper));
         mysticgenerator.addSubProvider(event.includeClient(), new MysticItemModelProvider(generator, fileHelper));
 
         // Language Generator
-//        mysticgenerator.addSubProvider(event.includeClient(), new EnglishLanguageProvider(packOutput));
+        generator.addProvider(event.includeClient(), new ModLanguageProvider(packOutput, "en_us"));
 
+        // Datapack Generator (created before Enchantment Tags so we can share its registry provider)
+        MysticDatapackProvider datapackProvider = new MysticDatapackProvider(packOutput, lookupProvider);
+        mysticgenerator.addSubProvider(event.includeServer(), datapackProvider);
+        //Curios
+        mysticgenerator.addSubProvider(event.includeServer(), new ModCuriosRecipeProvider(packOutput, lookupProvider));
         // Tag Generator
         MysticBlockTagProvider blockTags = new MysticBlockTagProvider(packOutput, lookupProvider, fileHelper);
         mysticgenerator.addSubProvider(event.includeServer(), blockTags);
+        mysticgenerator.addSubProvider(event.includeServer(),
+                new ModEntityTypeTagsProvider(packOutput, lookupProvider, fileHelper));
+        mysticgenerator.addSubProvider(event.includeServer(),
+                new ModPotionTagsProvider(packOutput, lookupProvider, fileHelper));
+
+        generator.addProvider(
+                event.includeServer(),
+                new net.corstagamingmods.mystictools.datagen.recipes.CatalystReplicatorRecipeProvider(packOutput, lookupProvider)
+        );
 
         MysticItemTagProvider itemTags = new MysticItemTagProvider(packOutput, lookupProvider, blockTags, fileHelper);
         mysticgenerator.addSubProvider(event.includeServer(), itemTags);
-        mysticgenerator.addSubProvider(event.includeServer(), new MysticItemTagProvider(packOutput, lookupProvider, blockTags, fileHelper));
 
-         // Recipe Generator
+        // Enchantment Tag Generator (uses datapackProvider.getRegistryProvider())
+        mysticgenerator.addSubProvider(event.includeServer(),
+                new ModEnchantmentTagsProvider(packOutput, datapackProvider.getRegistryProvider(), fileHelper));
+
+        // Recipe Generator
         mysticgenerator.addSubProvider(event.includeServer(), new MysticTrimRecipeProvider(packOutput, lookupProvider));
         mysticgenerator.addSubProvider(event.includeServer(), new MysticShapedRecipeProvider(packOutput, lookupProvider));
         mysticgenerator.addSubProvider(event.includeServer(), new MysticShapelessRecipeProvider(packOutput, lookupProvider));
@@ -70,19 +84,22 @@ public class DataGenerators {
         mysticgenerator.addSubProvider(event.includeServer(), new RedSteelGearRecipeProvider(packOutput, lookupProvider));
         mysticgenerator.addSubProvider(event.includeServer(), new MysticSteelGearRecipeProvider(packOutput, lookupProvider));
         mysticgenerator.addSubProvider(event.includeServer(), new MythicMysticGearRecipeProvider(packOutput, lookupProvider));
+        mysticgenerator.addSubProvider(event.includeServer(), new ModDataMapProvider(packOutput, lookupProvider));
+        mysticgenerator.addSubProvider(event.includeServer(), new MysticAltarRecipeProvider(packOutput, lookupProvider));
+        mysticgenerator.addSubProvider(event.includeServer(), new AlloySmeltingRecipeProvider(packOutput, lookupProvider));
 
-         // Loot Table Generator
+        // Loot Table Generator
         mysticgenerator.addSubProvider(event.includeServer(), new LootTableProvider(packOutput, Collections.emptySet(),
                 List.of(new LootTableProvider.SubProviderEntry(MysticBlockLootTableProvider::new, LootContextParamSets.BLOCK)), event.getLookupProvider()));
-         // Datapack Generator
-        mysticgenerator.addSubProvider(event.includeServer(), new MysticDatapackProvider(packOutput, lookupProvider));
-         // Loot Table Generator
+
+        mysticgenerator.addSubProvider(event.includeServer(),
+                new MysticCrusherRecipeProvider(packOutput, lookupProvider));
+
+
+        // Global Loot Modifier Generator
         mysticgenerator.addSubProvider(event.includeServer(), new MysticGlobalLootTableModifierProvider(packOutput, lookupProvider));
-        //Curios Generator
-//        mysticgenerator.addSubProvider(event.includeServer(), new MysticCuriosProvider(packOutput, fileHelper, lookupProvider));
 
         event.getGenerator().addProvider(
-                // Tell generator to run only when server data are generating
                 event.includeServer(),
                 new MysticCuriosProvider(
                         event.getGenerator().getPackOutput(),
@@ -92,5 +109,4 @@ public class DataGenerators {
 
         generator.addProvider(true, mysticgenerator);
     }
-
 }

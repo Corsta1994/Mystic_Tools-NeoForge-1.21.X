@@ -1,0 +1,6 @@
+{
+"parent": "minecraft:item/handheld",
+"textures": {
+"layer0": "mystictools:item/mystic_wrench_rotate"
+}
+}

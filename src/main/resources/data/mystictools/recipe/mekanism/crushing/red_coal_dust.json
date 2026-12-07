@@ -1,0 +1,11 @@
+{
+  "type":"mekanism:crushing",
+  "input": {
+    "count": 1,
+    "tag": "c:gems/red_coal"
+  },
+  "output":{
+    "count": 1,
+    "id":"mystictools:red_coal_dust"
+  }
+}

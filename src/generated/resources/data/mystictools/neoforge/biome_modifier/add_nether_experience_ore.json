@@ -1,6 +1,0 @@
-{
-  "type": "neoforge:add_features",
-  "biomes": "#minecraft:is_nether",
-  "features": "mystictools:nether_experience_ore_placed",
-  "step": "underground_ores"
-}

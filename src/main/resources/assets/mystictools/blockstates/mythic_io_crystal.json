@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "facing=up":    { "model": "mystictools:block/mythic_io_crystal" },
+    "facing=down":  { "model": "mystictools:block/mythic_io_crystal", "x": 180 },
+    "facing=north": { "model": "mystictools:block/mythic_io_crystal", "x": 90 },
+    "facing=south": { "model": "mystictools:block/mythic_io_crystal", "x": 90, "y": 180 },
+    "facing=east":  { "model": "mystictools:block/mythic_io_crystal", "x": 90, "y": 90 },
+    "facing=west":  { "model": "mystictools:block/mythic_io_crystal", "x": 90, "y": 270 }
+  }
+}

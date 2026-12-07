@@ -1,0 +1,11 @@
+{
+  "type": "botanypots:block_derived_crop",
+  "block": "mystictools:bloodwood_sapling",
+  "grow_time": 1200,
+  "drops": [
+    {
+      "type": "botanypots:loot_table",
+      "table_id": "mystictools:tree_drops/mystictools/bloodwood"
+    }
+  ]
+}

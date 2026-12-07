@@ -1,0 +1,12 @@
+{
+"parent": "minecraft:block/cube",
+"textures": {
+"particle": "mystictools:block/red_steel_generator_front_on",
+"north": "mystictools:block/red_steel_generator_front_on",
+"south": "mystictools:block/red_steel_generator_back_on",
+"east": "mystictools:block/machine_casing_side",
+"west": "mystictools:block/machine_casing_side",
+"up": "mystictools:block/machine_casing_side",
+"down": "mystictools:block/machine_casing_side"
+}
+}

@@ -1,6 +1,7 @@
 package net.corstagamingmods.mystictools.util;
 
 import net.corstagamingmods.mystictools.datagen.tags.MysticItemTagProvider;
+import net.corstagamingmods.mystictools.item.ItemsRegister;
 import net.minecraft.tags.TagKey;
 import net.minecraft.world.item.Tier;
 import net.minecraft.world.item.crafting.Ingredient;
@@ -17,9 +18,15 @@ public class MysticMythicToolTiers implements Tier {
         private float speed;
         private int uses;
 
-    public static final MysticMythicToolTiers RED_STEEL = createTier(MysticTagRegister.INCORRECT_FOR_RED_STEEL_TOOL, 12.0F, 9001,  0.0F, 20, () -> Ingredient.of(MysticItemTagProvider.MYSTIC_STEEL_INGOT));
+    public static final MysticMythicToolTiers RED_STEEL = createTier(MysticTagRegister.INCORRECT_FOR_RED_STEEL_TOOL, 10.0F, 4062,  0.0F, 18, () -> Ingredient.of(MysticItemTagProvider.RED_STEEL_INGOT));
     public static final MysticMythicToolTiers MYSTIC_STEEL = createTier(MysticTagRegister.INCORRECT_FOR_MYSTIC_STEEL_TOOL, 15.0F, 9001,  0.0F, 50, () -> Ingredient.of(MysticItemTagProvider.MYSTIC_STEEL_INGOT));
-    public static final MysticMythicToolTiers MYTHIC = createTier(MysticTagRegister.INCORRECT_FOR_MYTHIC_TOOL, 20.0F, 9001,  0.0F, 200, () -> Ingredient.of(MysticItemTagProvider.MYTHIC_CRYSTAL));
+    public static final MysticMythicToolTiers MYTHIC = createTier(MysticTagRegister.INCORRECT_FOR_MYTHIC_TOOL, 20.0F, 9001,  0.0F, 100, () -> Ingredient.of(MysticItemTagProvider.MYSTIC_GEM));
+    public static final MysticMythicToolTiers CELESTIAL = createTier(
+            MysticTagRegister.INCORRECT_FOR_CELESTIAL_TOOL,
+            28.0F, 99999, 0.0F, 200,
+            () -> Ingredient.EMPTY
+    );
+
     public MysticMythicToolTiers(TagKey<Block> incorrectBlocksForDrops, float speed, int uses, float attackBonus, int enchantmentValue, Supplier<Ingredient> repairIngredient) {
         this.attackBonus = attackBonus;
         this.enchantmentValue = enchantmentValue;

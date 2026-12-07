@@ -1,0 +1,12 @@
+{
+"variants": {
+"facing=north,lit=false": { "model": "mystictools:block/catalyst_replicator" },
+"facing=east,lit=false":  { "model": "mystictools:block/catalyst_replicator", "y": 90 },
+"facing=south,lit=false": { "model": "mystictools:block/catalyst_replicator", "y": 180 },
+"facing=west,lit=false":  { "model": "mystictools:block/catalyst_replicator", "y": 270 },
+"facing=north,lit=true":  { "model": "mystictools:block/catalyst_replicator_on" },
+"facing=east,lit=true":   { "model": "mystictools:block/catalyst_replicator_on", "y": 90 },
+"facing=south,lit=true":  { "model": "mystictools:block/catalyst_replicator_on", "y": 180 },
+"facing=west,lit=true":   { "model": "mystictools:block/catalyst_replicator_on", "y": 270 }
+}
+}

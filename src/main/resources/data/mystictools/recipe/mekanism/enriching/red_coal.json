@@ -1,0 +1,11 @@
+{
+  "type": "mekanism:enriching",
+  "input": {
+    "count": 1,
+    "tag": "c:dusts/red_coal"
+  },
+  "output": {
+    "count": 1,
+    "id": "mystictools:red_coal"
+  }
+}

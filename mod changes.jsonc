@@ -1,0 +1,68 @@
+//Mod Changes
+
+//1. add mini coal/charcoal/red coal (Done)
+//2. create textures for doors/trap doors
+//3. create texture for experience ores (Done)
+//4. create textures for foods
+//5. edit values for foods
+//6. add recipes for foods
+//7. rename internal name for animated blocks (Done)
+//8. add recipes for animated blocks (Done)
+//9. create new tags
+//10. edit current tags on all ores/blocks (If need)
+//11. create texture for mystic rod
+//12. create texture for mythic mystic armor (Done)
+//13. create new texture for mystic dust and ore
+//14. create new animated textures for all discs
+//15. create textures for cooking items
+//16. create new texture for steel compound/ red steel compound/ mythic steel compound
+//17. remove bow o' testing and old mystic crusher (done)
+//18. fix stripped purple heart wood texture (Done)
+//19. create new textures for mystic ores
+//20. add tags to all blocks and items that needs them
+//21. create recipes for plushies (Done)
+//22. add text to items to explain where they come from eg. dragon heart
+//23. add boats
+//24. create smelting recipe for gold/iron dust (Done)
+//25. add gold effect to high tier armor (so piglings ignore the player)
+//26. make unbreakable anvil
+//27. add signs
+//28. fix armor/tool/weapons durability/damage/speed
+
+//new jukebox item that allows it to be bound to a jukebox and warn in a curio slot to show a moveable hud element
+//that shows the current disc playing and if possible show time remaining base on the time in the json file
+
+//Curio item that spawns a pet fox that follows the player named Kit, right clicking the item,
+//changes texture and type of fox spawned (red/snow, red baby/snow baby), it is invinsable and doesnt attack anything
+
+//make it so bees have a chance to spawn with the name Pollen Butt
+
+//Armor upgrades that can replace some of the effects for my armors and add new stuff
+
+//What You Added	Where to Register It
+//New Machine / Block	1. BlocksRegister.java (registerBlock(...))
+//2. CustomBlockEntities.java (BLOCK_ENTITIES.register(...))
+//3. ModMenuTypes.java + RegisterMenuScreensEvent (if it has a GUI)
+//4. ModCreativeTabs.java + en_us.json
+//New Curio Item	1. CuriosCompat.CuriosItems.register()
+//2. CuriosCapHandler.registerCapabilities(...) (CuriosCapability.ITEM + Capabilities.EnergyStorage.ITEM if FE-powered)
+//3. data/curios/tags/item/mystic_*_slot.json
+//4. ModCreativeTabs.java + en_us.json
+//New Network Packet	MysticTools.java -> RegisterPayloadHandlersEvent (registrar.playToServer(...) / playToClient(...))
+//New Recipe Type	CustomRecipes.java (SERIALIZERS.register(...) + TYPES.register(...))
+
+//Add end portal texture to end game tools/weapons/armor with bright magenta hue
+
+//Edit tank/draw slot to be able to be locked via config
+//Add a permission node to bypass the lock do admins or opped players can still edit a tank or drawer
+//Allow/Disallow picking up creative blocks with wrench and pickaxe (op and permission to bypass config option)
+
+//Add teams support to wireless redstone blocks/controller
+//Add public/private and team setting to warp pads
+
+//create my own teams and have it work with ftbteams, opac ect
+
+//FIX MINING DIM
+
+//Make mob capture device the black list capabilities and possible other features
+//Default black list, ENDER_DRAGON, ARMOR_STAND, WITHER, dummmmmmy:target_dummy

@@ -71,22 +71,38 @@ public class PedestalBlock extends BaseEntityBlock {
     protected ItemInteractionResult useItemOn(ItemStack stack, BlockState state, Level level, BlockPos pos,
                                               Player player, InteractionHand hand, BlockHitResult hitResult) {
         if (level.getBlockEntity(pos) instanceof PedestalBlockEntity pedestalBlockEntity) {
-            if (player.isCrouching() && !level.isClientSide()) {
-                ((ServerPlayer) player).openMenu(new SimpleMenuProvider(pedestalBlockEntity, Component.literal("pedestal")), pos);
-                return ItemInteractionResult.SUCCESS;
+            if (player.isCrouching()) {
+                if (!level.isClientSide() && player instanceof ServerPlayer serverPlayer) {
+                    serverPlayer.openMenu(new SimpleMenuProvider(pedestalBlockEntity, Component.literal("Pedestal")), pos);
+                }
+                return ItemInteractionResult.sidedSuccess(level.isClientSide());
             }
-            if (pedestalBlockEntity.inventory.getStackInSlot(0).isEmpty() && !stack.isEmpty()) {
-                pedestalBlockEntity.inventory.insertItem(0, stack.copy(), false);
-                stack.shrink(1);
-                level.playSound(player, pos, SoundEvents.ITEM_PICKUP, SoundSource.BLOCKS, 1f, 2f);
-            } else if (stack.isEmpty()) {
-                ItemStack stackOnPedestal = pedestalBlockEntity.inventory.extractItem(0, 1, false);
-                player.setItemInHand(InteractionHand.MAIN_HAND, stackOnPedestal);
-                pedestalBlockEntity.clearContents();
-                level.playSound(player, pos, SoundEvents.ITEM_PICKUP, SoundSource.BLOCKS, 1f, 1f);
+
+            ItemStack onPedestal = pedestalBlockEntity.inventory.getStackInSlot(0);
+
+            // 1. Empty Pedestal + Holding an Item -> Place 1 item & play sound
+            if (onPedestal.isEmpty() && !stack.isEmpty()) {
+                if (!level.isClientSide()) {
+                    pedestalBlockEntity.inventory.insertItem(0, stack.copyWithCount(1), false);
+                    stack.shrink(1);
+                    level.playSound(null, pos, SoundEvents.ITEM_PICKUP, SoundSource.BLOCKS, 1.0F, 2.0F);
+                }
+                return ItemInteractionResult.sidedSuccess(level.isClientSide());
+            }
+
+            // 2. Occupied Pedestal + Empty Hand -> Take item & play sound
+            if (!onPedestal.isEmpty() && stack.isEmpty()) {
+                if (!level.isClientSide()) {
+                    ItemStack extracted = pedestalBlockEntity.inventory.extractItem(0, 1, false);
+                    player.setItemInHand(hand, extracted);
+                    pedestalBlockEntity.clearContents();
+                    level.playSound(null, pos, SoundEvents.ITEM_PICKUP, SoundSource.BLOCKS, 1.0F, 1.0F);
+                }
+                return ItemInteractionResult.sidedSuccess(level.isClientSide());
             }
         }
 
-        return ItemInteractionResult.SUCCESS;
+        // Empty Pedestal + Empty Hand (or Occupied Pedestal + Holding Item): do nothing and play NO sound!
+        return ItemInteractionResult.PASS_TO_DEFAULT_BLOCK_INTERACTION;
     }
 }

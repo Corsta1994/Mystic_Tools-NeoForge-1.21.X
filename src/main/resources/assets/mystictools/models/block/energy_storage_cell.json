@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "top": "mystictools:block/energy_storage_cell_top",
+    "front": "mystictools:block/energy_storage_cell_front",
+    "side": "mystictools:block/energy_storage_cell_side"
+  }
+}

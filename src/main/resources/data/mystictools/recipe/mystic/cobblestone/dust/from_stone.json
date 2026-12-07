@@ -1,9 +1,0 @@
-{
-  "type": "mystictools:mystic_crusher",
-  "ingredient": {
-    "item": "minecraft:stone"
-  },
-  "result": {
-    "id": "minecraft:cobblestone"
-  }
-}

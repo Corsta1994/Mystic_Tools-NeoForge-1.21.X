@@ -1,7 +1,8 @@
 package net.corstagamingmods.mystictools.datagen.models;
 
 
-import net.corstagamingmods.mystictools.block.BlockRegister;
+import net.corstagamingmods.mystictools.block.BlocksRegister;
+import net.corstagamingmods.mystictools.compat.curios.CuriosCompat;
 import net.corstagamingmods.mystictools.item.ItemsRegister;
 import net.corstagamingmods.mystictools.MysticTools;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -30,7 +31,7 @@ public class MysticItemModelProvider extends ItemModelProvider {
         super(generator.getPackOutput(), MysticTools.MOD_ID, fileHelper);
     }
 
-    private static LinkedHashMap<ResourceKey<TrimMaterial>, Float> trimMaterials = new LinkedHashMap<>();
+    private static final LinkedHashMap<ResourceKey<TrimMaterial>, Float> trimMaterials = new LinkedHashMap<>();
     static {
         trimMaterials.put(TrimMaterials.QUARTZ, 0.1F);
         trimMaterials.put(TrimMaterials.IRON, 0.2F);
@@ -48,48 +49,47 @@ public class MysticItemModelProvider extends ItemModelProvider {
     protected void registerModels() {
         //Block Items
         //Ore
-        withExistingParent(BlockRegister.TIN_ORE.getId().getPath(), modLoc("block/tin_ore"));
-        withExistingParent(BlockRegister.DEEPSLATE_TIN_ORE.getId().getPath(), modLoc("block/deepslate_tin_ore"));
-        withExistingParent(BlockRegister.RED_COAL_ORE.getId().getPath(), modLoc("block/red_coal_ore"));
-        withExistingParent(BlockRegister.DEEPSLATE_RED_COAL_ORE.getId().getPath(), modLoc("block/deepslate_red_coal_ore"));
-        withExistingParent(BlockRegister.NETHER_MYSTIC_ORE.getId().getPath(), modLoc("block/nether_mystic_ore"));
-        withExistingParent(BlockRegister.END_MYSTIC_ORE.getId().getPath(), modLoc("block/end_mystic_ore"));
-        withExistingParent(BlockRegister.EXPERIENCE_ORE.getId().getPath(), modLoc("block/experience_ore"));
-        withExistingParent(BlockRegister.DEEPSLATE_EXPERIENCE_ORE.getId().getPath(), modLoc("block/deepslate_experience_ore"));
-        withExistingParent(BlockRegister.NETHER_EXPERIENCE_ORE.getId().getPath(), modLoc("block/nether_experience_ore"));
-        withExistingParent(BlockRegister.END_EXPERIENCE_ORE.getId().getPath(), modLoc("block/end_experience_ore"));
+        withExistingParent(BlocksRegister.TIN_ORE.getId().getPath(), modLoc("block/tin_ore"));
+        withExistingParent(BlocksRegister.DEEPSLATE_TIN_ORE.getId().getPath(), modLoc("block/deepslate_tin_ore"));
+        withExistingParent(BlocksRegister.RED_COAL_ORE.getId().getPath(), modLoc("block/red_coal_ore"));
+        withExistingParent(BlocksRegister.DEEPSLATE_RED_COAL_ORE.getId().getPath(), modLoc("block/deepslate_red_coal_ore"));
+        withExistingParent(BlocksRegister.NETHER_MYSTIC_ORE.getId().getPath(), modLoc("block/nether_mystic_ore"));
+        withExistingParent(BlocksRegister.END_MYSTIC_ORE.getId().getPath(), modLoc("block/end_mystic_ore"));
+        withExistingParent(BlocksRegister.EXPERIENCE_ORE.getId().getPath(), modLoc("block/experience_ore"));
+        withExistingParent(BlocksRegister.DEEPSLATE_EXPERIENCE_ORE.getId().getPath(), modLoc("block/deepslate_experience_ore"));
+        withExistingParent(BlocksRegister.NETHER_EXPERIENCE_ORE.getId().getPath(), modLoc("block/nether_experience_ore"));
+        withExistingParent(BlocksRegister.END_EXPERIENCE_ORE.getId().getPath(), modLoc("block/end_experience_ore"));
         //Block
-        withExistingParent(BlockRegister.RAW_TIN_BLOCK.getId().getPath(), modLoc("block/raw_tin_block"));
-        withExistingParent(BlockRegister.TIN_BLOCK.getId().getPath(), modLoc("block/tin_block"));
-        withExistingParent(BlockRegister.BRONZE_BLOCK.getId().getPath(), modLoc("block/bronze_block"));
-        withExistingParent(BlockRegister.RED_COAL_BLOCK.getId().getPath(), modLoc("block/red_coal_block"));
-        withExistingParent(BlockRegister.TEST_BLOCK.getId().getPath(), modLoc("block/test_block"));
-        withExistingParent(BlockRegister.STEEL_BLOCK.getId().getPath(), modLoc("block/steel_block"));
-        withExistingParent(BlockRegister.RED_STEEL_BLOCK.getId().getPath(), modLoc("block/red_steel_block"));
-        withExistingParent(BlockRegister.MYSTIC_STEEL_BLOCK.getId().getPath(), modLoc("block/mystic_steel_block"));
+        withExistingParent(BlocksRegister.RAW_TIN_BLOCK.getId().getPath(), modLoc("block/raw_tin_block"));
+        withExistingParent(BlocksRegister.TIN_BLOCK.getId().getPath(), modLoc("block/tin_block"));
+        withExistingParent(BlocksRegister.BRONZE_BLOCK.getId().getPath(), modLoc("block/bronze_block"));
+        withExistingParent(BlocksRegister.RED_COAL_BLOCK.getId().getPath(), modLoc("block/red_coal_block"));
+        withExistingParent(BlocksRegister.ANIMATED_RAINBOW_BLOCK.getId().getPath(), modLoc("block/animated_rainbow_block"));
+        withExistingParent(BlocksRegister.STEEL_BLOCK.getId().getPath(), modLoc("block/steel_block"));
+        withExistingParent(BlocksRegister.RED_STEEL_BLOCK.getId().getPath(), modLoc("block/red_steel_block"));
+        withExistingParent(BlocksRegister.MYSTIC_STEEL_BLOCK.getId().getPath(), modLoc("block/mystic_steel_block"));
 
-        buttonItem(BlockRegister.BLOODWOOD_BUTTON, BlockRegister.BLOODWOOD_PLANKS);
-        buttonItem(BlockRegister.BOW_ELDER_BUTTON, BlockRegister.BOW_ELDER_PLANKS);
-        buttonItem(BlockRegister.PURPLE_HEART_BUTTON, BlockRegister.PURPLE_HEART_PLANKS);
-        buttonItem(BlockRegister.ENCHANTED_MYSTIC_BUTTON, BlockRegister.ENCHANTED_MYSTIC_PLANKS);
-        buttonItem(BlockRegister.TEST_BLOCK_BUTTON, BlockRegister.TEST_BLOCK);
+        buttonItem(BlocksRegister.BLOODWOOD_BUTTON, BlocksRegister.BLOODWOOD_PLANKS);
+        buttonItem(BlocksRegister.BOW_ELDER_BUTTON, BlocksRegister.BOW_ELDER_PLANKS);
+        buttonItem(BlocksRegister.PURPLE_HEART_BUTTON, BlocksRegister.PURPLE_HEART_PLANKS);
+        buttonItem(BlocksRegister.ENCHANTED_MYSTIC_BUTTON, BlocksRegister.ENCHANTED_MYSTIC_PLANKS);
+        buttonItem(BlocksRegister.ANIMATED_RAINBOW_BUTTON, BlocksRegister.ANIMATED_RAINBOW_BLOCK);
 
-        fenceItem(BlockRegister.BLOODWOOD_FENCE, BlockRegister.BLOODWOOD_PLANKS);
-        fenceItem(BlockRegister.BOW_ELDER_FENCE, BlockRegister.BOW_ELDER_PLANKS);
-        fenceItem(BlockRegister.PURPLE_HEART_FENCE, BlockRegister.PURPLE_HEART_PLANKS);
-        fenceItem(BlockRegister.ENCHANTED_MYSTIC_FENCE, BlockRegister.ENCHANTED_MYSTIC_PLANKS);
-        fenceItem(BlockRegister.TEST_BLOCK_FENCE, BlockRegister.TEST_BLOCK);
+        fenceItem(BlocksRegister.BLOODWOOD_FENCE, BlocksRegister.BLOODWOOD_PLANKS);
+        fenceItem(BlocksRegister.BOW_ELDER_FENCE, BlocksRegister.BOW_ELDER_PLANKS);
+        fenceItem(BlocksRegister.PURPLE_HEART_FENCE, BlocksRegister.PURPLE_HEART_PLANKS);
+        fenceItem(BlocksRegister.ENCHANTED_MYSTIC_FENCE, BlocksRegister.ENCHANTED_MYSTIC_PLANKS);
+        fenceItem(BlocksRegister.ANIMATED_RAINBOW_FENCE, BlocksRegister.ANIMATED_RAINBOW_BLOCK);
 
-        wallItem(BlockRegister.TEST_BLOCK_WALL, BlockRegister.TEST_BLOCK);
+        wallItem(BlocksRegister.ANIMATED_RAINBOW_WALL, BlocksRegister.ANIMATED_RAINBOW_BLOCK);
 
-        basicItem(BlockRegister.BLOODWOOD_DOOR.asItem());
-        basicItem(BlockRegister.BOW_ELDER_DOOR.asItem());
-        basicItem(BlockRegister.PURPLE_HEART_DOOR.asItem());
-        basicItem(BlockRegister.ENCHANTED_MYSTIC_DOOR.asItem());
-        basicItem(BlockRegister.TEST_BLOCK_DOOR.asItem());
+        basicItem(BlocksRegister.BLOODWOOD_DOOR.asItem());
+        basicItem(BlocksRegister.BOW_ELDER_DOOR.asItem());
+        basicItem(BlocksRegister.PURPLE_HEART_DOOR.asItem());
+        basicItem(BlocksRegister.ENCHANTED_MYSTIC_DOOR.asItem());
+        basicItem(BlocksRegister.ANIMATED_RAINBOW_DOOR.asItem());
 
-        //Item items
-        //Items
+        //Item
         singleTexture(ItemsRegister.RAW_TIN.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/materials/raw/raw_tin"));
         singleTexture(ItemsRegister.TIN_DUST.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/materials/dusts/tin_dust"));
         singleTexture(ItemsRegister.TIN_INGOT.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/materials/ingots/tin_ingot"));
@@ -99,6 +99,8 @@ public class MysticItemModelProvider extends ItemModelProvider {
         singleTexture(ItemsRegister.BRONZE_NUGGET.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/materials/nuggets/bronze_nugget"));
         singleTexture(ItemsRegister.RED_COAL.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/materials/gems/red_coal"));
         singleTexture(ItemsRegister.RED_COAL_DUST.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/materials/dusts/red_coal_dust"));
+        singleTexture(ItemsRegister.RED_COAL_NUGGET.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/materials/nuggets/red_coal_nugget"));
+        singleTexture(ItemsRegister.RED_COAL_CHUNK.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/materials/nuggets/red_coal_chunk"));
         singleTexture(ItemsRegister.RED_STEEL_INGOT.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/materials/ingots/red_steel_ingot"));
         singleTexture(ItemsRegister.STEEL_INGOT.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/materials/ingots/steel_ingot"));
         singleTexture(ItemsRegister.MYSTIC_DUST.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/materials/dusts/mystic_dust"));
@@ -108,6 +110,7 @@ public class MysticItemModelProvider extends ItemModelProvider {
         singleTexture(ItemsRegister.IRON_DUST.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/materials/dusts/iron_dust"));
         singleTexture(ItemsRegister.GOLD_DUST.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/materials/dusts/gold_dust"));
         singleTexture(ItemsRegister.COAL_DUST.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/materials/dusts/coal_dust"));
+        singleTexture(ItemsRegister.COAL_NUGGET.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/materials/nuggets/coal_nugget"));
         singleTexture(ItemsRegister.CARBON_FIBER_INFUSED_STRING.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/carbon_fiber_infused_string"));
         singleTexture(ItemsRegister.STEEL_COMPOUND.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/materials/misc/steel_compound"));
         singleTexture(ItemsRegister.RED_STEEL_COMPOUND.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/materials/misc/red_steel_compound"));
@@ -122,11 +125,37 @@ public class MysticItemModelProvider extends ItemModelProvider {
         singleTexture(ItemsRegister.DRAGON_HEART.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/dragon_heart"));
         singleTexture(ItemsRegister.MYSTIC_ROD.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/mystic_rod"));
         singleTexture(ItemsRegister.MYSTIC_DIAMOND.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/materials/gems/mystic_diamond"));
+        singleTexture(ItemsRegister.RED_STEEL_TEMPLATE.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/armors/red_steel_upgrade_smithing_template"));
+        singleTexture(ItemsRegister.MYSTIC_STEEL_TEMPLATE.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/armors/mystic_steel_upgrade_smithing_template"));
+        singleTexture(ItemsRegister.MYTHIC_MYSTIC_TEMPLATE.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/armors/mythic_mystic_upgrade_smithing_template"));
+        singleTexture(ItemsRegister.MYTHIC_MYSTIC_TOOL_ITEM.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/mythic_upgrade_tool_item"));
+        singleTexture(ItemsRegister.MYTHIC_MYSTIC_ARMOR_ITEM.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/mythic_upgrade_armor_item"));
+        singleTexture(ItemsRegister.EXPERIENCE_ITEM.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/materials/raw/experience"));
+        singleTexture(ItemsRegister.CARBON_BLOB.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/carbon_blob"));
         //Curio
-        singleTexture(ItemsRegister.MYSTIC_FLIGHT_RING.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/curios/rings/mystic_flight_ring"));
+        singleTexture(CuriosCompat.CuriosItems.MYSTIC_FLIGHT_RING.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/curios/rings/mystic_flight_ring"));
+        singleTexture(CuriosCompat.CuriosItems.CELESTIAL_FLIGHT_CHARM.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/curios/charms/celestial_flight_charm"));
+        singleTexture(CuriosCompat.CuriosItems.MYSTIC_WARDING_CLOAK.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/curios/back/mystic_warding_cloak"));
+        singleTexture(CuriosCompat.CuriosItems.MYSTIC_VITALITY_NECKLACE.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/curios/necklaces/mystic_vitality_necklace"));
+        singleTexture(CuriosCompat.CuriosItems.DRAGONS_WRATH_AMULET.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/curios/necklaces/dragons_wrath_amulet"));
+        singleTexture(CuriosCompat.CuriosItems.MYSTIC_SWIFTNESS_BELT.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/curios/belts/mystic_swiftness_belt"));
+        singleTexture(CuriosCompat.CuriosItems.WATER_BREATHING_RING.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/curios/rings/water_breathing_ring"));
+        singleTexture(CuriosCompat.CuriosItems.FIRE_WARD_RING.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/curios/rings/fire_ward_ring"));
+        singleTexture(CuriosCompat.CuriosItems.SPEED_RING.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/curios/rings/speed_ring"));
+        singleTexture(CuriosCompat.CuriosItems.HASTE_RING.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/curios/rings/haste_ring"));
+        singleTexture(CuriosCompat.CuriosItems.STRENGTH_RING.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/curios/rings/strength_ring"));
+        singleTexture(CuriosCompat.CuriosItems.RESISTANCE_RING.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/curios/rings/resistance_ring"));
+        singleTexture(CuriosCompat.CuriosItems.REGENERATION_RING.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/curios/rings/regeneration_ring"));
+        singleTexture(CuriosCompat.CuriosItems.ABSORPTION_RING.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/curios/rings/absorption_ring"));
+        singleTexture(CuriosCompat.CuriosItems.CHRONO_ACCELERATION_RING.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/curios/rings/chrono_acceleration_ring"));
+        singleTexture(CuriosCompat.CuriosItems.MAGNETIC_ATTRACTION_RING.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/curios/rings/magnetic_attraction_ring"));
+        singleTexture(CuriosCompat.CuriosItems.NIGHT_VISION_RING.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/curios/rings/night_vision_ring"));
+        singleTexture(CuriosCompat.CuriosItems.ABYSSAL_CLARITY_CHARM.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/curios/charms/abyssal_clarity_charm"));
+        singleTexture(CuriosCompat.CuriosItems.WITHER_WARD_CHARM.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/curios/charms/wither_ward_charm"));
+        singleTexture(CuriosCompat.CuriosItems.SOUL_LEECH_TOTEM.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/curios/charms/soul_leech_totem"));
+        singleTexture(CuriosCompat.CuriosItems.VOID_ANCHOR_CHARM.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/curios/charms/void_anchor_charm"));
         //Armor
         singleTexture(ItemsRegister.MYSTIC_SMITHING_TEMPLATE.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/armors/mystic_armor_trim_smithing_template"));
-
         //Food  A B C D E F G H I J K L M N O P Q R S T U V W X Y Z
         singleTexture(ItemsRegister.BACON.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/foods/bacon"));
         singleTexture(ItemsRegister.BLT_SANDWICH.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/foods/blt_sandwich"));
@@ -190,14 +219,26 @@ public class MysticItemModelProvider extends ItemModelProvider {
         singleTexture(ItemsRegister.TOMATO_SEEDS.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/seeds/tomato_seeds"));
         singleTexture(ItemsRegister.COFFEE_BEAN_SEEDS.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/seeds/coffee_bean_seeds"));
 
-
-
         //Music
         singleTexture(ItemsRegister.THE_PARTY_NEXT_DOOR_MUSIC_DISC.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/music_disc/the_party_next_door_music_disc"));
+        singleTexture(ItemsRegister.DISC_FRAGMENT.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/music_disc/disc_fragment"));
+        singleTexture(ItemsRegister.BLANK_DISC.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/music_disc/blank_disc"));
+        //Upgrade
+        basicItem(ItemsRegister.SPEED_UPGRADE.get());
+        basicItem(ItemsRegister.EFFICIENCY_UPGRADE.get());
+        basicItem(ItemsRegister.CAPACITY_UPGRADE.get());
 
-        registerTools();
-        registerArmors();
-        registerBowModels();
+//        handheldItem(ItemsRegister.MYSTIC_WRENCH.get());
+        handheldItem(ItemsRegister.RED_STEEL_BATTERY.get());
+        handheldItem(ItemsRegister.MYSTIC_BATTERY.get());
+        handheldItem(ItemsRegister.MYTHIC_BATTERY.get());
+        handheldItem(ItemsRegister.CREATIVE_BATTERY.get());
+
+        // Inside MysticItemModelProvider#registerModels():
+        basicItem(ItemsRegister.PIPE_SPEED_UPGRADE.get());
+        basicItem(ItemsRegister.PIPE_REDSTONE_UPGRADE.get());
+        basicItem(ItemsRegister.PIPE_FILTER_UPGRADE.get());
+        basicItem(ItemsRegister.PIPE_FILTER_EXPANSION_UPGRADE.get());
 
         trimmedArmorItem(ItemsRegister.TIN_HELMET);
         trimmedArmorItem(ItemsRegister.TIN_CHESTPLATE);
@@ -224,11 +265,16 @@ public class MysticItemModelProvider extends ItemModelProvider {
         trimmedArmorItem(ItemsRegister.MYTHIC_MYSTIC_LEGGINGS);
         trimmedArmorItem(ItemsRegister.MYTHIC_MYSTIC_BOOTS);
 
-        saplingItem(BlockRegister.BLOODWOOD_SAPLING);
-        saplingItem(BlockRegister.BOW_ELDER_SAPLING);
-        saplingItem(BlockRegister.PURPLE_HEART_SAPLING);
-        saplingItem(BlockRegister.ENCHANTED_MYSTIC_SAPLING);
+        saplingItem(BlocksRegister.BLOODWOOD_SAPLING);
+        saplingItem(BlocksRegister.BOW_ELDER_SAPLING);
+        saplingItem(BlocksRegister.PURPLE_HEART_SAPLING);
+        saplingItem(BlocksRegister.ENCHANTED_MYSTIC_SAPLING);
+
+        registerTools();
+        registerBowModels();
+        registerCrossbowModels();
     }
+
     private ItemModelBuilder saplingItem(DeferredBlock<Block> item) {
         return withExistingParent(item.getId().getPath(),
                 ResourceLocation.parse("item/generated")).texture("layer0",
@@ -279,14 +325,18 @@ public class MysticItemModelProvider extends ItemModelProvider {
 
     public void registerTools() {
         for (var tool : ItemsRegister.TOOLS.getEntries()) {
-            registerEnabledTextureItem(tool.getId().getPath());
-        }
-    }
-
-    public void registerArmors() {
-        for (var armor : ItemsRegister.ARMORS.getEntries()) {
-            //singleTexture(armor.getId().getPath(), mcLoc("item/generated"), "layer0", modLoc("item/" + armor.getId().getPath()));
-            armorWithTrim((ArmorItem) armor.get().asItem(), modLoc("item/armors" + armor.getId().getPath()));
+            String path = tool.getId().getPath();
+            // Skip celestial_* entity-rendered tools so their custom builtin/entity Rainbow End-Portal models stay intact!
+            if (path.startsWith("celestial_")) {
+                continue;
+            }
+            // If an _active texture exists, generate predicate override; otherwise generate standard handheld model!
+            ResourceLocation activeTex = modLoc("item/tools/" + path + "_active");
+            if (existingFileHelper.exists(activeTex, PackType.CLIENT_RESOURCES, ".png", "textures")) {
+                registerEnabledTextureItem(path);
+            } else {
+                singleTexture(path, mcLoc("item/handheld"), "layer0", modLoc("item/tools/" + path));
+            }
         }
     }
 
@@ -351,6 +401,9 @@ public class MysticItemModelProvider extends ItemModelProvider {
     private void registerBowModels() {
         for (var bow : ItemsRegister.BOWS.getEntries()) {
             String bowName = bow.getId().getPath();
+            if (bowName.equals("celestial_bow")) {
+                continue; // Handled by CelestialItemRenderer builtin/entity model
+            }
 
             // Base bow model
             forBows(singleTexture(bowName, mcLoc("item/generated"), "layer0", modLoc("item/bows/" + bowName)));
@@ -371,6 +424,73 @@ public class MysticItemModelProvider extends ItemModelProvider {
                     .override().predicate(modLoc("pulling"), 1).predicate(modLoc("pull"), 0.9f).model(getExistingFile(modLoc("item/" + bowName + "_pulling_2"))).end();
         }
     }
+    private void registerCrossbowModels() {
+        for (var crossbow : ItemsRegister.CROSSBOWS.getEntries()) {
+            String cbName = crossbow.getId().getPath();
+            if (cbName.equals("celestial_crossbow")) {
+                continue; // Handled by CelestialItemRenderer builtin/entity model
+            }
+
+            // Base uncharged crossbow model
+            forCrossbows(singleTexture(cbName, mcLoc("item/generated"), "layer0", modLoc("item/bows/" + cbName)));
+
+            // Pulling stages (0, 1, 2)
+            for (int i = 0; i < 3; i++) {
+                forCrossbows(
+                        getBuilder(cbName + "_pulling_" + i)
+                                .parent(getExistingFile(mcLoc("item/generated")))
+                                .texture("layer0", modLoc("item/bows/" + cbName + "_pulling_" + i))
+                );
+            }
+
+            // Loaded Arrow & Loaded Firework states
+            forCrossbows(
+                    getBuilder(cbName + "_arrow")
+                            .parent(getExistingFile(mcLoc("item/generated")))
+                            .texture("layer0", modLoc("item/bows/" + cbName + "_arrow"))
+            );
+            forCrossbows(
+                    getBuilder(cbName + "_firework")
+                            .parent(getExistingFile(mcLoc("item/generated")))
+                            .texture("layer0", modLoc("item/bows/" + cbName + "_firework"))
+            );
+
+            // Predicate overrides matching vanilla CrossbowItem
+            getBuilder(cbName)
+                    .override().predicate(mcLoc("pulling"), 1).model(getExistingFile(modLoc("item/" + cbName + "_pulling_0"))).end()
+                    .override().predicate(mcLoc("pulling"), 1).predicate(mcLoc("pull"), 0.58f).model(getExistingFile(modLoc("item/" + cbName + "_pulling_1"))).end()
+                    .override().predicate(mcLoc("pulling"), 1).predicate(mcLoc("pull"), 1.0f).model(getExistingFile(modLoc("item/" + cbName + "_pulling_2"))).end()
+                    .override().predicate(mcLoc("charged"), 1).model(getExistingFile(modLoc("item/" + cbName + "_arrow"))).end()
+                    .override().predicate(mcLoc("charged"), 1).predicate(mcLoc("firework"), 1).model(getExistingFile(modLoc("item/" + cbName + "_firework"))).end();
+        }
+    }
+
+    private ItemModelBuilder forCrossbows(ItemModelBuilder builder) {
+        return builder
+                .transforms()
+                .transform(ItemDisplayContext.THIRD_PERSON_RIGHT_HAND)
+                .rotation(-90, 0, -60)
+                .translation(2.0f, 0.1f, -3.0f)
+                .scale(0.9f, 0.9f, 0.9f)
+                .end()
+                .transform(ItemDisplayContext.THIRD_PERSON_LEFT_HAND)
+                .rotation(-90, 0, 30)
+                .translation(2.0f, 0.1f, -3.0f)
+                .scale(0.9f, 0.9f, 0.9f)
+                .end()
+                .transform(ItemDisplayContext.FIRST_PERSON_RIGHT_HAND)
+                .rotation(-90, 0, -55)
+                .translation(1.13f, 3.2f, 1.13f)
+                .scale(0.68f, 0.68f, 0.68f)
+                .end()
+                .transform(ItemDisplayContext.FIRST_PERSON_LEFT_HAND)
+                .rotation(-90, 0, 35)
+                .translation(1.13f, 3.2f, 1.13f)
+                .scale(0.68f, 0.68f, 0.68f)
+                .end()
+                .end();
+    }
+
 
     public void buttonItem(DeferredBlock<?> block, DeferredBlock<Block> baseBlock) {
         this.withExistingParent(block.getId().getPath(), mcLoc("block/button_inventory"))
@@ -389,6 +509,7 @@ public class MysticItemModelProvider extends ItemModelProvider {
                 .texture("wall",  ResourceLocation.fromNamespaceAndPath(MysticTools.MOD_ID,
                         "block/" + baseBlock.getId().getPath()));
     }
+
     @Override
     public String getName() {
         return "Mystic Tools Item Models";

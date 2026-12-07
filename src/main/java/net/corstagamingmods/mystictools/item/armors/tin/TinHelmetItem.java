@@ -7,6 +7,6 @@ import net.minecraft.world.item.ArmorItem;
 public class TinHelmetItem extends Helmet {
     public TinHelmetItem() {
         super(ArmorTiers.TIN, new Properties()
-                .durability(ArmorItem.Type.HELMET.getDurability(12)));
+                .durability(ArmorItem.Type.HELMET.getDurability(14)));
     }
 }

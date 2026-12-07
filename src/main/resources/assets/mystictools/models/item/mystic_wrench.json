@@ -1,0 +1,11 @@
+{
+"parent": "minecraft:item/handheld",
+"textures": {
+"layer0": "mystictools:item/mystic_wrench"
+},
+"overrides": [
+{ "predicate": { "mystictools:wrench_mode": 0.25 }, "model": "mystictools:item/mystic_wrench_rotate" },
+{ "predicate": { "mystictools:wrench_mode": 0.50 }, "model": "mystictools:item/mystic_wrench_configure" },
+{ "predicate": { "mystictools:wrench_mode": 0.75 }, "model": "mystictools:item/mystic_wrench_bind" }
+]
+}

@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": { "model": "mystictools:block/mythic_anvil" },
+    "facing=east":  { "model": "mystictools:block/mythic_anvil", "y": 90 },
+    "facing=south": { "model": "mystictools:block/mythic_anvil", "y": 180 },
+    "facing=west":  { "model": "mystictools:block/mythic_anvil", "y": 270 }
+  }
+}

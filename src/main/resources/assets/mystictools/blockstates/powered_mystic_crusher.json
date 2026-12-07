@@ -1,0 +1,12 @@
+{
+"variants": {
+"facing=north,lit=false": { "model": "mystictools:block/powered_mystic_crusher" },
+"facing=east,lit=false":  { "model": "mystictools:block/powered_mystic_crusher", "y": 90 },
+"facing=south,lit=false": { "model": "mystictools:block/powered_mystic_crusher", "y": 180 },
+"facing=west,lit=false":  { "model": "mystictools:block/powered_mystic_crusher", "y": 270 },
+"facing=north,lit=true":  { "model": "mystictools:block/powered_mystic_crusher_on" },
+"facing=east,lit=true":   { "model": "mystictools:block/powered_mystic_crusher_on", "y": 90 },
+"facing=south,lit=true":  { "model": "mystictools:block/powered_mystic_crusher_on", "y": 180 },
+"facing=west,lit=true":   { "model": "mystictools:block/powered_mystic_crusher_on", "y": 270 }
+}
+}

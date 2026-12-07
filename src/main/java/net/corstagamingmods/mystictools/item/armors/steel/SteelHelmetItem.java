@@ -6,6 +6,6 @@ import net.corstagamingmods.mystictools.util.ArmorTiers;
 public class SteelHelmetItem extends Helmet {
     public SteelHelmetItem() {
         super(ArmorTiers.STEEL, new Properties()
-                .durability(Type.HELMET.getDurability(15)));
+                .durability(Type.HELMET.getDurability(18)));
     }
 }

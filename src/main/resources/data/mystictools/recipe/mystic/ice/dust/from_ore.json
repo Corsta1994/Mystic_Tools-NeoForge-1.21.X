@@ -1,9 +1,0 @@
-{
-  "type": "mystictools:mystic_crusher",
-  "ingredient": {
-    "item": "minecraft:snow_block"
-  },
-  "result": {
-    "id": "minecraft:ice"
-  }
-}

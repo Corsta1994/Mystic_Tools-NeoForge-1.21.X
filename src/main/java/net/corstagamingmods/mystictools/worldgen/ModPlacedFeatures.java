@@ -1,7 +1,7 @@
 package net.corstagamingmods.mystictools.worldgen;
 
 import net.corstagamingmods.mystictools.MysticTools;
-import net.corstagamingmods.mystictools.block.BlockRegister;
+import net.corstagamingmods.mystictools.block.BlocksRegister;
 import net.minecraft.core.Holder;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.worldgen.BootstrapContext;
@@ -52,13 +52,13 @@ public class ModPlacedFeatures {
 
         register(context, BLOODWOOD_PLACED_KEY, configuredFeatures.getOrThrow(ModConfiguredFeatures.BLOODWOOD_KEY),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(2,0.1f,2),
-                        BlockRegister.BLOODWOOD_SAPLING.get()));
+                        BlocksRegister.BLOODWOOD_SAPLING.get()));
         register(context, BOW_ELDER_PLACE_KEY, configuredFeatures.getOrThrow(ModConfiguredFeatures.BOW_ELDER_KEY),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(2,0.1f,2),
-                        BlockRegister.BOW_ELDER_SAPLING.get()));
+                        BlocksRegister.BOW_ELDER_SAPLING.get()));
         register(context, PURPLE_HEART_PLACED_KEY, configuredFeatures.getOrThrow(ModConfiguredFeatures.PURPLE_HEART_KEY),
                 VegetationPlacements.treePlacement(PlacementUtils.countExtra(1,0.1f,1),
-                        BlockRegister.PURPLE_HEART_SAPLING.get()));
+                        BlocksRegister.PURPLE_HEART_SAPLING.get()));
         register(context, COFFEE_BUSY_PLACED_KEY, configuredFeatures.getOrThrow(ModConfiguredFeatures.COFFEE_BUSH_KEY),
                 List.of(RarityFilter.onAverageOnceEvery(32), InSquarePlacement.spread(), PlacementUtils.HEIGHTMAP_WORLD_SURFACE, BiomeFilter.biome()));
     }

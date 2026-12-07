@@ -87,7 +87,7 @@ public class MysticGlobalLootTableModifierProvider extends GlobalLootModifierPro
         this.add("dragon_heart_from_ender_dragonr",
                 new CustomItemModifier(new LootItemCondition[] {
                         new LootTableIdCondition.Builder(ResourceLocation.withDefaultNamespace("entities/ender_dragon")).build(),
-                        LootItemRandomChanceCondition.randomChance(0.1f).build()
+                        LootItemRandomChanceCondition.randomChance(1.0f).build()
                 }, ItemsRegister.DRAGON_HEART.get()));
     }
 }

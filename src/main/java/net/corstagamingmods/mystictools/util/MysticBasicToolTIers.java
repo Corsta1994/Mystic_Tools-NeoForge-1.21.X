@@ -13,10 +13,9 @@ import java.util.function.Supplier;
 import static net.minecraft.tags.BlockTags.*;
 
 public enum MysticBasicToolTIers implements Tier {
-    TIN(INCORRECT_FOR_STONE_TOOL, 500, 7.0F, 2.5F, 15, () -> Ingredient.of(ItemsRegister.TIN_INGOT.get())),
-    BRONZE(INCORRECT_FOR_IRON_TOOL, 1440, 12.0F, 3.0F, 22, () -> Ingredient.of(ItemsRegister.BRONZE_INGOT.get())),
-    STEEL(INCORRECT_FOR_DIAMOND_TOOL, 1561, 10.0F, 4.0F, 18, () -> Ingredient.of(ItemsRegister.STEEL_INGOT.get())),
-    RED_STEEL(INCORRECT_FOR_NETHERITE_TOOL, 1561, 10.0F, 5.0F, 18, () -> Ingredient.of(ItemsRegister.RED_STEEL_INGOT.get()));
+    TIN(INCORRECT_FOR_STONE_TOOL, 250, 7.0F, 2.5F, 15, () -> Ingredient.of(ItemsRegister.TIN_INGOT.get())),
+    BRONZE(INCORRECT_FOR_IRON_TOOL, 300, 12.0F, 3.0F, 22, () -> Ingredient.of(ItemsRegister.BRONZE_INGOT.get())),
+    STEEL(INCORRECT_FOR_DIAMOND_TOOL, 512, 10.0F, 4.0F, 18, () -> Ingredient.of(ItemsRegister.STEEL_INGOT.get()));
 
     private final TagKey<Block> incorrectBlocksForDrops;
     private final int uses;

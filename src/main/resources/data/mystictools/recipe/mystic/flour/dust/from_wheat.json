@@ -1,9 +1,0 @@
-{
-  "type": "mystictools:mystic_crusher",
-  "ingredient": {
-    "item": "minecraft:wheat"
-  },
-  "result": {
-    "id": "mystictools:flour"
-  }
-}

@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:stonecutting",
+  "ingredient": {
+    "item": "mystictools:blank_disc"
+  },
+  "result": {
+    "id": "mystictools:the_party_next_door_music_disc"
+  }
+}

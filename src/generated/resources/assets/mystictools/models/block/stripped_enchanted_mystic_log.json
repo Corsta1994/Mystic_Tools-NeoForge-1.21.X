@@ -1,7 +1,0 @@
-{
-  "parent": "minecraft:block/cube_column",
-  "textures": {
-    "end": "mystictools:block/stripped_enchanted_mystic_log_top",
-    "side": "mystictools:block/stripped_enchanted_mystic_log"
-  }
-}

@@ -6,6 +6,6 @@ import net.corstagamingmods.mystictools.util.ArmorTiers;
 public class TinChestplateItem extends Chestplate {
     public TinChestplateItem() {
         super(ArmorTiers.TIN, new Properties()
-                .durability(Type.CHESTPLATE.getDurability(12)));
+                .durability(Type.CHESTPLATE.getDurability(14)));
     }
 }

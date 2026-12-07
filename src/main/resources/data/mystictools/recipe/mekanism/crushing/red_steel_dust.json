@@ -1,0 +1,11 @@
+{
+  "type":"mekanism:crushing",
+  "input": {
+    "count": 1,
+    "tag": "c:ingots/red_steel"
+  },
+  "output":{
+    "count": 1,
+    "id":"mystictools:red_steel_dust"
+  }
+}

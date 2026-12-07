@@ -1,0 +1,12 @@
+{
+"parent": "minecraft:block/cube",
+"textures": {
+"particle": "mystictools:block/powered_mystic_crusher_front_on",
+"north": "mystictools:block/powered_mystic_crusher_front_on",
+"south": "mystictools:block/machine_casing_side",
+"east": "mystictools:block/machine_casing_side",
+"west": "mystictools:block/machine_casing_side",
+"up": "mystictools:block/machine_casing_side",
+"down": "mystictools:block/machine_casing_side"
+}
+}

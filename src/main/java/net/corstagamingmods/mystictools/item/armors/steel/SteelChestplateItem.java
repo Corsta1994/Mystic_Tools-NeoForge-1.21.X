@@ -6,6 +6,6 @@ import net.corstagamingmods.mystictools.util.ArmorTiers;
 public class SteelChestplateItem extends Chestplate {
     public SteelChestplateItem() {
         super(ArmorTiers.STEEL, new Properties()
-                .durability(Type.CHESTPLATE.getDurability(15)));
+                .durability(Type.CHESTPLATE.getDurability(18)));
     }
 }

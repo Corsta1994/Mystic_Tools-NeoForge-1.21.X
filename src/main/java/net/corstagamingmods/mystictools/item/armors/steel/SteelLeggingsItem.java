@@ -6,6 +6,6 @@ import net.corstagamingmods.mystictools.util.ArmorTiers;
 public class SteelLeggingsItem extends Leggings {
     public SteelLeggingsItem() {
         super(ArmorTiers.STEEL, new Properties()
-                .durability(Type.LEGGINGS.getDurability(15)));
+                .durability(Type.LEGGINGS.getDurability(18)));
     }
 }

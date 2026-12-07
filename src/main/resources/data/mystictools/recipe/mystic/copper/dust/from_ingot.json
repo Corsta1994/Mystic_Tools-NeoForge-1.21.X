@@ -1,9 +1,0 @@
-{
-  "type": "mystictools:mystic_crusher",
-  "ingredient": {
-    "item": "minecraft:copper_ingot"
-  },
-  "result": {
-    "id": "mystictools:copper_dust"
-  }
-}

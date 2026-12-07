@@ -1,9 +1,0 @@
-{
-  "type": "mystictools:mystic_crusher",
-  "ingredient": {
-    "item": "mystictools:tin_ingot"
-  },
-  "result": {
-    "id": "mystictools:tin_dust"
-  }
-}

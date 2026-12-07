@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=east":  { "model": "mystictools:block/energy_storage_cell", "y": 90 },
+    "facing=north": { "model": "mystictools:block/energy_storage_cell" },
+    "facing=south": { "model": "mystictools:block/energy_storage_cell", "y": 180 },
+    "facing=west":  { "model": "mystictools:block/energy_storage_cell", "y": 270 }
+  }
+}
