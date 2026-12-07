@@ -233,6 +233,42 @@ public class MysticCombatWeapons {
             return Math.max(4, (22 - tierNum * 3) - overclock * 3);
         }
         @Override
+        public InteractionResultHolder<ItemStack> use(Level level, Player player, InteractionHand hand) {
+            ItemStack stack = player.getItemInHand(hand);
+            if (!isCharged(stack)
+                    && player.getProjectile(stack).isEmpty()
+                    && MysticToolHelper.hasModule(stack, ToolModuleType.INFINITY_VOLLEY)
+                    && MysticToolHelper.hasPower(stack)) {
+                player.startUsingItem(hand);
+                return InteractionResultHolder.consume(stack);
+            }
+            return super.use(level, player, hand);
+        }
+
+        @Override
+        public void releaseUsing(ItemStack stack, Level level, LivingEntity entity, int timeLeft) {
+            int used = this.getUseDuration(stack, entity) - timeLeft;
+            if (!isCharged(stack)
+                    && used >= getChargeDuration(stack, entity)
+                    && entity instanceof Player player
+                    && player.getProjectile(stack).isEmpty()
+                    && MysticToolHelper.hasModule(stack, ToolModuleType.INFINITY_VOLLEY)
+                    && MysticToolHelper.consumeEnergy(stack, 200L)) {
+                ItemStack virtualArrow = new ItemStack(Items.ARROW);
+                virtualArrow.set(net.minecraft.core.component.DataComponents.INTANGIBLE_PROJECTILE, net.minecraft.util.Unit.INSTANCE);
+                stack.set(net.minecraft.core.component.DataComponents.CHARGED_PROJECTILES,
+                        net.minecraft.world.item.component.ChargedProjectiles.of(virtualArrow));
+                level.playSound(null, player.getX(), player.getY(), player.getZ(),
+                        SoundEvents.CROSSBOW_LOADING_END.value(), SoundSource.PLAYERS, 1.0F, 1.0F);
+                return;
+            }
+            if (!isCharged(stack) && used >= getChargeDuration(stack, entity)) {
+                MysticToolHelper.consumeEnergy(stack, 150L);
+            }
+            super.releaseUsing(stack, level, entity, timeLeft);
+        }
+
+        @Override
         public void appendHoverText(ItemStack stack, TooltipContext ctx, List tooltip, TooltipFlag flag) {
             super.appendHoverText(stack, ctx, tooltip, flag);
             MysticToolHelper.appendToolTooltip(stack, tierNum, tooltip);

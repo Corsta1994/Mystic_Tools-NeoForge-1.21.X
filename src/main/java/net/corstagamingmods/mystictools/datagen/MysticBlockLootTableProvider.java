@@ -224,6 +224,15 @@ public class MysticBlockLootTableProvider extends BlockLootSubProvider {
                                 .apply(SetItemCountFunction.setCount(UniformGenerator.between(1.0F, 2.0F)))
                                 .apply(ApplyBonusCount.addUniformBonusCount(registrylookup.getOrThrow(Enchantments.FORTUNE)))
                 )));
+
+        // Safety fallback: any other registered solid/machine block not explicitly listed drops itself!
+        for (Holder<Block> holder : BlocksRegister.BLOCKS.getEntries()) {
+            Block b = holder.value();
+            if (!(b instanceof net.minecraft.world.level.block.LiquidBlock)
+                    && !this.map.containsKey(b.getLootTable())) {
+                dropSelf(b);
+            }
+        }
     }
 
     private void addCrop(Supplier<? extends Block> block, Supplier<? extends Item> item, Supplier<? extends Item> seed) {

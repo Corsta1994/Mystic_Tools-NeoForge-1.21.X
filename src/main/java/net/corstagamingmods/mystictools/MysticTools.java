@@ -148,10 +148,15 @@ public class MysticTools {
     private static final String[] CELESTIAL_ITEM_NAMES = {
             "celestial_sword", "celestial_pickaxe", "celestial_axe",
             "celestial_shovel", "celestial_hoe", "celestial_paxel",
-            "celestial_mace", "celestial_trident", "celestial_crossbow",
+            "celestial_mace", "celestial_trident",
             "celestial_plasma_igniter", "celestial_shears", "celestial_fishing_rod",
-            "celestial_bow"
+            "celestial_bow", "celestial_bow_pulling_0", "celestial_bow_pulling_1", "celestial_bow_pulling_2",
+            "celestial_crossbow", "celestial_crossbow_pulling_0", "celestial_crossbow_pulling_1", "celestial_crossbow_pulling_2",
+            "celestial_crossbow_arrow", "celestial_crossbow_firework",
+            "builders_wand", "exchange_wand",
+            "mystic_wrench", "mystic_wrench_rotate", "mystic_wrench_configure", "mystic_wrench_bind"
     };
+
 
     private void registerCelestialItemExtensions(net.neoforged.neoforge.client.extensions.common.RegisterClientExtensionsEvent event) {
         event.registerItem(
@@ -171,7 +176,7 @@ public class MysticTools {
                 (Item) ItemsRegister.CELESTIAL_FISHING_ROD.get(),
                 (Item) ItemsRegister.BUILDERS_WAND.get(),
                 (Item) ItemsRegister.EXCHANGE_WAND.get(),
-                (Item) ItemsRegister.MYSTIC_WRENCH.get()
+                ItemsRegister.MYSTIC_WRENCH.get()
         );
     }
 
@@ -225,22 +230,7 @@ public class MysticTools {
 
         }
     }
-    @SubscribeEvent
-    public void onMouseScroll(net.neoforged.neoforge.client.event.InputEvent.MouseScrollingEvent event) {
-        var mc = net.minecraft.client.Minecraft.getInstance();
-        if (mc.player == null || mc.screen != null || !mc.player.isShiftKeyDown()) return;
-        if (!ModClientConfig.WRENCH_SCROLL_WHEEL_SWITCH.get()) return;
 
-        ItemStack main = mc.player.getMainHandItem();
-        ItemStack off = mc.player.getOffhandItem();
-        if (main.getItem() instanceof MysticWrenchItem || off.getItem() instanceof MysticWrenchItem) {
-            boolean reverse = event.getScrollDeltaY() < 0;
-            net.neoforged.neoforge.network.PacketDistributor.sendToServer(
-                    new CycleWrenchModePayload(reverse)
-            );
-            event.setCanceled(true);
-        }
-    }
 
     // Add inside MysticTools.java (Game Bus event):
     @SubscribeEvent
@@ -493,20 +483,21 @@ public class MysticTools {
                 ItemsRegister.CELESTIAL_HELMET.get(), ItemsRegister.CELESTIAL_CHESTPLATE.get(),
                 ItemsRegister.CELESTIAL_LEGGINGS.get(), ItemsRegister.CELESTIAL_BOOTS.get()
         );
-        for (var holder : ItemsRegister.TOOLS.getEntries()) {
-            if (holder.get() instanceof net.corstagamingmods.mystictools.item.tool.MysticToolHelper.IMysticPoweredTool) {
-                event.registerItem(
-                        Capabilities.EnergyStorage.ITEM,
-                        (stack, ctx) -> net.corstagamingmods.mystictools.item.tool.MysticToolHelper.createEnergyCapability(stack),
-                        holder.get()
-                );
+        for (var collection : List.of(
+                ItemsRegister.TOOLS.getEntries(),
+                ItemsRegister.BOWS.getEntries(),
+                ItemsRegister.CROSSBOWS.getEntries()
+        )) {
+            for (var holder : collection) {
+                if (holder.get() instanceof net.corstagamingmods.mystictools.item.tool.MysticToolHelper.IMysticPoweredTool) {
+                    event.registerItem(
+                            Capabilities.EnergyStorage.ITEM,
+                            (stack, ctx) -> net.corstagamingmods.mystictools.item.tool.MysticToolHelper.createEnergyCapability(stack),
+                            holder.get()
+                    );
+                }
             }
         }
-
-
-
-
-
 
 
         event.registerBlockEntity(Capabilities.EnergyStorage.BLOCK, CustomBlockEntities.CATALYST_REPLICATOR_BE.get(), AbstractMachineBlockEntity::getSidedEnergy);
@@ -540,16 +531,23 @@ public class MysticTools {
         )) {
             event.registerItem(Capabilities.EnergyStorage.ITEM, (stack, ctx) -> ((BatteryItem) stack.getItem()).createEnergyCapability(stack), battery);
         }
+    }
+    @SubscribeEvent
+    public void onMouseScroll(net.neoforged.neoforge.client.event.InputEvent.MouseScrollingEvent event) {
+        var mc = net.minecraft.client.Minecraft.getInstance();
+        if (mc.player == null || mc.screen != null || !mc.player.isShiftKeyDown()) return;
+        if (!ModClientConfig.WRENCH_SCROLL_WHEEL_SWITCH.get()) return;
 
-        for (var battery : List.of(ItemsRegister.RED_STEEL_BATTERY.get(), ItemsRegister.MYSTIC_BATTERY.get(), ItemsRegister.MYTHIC_BATTERY.get())) {
-            event.registerItem(
-                    Capabilities.EnergyStorage.ITEM,
-                    (stack, ctx) -> ((BatteryItem) stack.getItem()).createEnergyCapability(stack),
-                    battery
+        ItemStack main = mc.player.getMainHandItem();
+        ItemStack off = mc.player.getOffhandItem();
+        if (main.getItem() instanceof MysticWrenchItem || off.getItem() instanceof MysticWrenchItem) {
+            boolean reverse = event.getScrollDeltaY() < 0;
+            net.neoforged.neoforge.network.PacketDistributor.sendToServer(
+                    new CycleWrenchModePayload(reverse)
             );
+            event.setCanceled(true);
         }
     }
-
 
     @EventBusSubscriber(modid = MOD_ID, value = Dist.CLIENT)
     public static class ClientModEvents {
@@ -560,11 +558,11 @@ public class MysticTools {
                     CuriosClientCompat.registerRenderers();
                 }
                 CustomItemProperties.addCustomItemProperties();
-                net.minecraft.client.renderer.item.ItemProperties.register(
-                        ItemsRegister.MYSTIC_WRENCH.get(),
-                        ResourceLocation.fromNamespaceAndPath(MOD_ID, "wrench_mode"),
-                        (stack, level, entity, seed) -> MysticWrenchItem.getMode(stack).modelPredicateValue
-                );
+//                net.minecraft.client.renderer.item.ItemProperties.register(
+//                        ItemsRegister.MYSTIC_WRENCH.get(),
+//                        ResourceLocation.fromNamespaceAndPath(MOD_ID, "wrench_mode"),
+//                        (stack, level, entity, seed) -> MysticWrenchItem.getMode(stack).modelPredicateValue
+//                );
 
                 if (net.neoforged.fml.ModList.get().isLoaded("curios")) {
                     net.corstagamingmods.mystictools.compat.curios.PlushieCuriosCompat.registerRenderers();
@@ -573,6 +571,7 @@ public class MysticTools {
                 ItemProperties.register(ItemsRegister.MYSTIC_WRENCH.get(), ResourceLocation.fromNamespaceAndPath(MysticTools.MOD_ID, "wrench_mode"), (stack, level, entity, seed) -> MysticWrenchItem.getMode(stack).ordinal() * 0.25F);
             });
         }
+
         // Add inside MysticTools.java (Client/Game Bus event):
         @SubscribeEvent
         public static void onMachineItemTooltip(net.neoforged.neoforge.event.entity.player.ItemTooltipEvent event) {
@@ -674,7 +673,6 @@ public class MysticTools {
 
         @SubscribeEvent
         public static void registerLayerDefinitions(EntityRenderersEvent.RegisterLayerDefinitions event) {
-            event.registerLayerDefinition(WardingCloakModel.LAYER_LOCATION, WardingCloakModel::createBodyLayer);
             if (CuriosCompat.isLoaded()) {
                 event.registerLayerDefinition(WardingCloakModel.LAYER_LOCATION, WardingCloakModel::createBodyLayer);
 

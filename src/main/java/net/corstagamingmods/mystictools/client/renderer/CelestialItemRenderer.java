@@ -73,13 +73,45 @@ public class CelestialItemRenderer extends BlockEntityWithoutLevelRenderer {
         });
     }
 
+    private static String resolveVariantPath(ItemStack stack, String basePath) {
+        Minecraft mc = Minecraft.getInstance();
+        if (stack.getItem() instanceof net.corstagamingmods.mystictools.item.custom.MysticWrenchItem) {
+            var mode = net.corstagamingmods.mystictools.item.custom.MysticWrenchItem.getMode(stack);
+            return mode.ordinal() == 0 ? "mystic_wrench" : "mystic_wrench_" + mode.name().toLowerCase();
+        }
+        if (basePath.equals("celestial_bow") && mc.player != null && mc.player.isUsingItem() && mc.player.getUseItem() == stack) {
+            int used = stack.getUseDuration(mc.player) - mc.player.getUseItemRemainingTicks();
+            float pull = used / 8.0F;
+            if (pull >= 0.9F) return "celestial_bow_pulling_2";
+            if (pull >= 0.45F) return "celestial_bow_pulling_1";
+            return "celestial_bow_pulling_0";
+        }
+        if (basePath.equals("celestial_crossbow")) {
+            if (net.minecraft.world.item.CrossbowItem.isCharged(stack)) {
+                var charged = stack.get(net.minecraft.core.component.DataComponents.CHARGED_PROJECTILES);
+                if (charged != null && charged.contains(net.minecraft.world.item.Items.FIREWORK_ROCKET)) {
+                    return "celestial_crossbow_firework";
+                }
+                return "celestial_crossbow_arrow";
+            }
+            if (mc.player != null && mc.player.isUsingItem() && mc.player.getUseItem() == stack) {
+                float pull = (float) (stack.getUseDuration(mc.player) - mc.player.getUseItemRemainingTicks())
+                        / Math.max(1.0F, net.minecraft.world.item.CrossbowItem.getChargeDuration(stack, mc.player));
+                if (pull >= 1.0F) return "celestial_crossbow_pulling_2";
+                if (pull >= 0.58F) return "celestial_crossbow_pulling_1";
+                return "celestial_crossbow_pulling_0";
+            }
+        }
+        return basePath;
+    }
+
     @Override
     public void renderByItem(ItemStack stack, ItemDisplayContext displayContext, PoseStack poseStack,
                              MultiBufferSource buffer, int packedLight, int packedOverlay) {
         Minecraft mc = Minecraft.getInstance();
         ItemRenderer itemRenderer = mc.getItemRenderer();
         ResourceLocation itemId = BuiltInRegistries.ITEM.getKey(stack.getItem());
-        String path = itemId.getPath();
+        String path = resolveVariantPath(stack, itemId.getPath());
 
         ResourceLocation frameLoc = ResourceLocation.fromNamespaceAndPath(MysticTools.MOD_ID, "item/" + path + "_frame");
         BakedModel frameModel = mc.getModelManager().getModel(ModelResourceLocation.standalone(frameLoc));
@@ -87,7 +119,6 @@ public class CelestialItemRenderer extends BlockEntityWithoutLevelRenderer {
         boolean leftHand = displayContext == ItemDisplayContext.FIRST_PERSON_LEFT_HAND
                 || displayContext == ItemDisplayContext.THIRD_PERSON_LEFT_HAND;
 
-        // 1. Render Vibrant Magenta Border & Handle Texture
         if (frameModel != mc.getModelManager().getMissingModel()) {
             poseStack.pushPose();
             poseStack.translate(0.5, 0.5, 0.5);
@@ -99,7 +130,6 @@ public class CelestialItemRenderer extends BlockEntityWithoutLevelRenderer {
             poseStack.popPose();
         }
 
-        // 2. Render End Portal Shader ONLY on the exact opaque pixels of <item>_core.png!
         List<PixelBox> corePixels = getCorePixels(path);
         if (!corePixels.isEmpty() && frameModel != mc.getModelManager().getMissingModel()) {
             poseStack.pushPose();
@@ -113,13 +143,11 @@ public class CelestialItemRenderer extends BlockEntityWithoutLevelRenderer {
             float zBack = 0.46865F;
 
             for (PixelBox b : corePixels) {
-                // Front face (+Z)
                 portalConsumer.addVertex(mat, b.x0, b.y0, zFront);
                 portalConsumer.addVertex(mat, b.x1, b.y0, zFront);
                 portalConsumer.addVertex(mat, b.x1, b.y1, zFront);
                 portalConsumer.addVertex(mat, b.x0, b.y1, zFront);
 
-                // Back face (-Z)
                 portalConsumer.addVertex(mat, b.x0, b.y1, zBack);
                 portalConsumer.addVertex(mat, b.x1, b.y1, zBack);
                 portalConsumer.addVertex(mat, b.x1, b.y0, zBack);
@@ -128,4 +156,5 @@ public class CelestialItemRenderer extends BlockEntityWithoutLevelRenderer {
             poseStack.popPose();
         }
     }
+
 }

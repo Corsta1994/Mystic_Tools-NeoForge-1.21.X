@@ -1,9 +1,0 @@
-{
-  "values": [
-    "mystictools:red_coal_block",
-    {
-      "id": "#forge:storage_blocks/red_coal",
-      "required": false
-    }
-  ]
-}

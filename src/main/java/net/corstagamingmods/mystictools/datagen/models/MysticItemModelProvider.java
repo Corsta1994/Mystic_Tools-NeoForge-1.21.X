@@ -330,6 +330,15 @@ public class MysticItemModelProvider extends ItemModelProvider {
             if (path.startsWith("celestial_")) {
                 continue;
             }
+            if (path.startsWith("builders_")) {
+                continue;
+            }
+//            if (path.startsWith("exchange_")) {
+//                continue;
+//            }
+            if (path.startsWith("mystic_wrench")) {
+                continue;
+            }
             // If an _active texture exists, generate predicate override; otherwise generate standard handheld model!
             ResourceLocation activeTex = modLoc("item/tools/" + path + "_active");
             if (existingFileHelper.exists(activeTex, PackType.CLIENT_RESOURCES, ".png", "textures")) {
@@ -419,9 +428,9 @@ public class MysticItemModelProvider extends ItemModelProvider {
 
             // Overrides for pulling states
             getBuilder(bowName)
-                    .override().predicate(modLoc("pulling"), 1).model(getExistingFile(modLoc("item/" + bowName + "_pulling_0"))).end()
-                    .override().predicate(modLoc("pulling"), 1).predicate(modLoc("pull"), 0.45f).model(getExistingFile(modLoc("item/" + bowName + "_pulling_1"))).end()
-                    .override().predicate(modLoc("pulling"), 1).predicate(modLoc("pull"), 0.9f).model(getExistingFile(modLoc("item/" + bowName + "_pulling_2"))).end();
+                    .override().predicate(mcLoc("pulling"), 1).model(getExistingFile(modLoc("item/" + bowName + "_pulling_0"))).end()
+                    .override().predicate(mcLoc("pulling"), 1).predicate(mcLoc("pull"), 0.45f).model(getExistingFile(modLoc("item/" + bowName + "_pulling_1"))).end()
+                    .override().predicate(mcLoc("pulling"), 1).predicate(mcLoc("pull"), 0.9f).model(getExistingFile(modLoc("item/" + bowName + "_pulling_2"))).end();
         }
     }
     private void registerCrossbowModels() {
